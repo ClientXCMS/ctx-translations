@@ -181,6 +181,7 @@
     "edit_of": "Modifica della sezione {_name}",
     "more_actions_for": "Altre azioni per la sezione {_name}",
     "toggle_preview_for": "Visualizzare o nascondere la preview della sezione {_name}",
+    "preview_title": "Panoramica della sezione {_name}",
     "premium_locked": "Questa sezione richiede un'estensione premium non abilitata per essere modificata.",
     "show": {
       "title": "Modifica di una sezione",

@@ -45,6 +45,7 @@
     "installed": "Installed",
     "update": "Update",
     "processing_error": "An error occurred, please try again.",
+    "more_details": "More Details",
     "install": "to install",
     "reviews": "opinion",
     "search": "Search for an extension",
@@ -87,6 +88,7 @@
     "enabled": "The extension has been successfully activated.",
     "disabled": "The extension has been successfully disabled.",
     "updated": "The extension has been updated successfully.",
+    "update_failed": "Installation or update of the extension failed.",
     "uninstalled": "The extension has been successfully uninstalled.",
     "uninstall_must_disable_first": "The extension must be disabled before being uninstalled."
   }

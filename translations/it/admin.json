@@ -629,6 +629,7 @@
     "core": {
       "title": "Impostazioni generali",
       "description": "Parametri generali di CLIENTXCMS (nome, indirizzo, logo, favicon, mail)",
+      "env_readonly": "Il file.env è solo di lettura: questi valori non sono stati applicati. Aggiungeteli manualmente e quindi eseguite \"php artisan config {_clear}\":",
       "mail": {
         "title": "Impostazioni e-mail",
         "description": "Impostazioni di messaggistica dell'Area Clienti",

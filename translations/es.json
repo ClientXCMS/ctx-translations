@@ -692,6 +692,7 @@
       "core": {
         "title": "Ajustes generales",
         "description": "Parámetros generales de CLIENTXCMS (nombre, dirección, logo, favicon, correo)",
+        "env_readonly": "El archivo.env es solo de lectura: estos valores no se han aplicado. Añádelos manualmente y ejecuta “php artisan config {_clear}”:",
         "mail": {
           "title": "Configuración de correo electrónico",
           "description": "Configuración de mensajería del Área de Cliente",
@@ -1807,6 +1808,7 @@
       "installed": "Instalado",
       "update": "Actualizar",
       "processing_error": "Se ha producido un error, por favor inténtelo de nuevo.",
+      "more_details": "Más detalles",
       "install": "Instalar",
       "reviews": "opiniones",
       "search": "Buscar una extensión",
@@ -1849,6 +1851,7 @@
       "enabled": "La extensión se ha activado con éxito.",
       "disabled": "La extensión ha sido desactivada con éxito.",
       "updated": "La extensión se ha actualizado con éxito.",
+      "update_failed": "La instalación o actualización de la extensión falló.",
       "uninstalled": "La extensión ha sido desinstalada con éxito.",
       "uninstall_must_disable_first": "La extensión debe ser desactivada antes de ser desinstalada."
     }
@@ -2698,6 +2701,7 @@
       "edit_of": "Modificar la sección {_name}",
       "more_actions_for": "Más acciones para la sección {_name}",
       "toggle_preview_for": "Ver o ocultar la vista previa de la sección {_name}",
+      "preview_title": "Vista general de la sección {_name}",
       "premium_locked": "Esta sección requiere una extensión premium no habilitada para ser modificada.",
       "show": {
         "title": "Edición de una sección",

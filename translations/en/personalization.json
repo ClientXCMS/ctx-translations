@@ -181,6 +181,7 @@
     "edit_of": "Modify the section {_name}",
     "more_actions_for": "More actions for the {_name} section",
     "toggle_preview_for": "View or hide the {_name} section preview",
+    "preview_title": "Overview of the section {_name}",
     "premium_locked": "This section requires a premium extension not enabled to be modified.",
     "show": {
       "title": "Editing a section",

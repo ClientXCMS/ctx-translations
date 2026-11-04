@@ -692,6 +692,7 @@
       "core": {
         "title": "Allgemeine Einstellungen",
         "description": "Allgemeine Parameter von CLIENTXCMS (Name, Adresse, Logo, Favicon, Mail)",
+        "env_readonly": "Die.env-Datei kann nur gelesen werden: Diese Werte wurden nicht angewendet. Fügen Sie sie manuell hinzu und führen Sie \"php artisan config {_clear}\" aus:",
         "mail": {
           "title": "E-Mail-Einstellungen",
           "description": "Einstellungen für Nachrichten im Kundenbereich",
@@ -1807,6 +1808,7 @@
       "installed": "Installiert",
       "update": "Aktualisieren",
       "processing_error": "Ein Fehler ist aufgetreten, bitte versuchen Sie es erneut.",
+      "more_details": "Mehr Details",
       "install": "Installieren",
       "reviews": "Bewertungen",
       "search": "Eine Erweiterung suchen",
@@ -1849,6 +1851,7 @@
       "enabled": "Die Erweiterung wurde erfolgreich aktiviert.",
       "disabled": "Die Erweiterung wurde erfolgreich deaktiviert.",
       "updated": "Die Erweiterung wurde erfolgreich aktualisiert.",
+      "update_failed": "Die Installation oder das Update der Erweiterung ist gescheitert.",
       "uninstalled": "Die Erweiterung wurde erfolgreich deinstalliert.",
       "uninstall_must_disable_first": "Die Erweiterung muss vor der Deinstallation deaktiviert werden."
     }
@@ -2698,6 +2701,7 @@
       "edit_of": "Abschnitt ändern {_name}",
       "more_actions_for": "Weitere Aktionen für den Abschnitt {_name}",
       "toggle_preview_for": "Anzeigen oder Verbergen der Vorschau des Abschnitts {_name}",
+      "preview_title": "Überblick über den Abschnitt {_name}",
       "premium_locked": "Dieser Abschnitt erfordert eine Premium-Erweiterung, die nicht aktiviert ist, um geändert zu werden.",
       "show": {
         "title": "Bearbeiten eines Abschnitts",

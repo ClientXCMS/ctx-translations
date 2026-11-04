@@ -45,6 +45,7 @@
     "installed": "Installiert",
     "update": "Aktualisieren",
     "processing_error": "Ein Fehler ist aufgetreten, bitte versuchen Sie es erneut.",
+    "more_details": "Mehr Details",
     "install": "Installieren",
     "reviews": "Bewertungen",
     "search": "Eine Erweiterung suchen",
@@ -87,6 +88,7 @@
     "enabled": "Die Erweiterung wurde erfolgreich aktiviert.",
     "disabled": "Die Erweiterung wurde erfolgreich deaktiviert.",
     "updated": "Die Erweiterung wurde erfolgreich aktualisiert.",
+    "update_failed": "Die Installation oder das Update der Erweiterung ist gescheitert.",
     "uninstalled": "Die Erweiterung wurde erfolgreich deinstalliert.",
     "uninstall_must_disable_first": "Die Erweiterung muss vor der Deinstallation deaktiviert werden."
   }

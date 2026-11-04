@@ -45,6 +45,7 @@
     "installed": "Installato",
     "update": "Aggiornare",
     "processing_error": "Si è verificato un errore, La preghiamo di riprovare.",
+    "more_details": "Più dettagli",
     "install": "Installare",
     "reviews": "recensioni",
     "search": "Cercare un'estensione",
@@ -87,6 +88,7 @@
     "enabled": "L'estensione è stata attivata con successo.",
     "disabled": "L'estensione è stata disattivata con successo.",
     "updated": "L'estensione è stata aggiornata con successo.",
+    "update_failed": "L'installazione o l'aggiornamento dell'estensione è fallito.",
     "uninstalled": "L'estensione è stata disinstallata con successo.",
     "uninstall_must_disable_first": "L'estensione deve essere disabilitata prima di essere disinstallata."
   }

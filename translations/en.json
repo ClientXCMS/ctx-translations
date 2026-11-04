@@ -692,6 +692,7 @@
       "core": {
         "title": "General Settings",
         "description": "General parameters of CLIENTXCMS (name, address, logo, favicon, mail)",
+        "env_readonly": "The.env file is read-only: these values have not been applied. Add them manually and then run “php artisan config {_clear}”:",
         "mail": {
           "title": "Email settings",
           "description": "Customer Area messaging settings",
@@ -1807,6 +1808,7 @@
       "installed": "Installed",
       "update": "Update",
       "processing_error": "An error occurred, please try again.",
+      "more_details": "More Details",
       "install": "to install",
       "reviews": "opinion",
       "search": "Search for an extension",
@@ -1849,6 +1851,7 @@
       "enabled": "The extension has been successfully activated.",
       "disabled": "The extension has been successfully disabled.",
       "updated": "The extension has been updated successfully.",
+      "update_failed": "Installation or update of the extension failed.",
       "uninstalled": "The extension has been successfully uninstalled.",
       "uninstall_must_disable_first": "The extension must be disabled before being uninstalled."
     }
@@ -2698,6 +2701,7 @@
       "edit_of": "Modify the section {_name}",
       "more_actions_for": "More actions for the {_name} section",
       "toggle_preview_for": "View or hide the {_name} section preview",
+      "preview_title": "Overview of the section {_name}",
       "premium_locked": "This section requires a premium extension not enabled to be modified.",
       "show": {
         "title": "Editing a section",

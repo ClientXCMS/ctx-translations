@@ -45,6 +45,7 @@
     "installed": "Instalado",
     "update": "Atualizar",
     "processing_error": "Ocorreu um erro, por favor tente novamente.",
+    "more_details": "Mais detalhes",
     "install": "Instalar",
     "reviews": "avaliações",
     "search": "Pesquisar uma extensão",
@@ -87,6 +88,7 @@
     "enabled": "A extensão foi ativada com sucesso.",
     "disabled": "A extensão foi desativada com sucesso.",
     "updated": "A extensão foi atualizada com sucesso.",
+    "update_failed": "A instalação ou atualização da extensão falhou.",
     "uninstalled": "A extensão foi desinstalada com sucesso.",
     "uninstall_must_disable_first": "A extensão deve ser desativada antes de ser desinstalada."
   }

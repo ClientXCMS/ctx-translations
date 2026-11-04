@@ -45,6 +45,7 @@
     "installed": "Geïnstalleerd",
     "update": "Bijwerken",
     "processing_error": "Er is een fout opgetreden, probeer het alstublieft opnieuw.",
+    "more_details": "Meer details",
     "install": "Installeren",
     "reviews": "beoordelingen",
     "search": "Zoek een extensie",
@@ -87,6 +88,7 @@
     "enabled": "De extensie is succesvol geactiveerd.",
     "disabled": "De extensie is succesvol uitgeschakeld.",
     "updated": "De extensie is succesvol bijgewerkt.",
+    "update_failed": "De installatie of update van de extensie is mislukt.",
     "uninstalled": "De extensie is succesvol verwijderd.",
     "uninstall_must_disable_first": "De extensie moet worden uitgeschakeld voordat deze kan worden verwijderd."
   }

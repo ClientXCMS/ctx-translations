@@ -181,6 +181,7 @@
         "edit_of": "Modifier la section {_name}",
         "more_actions_for": "Plus d'actions pour la section {_name}",
         "toggle_preview_for": "Afficher ou masquer l'aperçu de la section {_name}",
+        "preview_title": "Aperçu de la section {_name}",
         "premium_locked": "Cette section nécessite une extension premium non activée pour être modifiée.",
         "show": {
             "title": "Modification d'une section",

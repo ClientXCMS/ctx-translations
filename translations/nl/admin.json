@@ -629,6 +629,7 @@
     "core": {
       "title": "Algemene instellingen",
       "description": "Algemene parameters van CLIENTXCMS (naam, adres, logo, favicon, mail)",
+      "env_readonly": "Het.env-bestand is alleen te lezen: deze waarden zijn niet toegepast. Voeg ze handmatig toe en voer vervolgens \"php artisan config {_clear}\" uit:",
       "mail": {
         "title": "E-mail instellingen",
         "description": "Definieer configuraties voor e-mailmeldingen en verbindingsinstellingen voor de SMTP-verzendserver of een externe provider.",

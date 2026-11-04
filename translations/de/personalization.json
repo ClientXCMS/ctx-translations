@@ -181,6 +181,7 @@
     "edit_of": "Abschnitt ändern {_name}",
     "more_actions_for": "Weitere Aktionen für den Abschnitt {_name}",
     "toggle_preview_for": "Anzeigen oder Verbergen der Vorschau des Abschnitts {_name}",
+    "preview_title": "Überblick über den Abschnitt {_name}",
     "premium_locked": "Dieser Abschnitt erfordert eine Premium-Erweiterung, die nicht aktiviert ist, um geändert zu werden.",
     "show": {
       "title": "Bearbeiten eines Abschnitts",

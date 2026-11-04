@@ -181,6 +181,7 @@
     "edit_of": "Modificar la sección {_name}",
     "more_actions_for": "Más acciones para la sección {_name}",
     "toggle_preview_for": "Ver o ocultar la vista previa de la sección {_name}",
+    "preview_title": "Vista general de la sección {_name}",
     "premium_locked": "Esta sección requiere una extensión premium no habilitada para ser modificada.",
     "show": {
       "title": "Edición de una sección",

@@ -181,6 +181,7 @@
     "edit_of": "Afdeling wijzigen {_name}",
     "more_actions_for": "Meer acties voor de sectie {_name}",
     "toggle_preview_for": "Het voorbeeld van de sectie {_name} weergeven of verbergen",
+    "preview_title": "Overzicht van de sectie {_name}",
     "premium_locked": "Deze sectie vereist een premium extensie die niet is ingeschakeld om te kunnen worden gewijzigd.",
     "show": {
       "title": "Een sectie bewerken",
