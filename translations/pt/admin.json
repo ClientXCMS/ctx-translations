@@ -71,6 +71,20 @@
       "subheading": "Criar uma nova chave de API para o sistema"
     },
     "documentation": "Documentação OpenAPI",
+    "access": {
+      "title": "Acesso ao API",
+      "description": "A API REST está desativada por padrão. Ative apenas os acessos necessários: cada acesso ativo expõe pontos de entrada adicionais.",
+      "application": "API Aplicação",
+      "application_help": "Chaves de API de administrador e integrações externas (bot Discord, revendedores, licenças...).",
+      "client": "Cliente API",
+      "client_help": "Acesso dos clientes ao seu espaço através da API (conexão, registo, serviços, faturas...).",
+      "enabled": "Ativada",
+      "disabled": "Desativada",
+      "enable": "Ativar",
+      "disable": "Desativar",
+      "updated": "O acesso à API foi atualizado.",
+      "required_by": "Requerido para: {_extensions}"
+    },
     "rotate": "Regerar",
     "created": "<span>A chave da API foi criada com sucesso. Chave da API do aplicativo: \"<b><code>{_key}</code></b>\" <br/> Atenção, ela não será mais exibida após esta página. Por favor, copie e guarde em um local seguro.</span>"
   },
@@ -84,6 +98,7 @@
     "assigned_tickets": "Você foi designado para os seguintes tickets: {_tickets}. Você pode vê-los no centro de ajuda.",
     "autologin_success": "Agora você está conectado como {_name}",
     "frozen": "O sistema está atualmente no modo congelado. Alguns recursos podem estar desativados. Para sair do modo congelado, entre em contato com o suporte.",
+    "api_required": "Algumas extensões precisam da API para funcionar: {_extensions}. Ative-a em Segurança > Chaves da API.",
     "in_debug": "Você está atualmente no modo de depuração. Informações confidenciais podem ser exibidas. Por motivos de segurança, desative o modo de depuração nas configurações gerais.",
     "subheading": "Bem-vindo ao Painel de Administração",
     "monthly_usage": "Consumo acumulado do mês",

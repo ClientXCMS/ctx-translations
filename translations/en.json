@@ -134,6 +134,20 @@
         "subheading": "Create a new API key for the system"
       },
       "documentation": "OpenAPI Documentation",
+      "access": {
+        "title": "Access to API",
+        "description": "The REST API is deactivated by default. Enable only the access you need: each active access exposes additional input points.",
+        "application": "Application of API",
+        "application_help": "Administrator API keys and external integrations (Discord bot, resellers, licenses, etc.)",
+        "client": "The API Client",
+        "client_help": "Access of customers to their space through the API (connection, registration, services, invoices...).",
+        "enabled": "Activated",
+        "disabled": "Deactivated",
+        "enable": "activated",
+        "disable": "Deactivated",
+        "updated": "Access to the API has been updated.",
+        "required_by": "Required for: {_extensions}"
+      },
       "rotate": "Regenerate",
       "created": "The API key has been successfully created. Application API Key: \"<b><code>{_key}</code></b>\" <br/> Please note that it will not be displayed again after this page. Please copy it and keep it in a safe place."
     },
@@ -147,6 +161,7 @@
       "assigned_tickets": "You have been assigned to the following tickets: {_tickets}. You can view them in the help center.",
       "autologin_success": "You are now logged in as {_name}",
       "frozen": "The system is currently in frozen mode. Some features may be disabled. To get out of the frozen mode, please contact support.",
+      "api_required": "Some extensions require the API to work: {_extensions}. Activate it from Security > API Keys.",
       "in_debug": "You are currently in debug mode. Sensitive information may be displayed. For security reasons, please disable debug mode in the general settings.",
       "subheading": "Welcome to the Admin Dashboard",
       "monthly_usage": "Cumulative consumption of the month",

@@ -134,6 +134,20 @@
         "subheading": "Maak een nieuwe API-sleutel voor het systeem"
       },
       "documentation": "Documentatie OpenAPI",
+      "access": {
+        "title": "Toegang tot de API",
+        "description": "De REST API is standaard uitgeschakeld. Schakel alleen de toegang toe die u nodig hebt: elke actieve toegang onthult extra invoerpunten.",
+        "application": "API toepassingen",
+        "application_help": "API-sleutels voor beheerders en externe integraties (Discord-bot, resellers, licenties...).",
+        "client": "API cliënt",
+        "client_help": "Toegang van klanten tot hun ruimte via de API (verbinding, registratie, diensten, facturen...).",
+        "enabled": "geactiveerd",
+        "disabled": "uitgeschakeld",
+        "enable": "actief",
+        "disable": "Deactiveren",
+        "updated": "De toegang tot de API is bijgewerkt.",
+        "required_by": "Benodigd voor: {_extensions}"
+      },
       "rotate": "Regenereren",
       "created": "<span>De API-sleutel is succesvol aangemaakt. API-sleutel Toepassing: \"<b><code>{_key}</code></b>\" <br/> Let op, deze zal na deze pagina niet meer worden weergegeven. Gelieve deze te kopiëren en veilig te bewaren.</span>"
     },
@@ -147,6 +161,7 @@
       "assigned_tickets": "U bent toegewezen aan de volgende tickets: {_tickets}. U kunt ze bekijken in het helpcentrum.",
       "autologin_success": "Je bent nu ingelogd als {_name}",
       "frozen": "Het systeem bevindt zich momenteel in de bevroren modus. Sommige functies zijn mogelijk uitgeschakeld. Neem contact op met de ondersteuning om uit de bevroren modus te komen.",
+      "api_required": "Sommige extensies hebben de API nodig om te werken: {_extensions}. Schakel deze in op Beveiliging > API-sleutels.",
       "in_debug": "U bevindt zich momenteel in de foutopsporingsmodus. Er kan gevoelige informatie worden weergegeven. Schakel om veiligheidsredenen de foutopsporingsmodus uit in de algemene instellingen.",
       "subheading": "Welkom op het beheerdersdashboard",
       "monthly_usage": "Cumulatief verbruik van de maand",

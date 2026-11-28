@@ -71,6 +71,20 @@
       "subheading": "Crear una nueva clave API para el sistema"
     },
     "documentation": "Documentación OpenAPI",
+    "access": {
+      "title": "Acceso a la API",
+      "description": "La API REST está desactivada por defecto. Sólo habilite los accesos que necesita: cada acceso activo expone puntos de entrada adicionales.",
+      "application": "API Aplicaciones",
+      "application_help": "Claves de API administrador e integraciones externas (bot Discord, revendedores, licencias...).",
+      "client": "API Cliente",
+      "client_help": "Acceso de los clientes a su espacio a través de la API (conexión, registro, servicios, facturas...).",
+      "enabled": "activado",
+      "disabled": "Desactivado",
+      "enable": "activar",
+      "disable": "Desactivar",
+      "updated": "Se ha actualizado el acceso a la API.",
+      "required_by": "Necesario para: {_extensions}"
+    },
     "rotate": "Regenerar",
     "created": "<span>La clave API se ha creado con éxito. Clave de API de la aplicación: \"<b><code>{_key}</code></b>\" <br/> Atención, no se mostrará más después de esta página. Por favor, cópiela y guárdela en un lugar seguro.</span>"
   },
@@ -84,6 +98,7 @@
     "assigned_tickets": "Se le ha asignado los siguientes tickets: {_tickets}. Puede verlos en el centro de ayuda.",
     "autologin_success": "Ahora ha iniciado sesión como {_name}",
     "frozen": "El sistema se encuentra actualmente en modo congelado. Es posible que algunas funciones estén deshabilitadas. Para salir del modo congelado, póngase en contacto con el servicio de asistencia.",
+    "api_required": "Algunas extensiones requieren la API para funcionar: {_extensions}. Haga clic en Seguridad > Llaves de API.",
     "in_debug": "Actualmente se encuentra en modo de depuración. Es posible que se muestre información confidencial. Por razones de seguridad, deshabilite el modo de depuración en la configuración general.",
     "subheading": "Bienvenido al panel de administración",
     "monthly_usage": "Consumo acumulado del mes",

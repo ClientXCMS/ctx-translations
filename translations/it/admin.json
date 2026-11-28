@@ -71,6 +71,20 @@
       "subheading": "Creare una nuova chiave API per il sistema"
     },
     "documentation": "Documentazione OpenAPI",
+    "access": {
+      "title": "Accesso alla API",
+      "description": "L'API REST è disattivata per impostazione predefinita. Attivare solo gli accessi necessari: ogni accesso attivo espone ulteriori punti di accesso.",
+      "application": "API Applicazione",
+      "application_help": "chiavi API amministratore e integrazioni esterne (bot Discord, rivenditori, licenze...).",
+      "client": "Cliente API",
+      "client_help": "Accesso dei clienti al loro spazio tramite l’API (connessione, registrazione, servizi, fatture...).",
+      "enabled": "attivato",
+      "disabled": "disattivata",
+      "enable": "attivare",
+      "disable": "disattivare",
+      "updated": "L'accesso all'API è stato aggiornato.",
+      "required_by": "Necessario per: {_extensions}"
+    },
     "rotate": "Rigenerare",
     "created": "<span>La chiave API è stata creata con successo. Chiave API dell'applicazione: <b><code>{_key}</code></b> <br/> Attenzione, non verrà più visualizzata dopo questa pagina. Si prega di copiarla e conservarla in un luogo sicuro.</span>"
   },
@@ -84,6 +98,7 @@
     "assigned_tickets": "Sei stato assegnato ai seguenti ticket: {_tickets}. Puoi vederli nel centro assistenza.",
     "autologin_success": "Ora hai effettuato l'accesso come {_name}",
     "frozen": "Il sistema è attualmente in modalità bloccata. Alcune funzioni potrebbero essere disabilitate. Per uscire dalla modalità bloccata, contattare l'assistenza.",
+    "api_required": "Alcune estensioni richiedono l'API per funzionare: {_extensions}. Attivala da Sicurezza > chiavi API.",
     "in_debug": "Attualmente si è in modalità di debug. Potrebbero essere visualizzate informazioni sensibili. Per motivi di sicurezza, disabilitare la modalità di debug nelle impostazioni generali.",
     "subheading": "Benvenuto nella dashboard di amministrazione",
     "monthly_usage": "Consumo cumulativo del mese",

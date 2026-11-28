@@ -134,6 +134,20 @@
         "subheading": "Erstellen Sie einen neuen API-Schlüssel für das System"
       },
       "documentation": "Dokumentation OpenAPI",
+      "access": {
+        "title": "Zugang zum API",
+        "description": "Die REST-API ist standardmäßig deaktiviert. Aktivieren Sie nur den Zugriff, den Sie benötigen: Jeder aktive Zugriff enthüllt zusätzliche Eingangspunkte.",
+        "application": "API Anwendung",
+        "application_help": "Administrator-API-Schlüssel und externe Integrationen (Discord-Bot, Händler, Lizenzen...).",
+        "client": "API Kunde",
+        "client_help": "Zugriff der Kunden auf ihren Raum über die API (Verbindung, Registrierung, Dienstleistungen, Rechnungen...).",
+        "enabled": "aktiviert",
+        "disabled": "Deaktiviert",
+        "enable": "aktivieren",
+        "disable": "Deaktivieren",
+        "updated": "Der Zugriff auf die API wurde aktualisiert.",
+        "required_by": "erforderlich für: {_extensions}"
+      },
       "rotate": "Regenerieren",
       "created": "<span>Der API-Schlüssel wurde erfolgreich erstellt. API-Anwendungsschlüssel: \"<b><code>{_key}</code></b>\" <br/> Achtung, er wird nach dieser Seite nicht mehr angezeigt. Bitte kopieren Sie ihn und bewahren Sie ihn an einem sicheren Ort auf.</span>"
     },
@@ -147,6 +161,7 @@
       "assigned_tickets": "Sie wurden den folgenden Tickets zugewiesen: {_tickets}. Sie können sie im Hilfezentrum ansehen.",
       "autologin_success": "Sie sind nun als {_name} angemeldet.",
       "frozen": "Das System befindet sich derzeit im eingefrorenen Modus. Einige Funktionen sind möglicherweise deaktiviert. Um den eingefrorenen Modus zu verlassen, wenden Sie sich bitte an den Support.",
+      "api_required": "Einige Erweiterungen benötigen die API, um funktionieren zu können: {_extensions}. Aktivieren Sie sie in Sicherheit > API-Schlüssel.",
       "in_debug": "Sie befinden sich derzeit im Debug-Modus. Möglicherweise werden vertrauliche Informationen angezeigt. Bitte deaktivieren Sie aus Sicherheitsgründen den Debug-Modus in den allgemeinen Einstellungen.",
       "subheading": "Willkommen auf dem Admin-Dashboard",
       "monthly_usage": "Kumulierter Verbrauch des Monats",
