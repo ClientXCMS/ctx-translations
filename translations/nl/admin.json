@@ -210,6 +210,9 @@
     "level": "Niveau",
     "error_update": "Je kunt geen rol definiëren met een hoger niveau dan de jouwe",
     "error_update_level": "Je kunt een rol met een hoger niveau dan de jouwe niet bewerken",
+    "error_grant": "U kunt alleen machtigingen verlenen die u zelf hebt.",
+    "error_own_role": "U kunt uw eigen rol of een beheerderrol niet wijzigen",
+    "error_higher_account": "U kunt geen account wijzigen of verwijderen waarvan de rol hoger is dan die van u.",
     "admin_help": "Beheerdersrollen hebben toegang tot alle systeemfuncties",
     "subheading": "Hier is de lijst met alle rollen in het systeem",
     "create": {

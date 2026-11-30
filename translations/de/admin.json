@@ -210,6 +210,9 @@
     "level": "Niveau",
     "error_update": "Sie können keine Rolle mit einer höheren Ebene als Ihrer definieren",
     "error_update_level": "Sie können eine Rolle mit einer höheren Ebene als Ihrer nicht bearbeiten",
+    "error_grant": "Sie können nur Berechtigungen gewähren, die Sie selbst besitzen",
+    "error_own_role": "Sie können weder Ihre eigene Rolle noch eine Administratorrolle ändern",
+    "error_higher_account": "Sie können kein Konto ändern oder löschen, dessen Rolle höher ist als Ihre eigene.",
     "admin_help": "Administratorrollen haben Zugriff auf alle Systemfunktionen",
     "subheading": "Hier ist die Liste aller Rollen im System",
     "create": {

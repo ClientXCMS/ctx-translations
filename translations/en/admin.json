@@ -210,6 +210,9 @@
     "level": "Level",
     "error_update": "You cannot define a role with a higher level than yours",
     "error_update_level": "You can't edit a role with a higher level than yours",
+    "error_grant": "You can only grant permissions that you own.",
+    "error_own_role": "You cannot change your own role or an administrator role.",
+    "error_higher_account": "You cannot change or delete an account with a role that is superior to yours.",
     "admin_help": "Administrator roles have access to all system features",
     "subheading": "Here is the list of all the roles in the system",
     "create": {

@@ -273,6 +273,9 @@
       "level": "Nível",
       "error_update": "Você não pode definir uma função com um nível superior ao seu",
       "error_update_level": "Você não pode editar uma função com um nível superior ao seu",
+      "error_grant": "Você só pode conceder permissões que você mesmo possui.",
+      "error_own_role": "Você não pode alterar seu próprio papel ou um papel de administrador",
+      "error_higher_account": "Você não pode alterar ou excluir uma conta cujo papel é superior ao seu.",
       "admin_help": "As funções de administrador têm acesso a todos os recursos do sistema",
       "subheading": "Aqui está a lista de todas as funções no sistema",
       "create": {

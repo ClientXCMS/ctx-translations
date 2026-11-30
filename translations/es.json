@@ -273,6 +273,9 @@
       "level": "Nivel",
       "error_update": "No puede definir un rol con un nivel superior al suyo",
       "error_update_level": "No puedes editar un rol con un nivel superior al tuyo",
+      "error_grant": "Sólo puede otorgar permisos que usted mismo posee.",
+      "error_own_role": "No puede cambiar su propio rol ni un rol de administrador",
+      "error_higher_account": "No puede modificar ni eliminar una cuenta cuyo papel sea superior al suyo.",
       "admin_help": "Los roles de administrador tienen acceso a todas las funciones del sistema",
       "subheading": "Aquí está la lista de todos los roles en el sistema",
       "create": {
