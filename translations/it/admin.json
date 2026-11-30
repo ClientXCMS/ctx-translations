@@ -98,6 +98,7 @@
     "assigned_tickets": "Sei stato assegnato ai seguenti ticket: {_tickets}. Puoi vederli nel centro assistenza.",
     "autologin_success": "Ora hai effettuato l'accesso come {_name}",
     "frozen": "Il sistema è attualmente in modalità bloccata. Alcune funzioni potrebbero essere disabilitate. Per uscire dalla modalità bloccata, contattare l'assistenza.",
+    "license_error": "La verifica del tuo account CLIENTXCMS non è riuscita: {_message}. Le estensioni già installate continuano a funzionare.",
     "api_required": "Alcune estensioni richiedono l'API per funzionare: {_extensions}. Attivala da Sicurezza > chiavi API.",
     "in_debug": "Attualmente si è in modalità di debug. Potrebbero essere visualizzate informazioni sensibili. Per motivi di sicurezza, disabilitare la modalità di debug nelle impostazioni generali.",
     "subheading": "Benvenuto nella dashboard di amministrazione",
@@ -837,7 +838,15 @@
     "domain": "Dominio: {_domain}",
     "last_check": "Ultima verifica {_date}",
     "client_id": "ID cliente",
-    "force": "Verifica della forza"
+    "force": "Verifica della forza",
+    "client_secret": "Cliente segreto",
+    "link_required": "Questa azione richiede un account CLIENTXCMS collegato. Collegare l'account da Impostazioni > Licenza, o aggiornare manualmente (git pull, composer install, php artisan migrate).",
+    "unlinked_title": "Conto CLIENTXCMS non collegato",
+    "unlinked_description": "CLIENTXCMS funziona completamente senza account collegati. Il link consente di installare le estensioni del marketplace, attivare le estensioni a pagamento e ricevere gli aggiornamenti automatici.",
+    "credentials_help": "Recupera il tuo ID cliente e il segreto cliente dal tuo spazio su clientxcms.com.",
+    "link": "Collegare il mio account",
+    "unlink": "Dividere il conto",
+    "unlinked": "L'account CLIENTXCMS è stato disattivato. Le estensioni già installate continuano a funzionare."
   },
   "metadata": {
     "title": "Metadati",

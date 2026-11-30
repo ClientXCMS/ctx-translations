@@ -6,9 +6,10 @@
     "client_id": "ID Kunde",
     "client_secret": "Geheime Kunde",
     "hosting_name": "Name der Gesellschaft",
-    "connect": "sich verbinden",
+    "connect": "Fortsetzung",
+    "oauth_title": "CLIENTXCMS Konto (optional)",
     "locales": "Sprachen",
-    "infolicense": "Um eine Kunden-ID und ein Kundengeheimnis zu erhalten, müssen Sie eine CLIENTXCMS-Lizenz haben. <a href=\" {_link} \" target=\"_blank\" class=\"underline\">Klicken Sie hier, um Ihre IDs kostenlos abzurufen.</a>",
+    "infolicense": "Wenn Sie Ihr Konto verknüpfen, können Sie Marketplace-Erweiterungen installieren und automatische Updates erhalten. Lassen Sie es leer, um es zu ignorieren: Sie können dies später in Einstellungen > Lizenz tun. <a href=\" {_link} \" target=\"_blank\" class=\"underline\">Erholen Sie Ihre IDs kostenlos.</a>",
     "migrationwarning": "Bitte führen Sie \"php artisan migrate --force --seed\" aus, um die Datenbank zu migrieren.",
     "detecteddomain": "Domain erkannt: {_domain}. Vergewissern Sie sich, dass die Domain genau mit der Ihrer Lizenz übereinstimmt (einschließlich der Subdomain, falls zutreffend).",
     "eula": "Durch den Besuch dieser Seite stimmen Sie den Bedingungen der CLIENTXCMS-Lizenz zu, die unter clientxcms.com/eula verfügbar sind."

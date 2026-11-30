@@ -6,9 +6,10 @@
     "client_id": "Client ID",
     "client_secret": "The Secret Client",
     "hosting_name": "Name of company",
-    "connect": "Connect to",
+    "connect": "continued",
+    "oauth_title": "CLIENTXCMS account (optional)",
     "locales": "Languages",
-    "infolicense": "To obtain a customer ID and a customer secret, you must have a CLIENTXCMS license. <a href=\" {_link} \" target=\"_blank\" class=\"underline\">Click here to retrieve your identifiers for free.</a>",
+    "infolicense": "Linking your account allows you to install marketplace extensions and receive automatic updates. Leave empty to ignore: you can do so later in Settings > License. <a href=\" {_link} \" target=\"_blank\" class=\"underline\">Recover your identifiers for free.</a>",
     "migrationwarning": "Please run \"php artisan migrate --force --seed\" to migrate the database.",
     "detecteddomain": "Detected domain: {_domain}. Make sure that the domain exactly matches that of your license (including the subdomain if applicable).",
     "eula": "By viewing this page, you accept the terms of the CLIENTXCMS license available at clientxcms.com/eula."

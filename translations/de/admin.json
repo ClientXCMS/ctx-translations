@@ -98,6 +98,7 @@
     "assigned_tickets": "Sie wurden den folgenden Tickets zugewiesen: {_tickets}. Sie können sie im Hilfezentrum ansehen.",
     "autologin_success": "Sie sind nun als {_name} angemeldet.",
     "frozen": "Das System befindet sich derzeit im eingefrorenen Modus. Einige Funktionen sind möglicherweise deaktiviert. Um den eingefrorenen Modus zu verlassen, wenden Sie sich bitte an den Support.",
+    "license_error": "Die Überprüfung Ihres CLIENTXCMS-Kontos ist gescheitert: {_message}. Die bereits installierten Erweiterungen funktionieren weiterhin.",
     "api_required": "Einige Erweiterungen benötigen die API, um funktionieren zu können: {_extensions}. Aktivieren Sie sie in Sicherheit > API-Schlüssel.",
     "in_debug": "Sie befinden sich derzeit im Debug-Modus. Möglicherweise werden vertrauliche Informationen angezeigt. Bitte deaktivieren Sie aus Sicherheitsgründen den Debug-Modus in den allgemeinen Einstellungen.",
     "subheading": "Willkommen auf dem Admin-Dashboard",
@@ -837,7 +838,15 @@
     "domain": "Bereich: {_domain}",
     "last_check": "Zuletzt überprüft {_date}",
     "client_id": "Client-ID",
-    "force": "Überprüfung erzwingen"
+    "force": "Überprüfung erzwingen",
+    "client_secret": "Geheime Kunde",
+    "link_required": "Verbinden Sie Ihr Konto von Einstellungen > Lizenz oder aktualisieren Sie es manuell (git pull, composer install, php artisan migrate).",
+    "unlinked_title": "CLIENTXCMS nicht verknüpftes Konto",
+    "unlinked_description": "CLIENTXCMS funktioniert vollständig ohne verknüpfte Konten. Der Link ermöglicht es Ihnen, Marketplace-Erweiterungen zu installieren, Ihre kostenpflichtigen Erweiterungen zu aktivieren und automatische Updates zu erhalten.",
+    "credentials_help": "Erhalten Sie Ihre Kunden-ID und Ihr Kundengeheimnis aus Ihrem Bereich auf clientxcms.com wieder.",
+    "link": "Verbinden Sie mein Konto",
+    "unlink": "Teilen Sie das Konto",
+    "unlinked": "Das CLIENTXCMS-Konto wurde deaktiviert. Die bereits installierten Erweiterungen funktionieren weiterhin."
   },
   "metadata": {
     "title": "Metadaten",

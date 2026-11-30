@@ -46,6 +46,7 @@
     "update": "Actualizar",
     "processing_error": "Se ha producido un error, por favor inténtelo de nuevo.",
     "more_details": "Más detalles",
+    "catalog_unavailable": "El catálogo de las extensiones es temporalmente inaccesible. Las extensiones instaladas permanecen listadas y funcionales.",
     "install": "Instalar",
     "reviews": "opiniones",
     "search": "Buscar una extensión",

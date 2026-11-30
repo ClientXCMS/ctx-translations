@@ -6,9 +6,10 @@
     "client_id": "ID do Cliente",
     "client_secret": "Cliente Secreto",
     "hosting_name": "Nome da Sociedade",
-    "connect": "Se Conectar",
+    "connect": "Continuar",
+    "oauth_title": "Conta CLIENTXCMS (opcional)",
     "locales": "Línguas",
-    "infolicense": "Para obter um ID de cliente e um segredo de cliente, você deve ter uma licença CLIENTXCMS. <a href=\" {_link} \" target=\"_blank\" class=\"underline\">Clique aqui para recuperar seus IDs gratuitamente.</a>",
+    "infolicense": "Conectar a sua conta permite instalar as extensões do marketplace e receber as atualizações automáticas. Deixe vazio para ignorar: você pode fazê-lo mais tarde em Configurações > Licença. <a href=\" {_link} \" target=\"_blank\" class=\"underline\">Recuperar seus identificadores gratuitamente.</a>",
     "migrationwarning": "Atenção: o banco de dados não foi migrado. Por favor, execute \"php artisan migrate --force --seed\" para migrar o banco de dados.",
     "detecteddomain": "Domínio detectado: {_domain}. Certifique-se de que o domínio corresponde exatamente ao da sua licença (incluindo o subdomínio, se aplicável).",
     "eula": "Ao consultar esta página, você aceita os termos da licença CLIENTXCMS disponível em clientxcms.com/eula."

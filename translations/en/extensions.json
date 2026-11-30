@@ -46,6 +46,7 @@
     "update": "Update",
     "processing_error": "An error occurred, please try again.",
     "more_details": "More Details",
+    "catalog_unavailable": "The catalog of extensions is temporarily inaccessible. Installed extensions remain listed and functional.",
     "install": "to install",
     "reviews": "opinion",
     "search": "Search for an extension",

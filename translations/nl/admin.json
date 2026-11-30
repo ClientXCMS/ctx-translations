@@ -98,6 +98,7 @@
     "assigned_tickets": "U bent toegewezen aan de volgende tickets: {_tickets}. U kunt ze bekijken in het helpcentrum.",
     "autologin_success": "Je bent nu ingelogd als {_name}",
     "frozen": "Het systeem bevindt zich momenteel in de bevroren modus. Sommige functies zijn mogelijk uitgeschakeld. Neem contact op met de ondersteuning om uit de bevroren modus te komen.",
+    "license_error": "De verificatie van uw CLIENTXCMS-account is mislukt: {_message}. De reeds geïnstalleerde extensies blijven werken.",
     "api_required": "Sommige extensies hebben de API nodig om te werken: {_extensions}. Schakel deze in op Beveiliging > API-sleutels.",
     "in_debug": "U bevindt zich momenteel in de foutopsporingsmodus. Er kan gevoelige informatie worden weergegeven. Schakel om veiligheidsredenen de foutopsporingsmodus uit in de algemene instellingen.",
     "subheading": "Welkom op het beheerdersdashboard",
@@ -837,7 +838,15 @@
     "domain": "Domein: {_domain}",
     "last_check": "Laatst gecontroleerd {_date}",
     "client_id": "Klant-ID",
-    "force": "Verificatie forceren"
+    "force": "Verificatie forceren",
+    "client_secret": "Geheime klant",
+    "link_required": "Dit vereist een gekoppeld CLIENTXCMS-account. Koppel uw account aan in Instellingen > Licentie, of upgrade het handmatig (git pull, composer install, php artisan migrate).",
+    "unlinked_title": "CLIENTXCMS-account niet gekoppeld",
+    "unlinked_description": "CLIENTXCMS werkt volledig zonder gekoppelde accounts. De link maakt het mogelijk om marketplace-extensies te installeren, uw betaalde extensies te activeren en automatische updates te ontvangen.",
+    "credentials_help": "Herstel uw klant-ID en klantgeheim vanuit uw clientxcms.com-ruimte.",
+    "link": "Mijn account koppelen",
+    "unlink": "De rekening splitsen",
+    "unlinked": "Het CLIENTXCMS-account is verwijderd. reeds geïnstalleerde extensies blijven werken."
   },
   "metadata": {
     "title": "Metagegevens",

@@ -98,6 +98,7 @@
     "assigned_tickets": "Se le ha asignado los siguientes tickets: {_tickets}. Puede verlos en el centro de ayuda.",
     "autologin_success": "Ahora ha iniciado sesión como {_name}",
     "frozen": "El sistema se encuentra actualmente en modo congelado. Es posible que algunas funciones estén deshabilitadas. Para salir del modo congelado, póngase en contacto con el servicio de asistencia.",
+    "license_error": "La verificación de su cuenta CLIENTXCMS falló: {_message}. Las extensiones ya instaladas siguen funcionando.",
     "api_required": "Algunas extensiones requieren la API para funcionar: {_extensions}. Haga clic en Seguridad > Llaves de API.",
     "in_debug": "Actualmente se encuentra en modo de depuración. Es posible que se muestre información confidencial. Por razones de seguridad, deshabilite el modo de depuración en la configuración general.",
     "subheading": "Bienvenido al panel de administración",
@@ -837,7 +838,15 @@
     "domain": "Dominio: {_domain}",
     "last_check": "Última comprobación {_date}",
     "client_id": "ID de cliente",
-    "force": "Forzar verificación"
+    "force": "Forzar verificación",
+    "client_secret": "El cliente secreto",
+    "link_required": "Esta acción requiere una cuenta CLIENTXCMS vinculada. Conecte su cuenta desde Configuración > Licencia, o actualice manualmente (git pull, composer install, php artisan migrate).",
+    "unlinked_title": "Cuenta CLIENTXCMS no vinculada",
+    "unlinked_description": "CLIENTXCMS funciona completamente sin cuenta vinculada. El enlace permite instalar las extensiones del mercado, activar sus extensiones pagadas y recibir actualizaciones automáticas.",
+    "credentials_help": "Recupere su ID de cliente y su secreto de cliente desde su área en clientxcms.com.",
+    "link": "Conectar mi cuenta",
+    "unlink": "Dividir la cuenta",
+    "unlinked": "La cuenta CLIENTXCMS ha sido desactivada. Las extensiones ya instaladas siguen funcionando."
   },
   "metadata": {
     "title": "Metadatos",

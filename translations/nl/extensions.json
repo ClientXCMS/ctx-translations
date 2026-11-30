@@ -46,6 +46,7 @@
     "update": "Bijwerken",
     "processing_error": "Er is een fout opgetreden, probeer het alstublieft opnieuw.",
     "more_details": "Meer details",
+    "catalog_unavailable": "De uitbreidingscatalogus is tijdelijk ontoegankelijk. geïnstalleerde uitbreidingen blijven vermeld en functioneel.",
     "install": "Installeren",
     "reviews": "beoordelingen",
     "search": "Zoek een extensie",

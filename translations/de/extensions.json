@@ -46,6 +46,7 @@
     "update": "Aktualisieren",
     "processing_error": "Ein Fehler ist aufgetreten, bitte versuchen Sie es erneut.",
     "more_details": "Mehr Details",
+    "catalog_unavailable": "Der Erweiterungskatalog ist vorübergehend unzugänglich. Die installierten Erweiterungen bleiben aufgelistet und funktional.",
     "install": "Installieren",
     "reviews": "Bewertungen",
     "search": "Eine Erweiterung suchen",
