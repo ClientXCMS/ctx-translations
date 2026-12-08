@@ -39,5 +39,10 @@
         "key": "zh",
         "name": "中文",
         "flag": "https://flagsapi.com/CN/flat/64.png"
+    },
+    "bg_BG": {
+        "key": "bg",
+        "name": "Български",
+        "flag": "https://flagsapi.com/BG/flat/64.png"
     }
 }
