@@ -44,7 +44,9 @@
         "store_mode_tax": {
           "title": "税务模式",
           "tax_included": "含税",
-          "tax_excluded": "不含税"
+          "tax_excluded": "不含税",
+          "excluded": "不含税 (HT)",
+          "included": "含税 (TTC)"
         },
         "store_enabled": "启用商店",
         "store_redirect_url": "重定向 URL（如果禁用）"

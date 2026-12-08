@@ -173,7 +173,8 @@
     "errors": {
       "notfound": "Abschnitt nicht gefunden",
       "advanced_personalization": "Bitte aktivieren Sie das Modul Erweiterte Anpassung, um auf diesen Abschnitt zuzugreifen",
-      "sanitized_content": "Der Inhalt enthält verbotene PHP- oder Blade-Direktiven."
+      "sanitized_content": "Der Inhalt enthält verbotene PHP- oder Blade-Direktiven.",
+      "not_configurable": "Dieser Abschnitt ist nicht konfigurierbar."
     },
     "subheading": "Hier sind die Abschnitte für die Seite {_name}",
     "description": "Passen Sie die Abschnitte des Kundenbereichs an",

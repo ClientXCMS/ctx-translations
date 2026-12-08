@@ -244,7 +244,8 @@
           "title": "Classificação dos serviços",
           "renewals_avg": "Média de renovações"
         }
-      }
+      },
+      "no_staff_stats": "Nenhuma estatística disponível"
     },
     "roles": {
       "is_default_help": "Essa função é a função padrão e não pode ser excluída.",
@@ -267,7 +268,9 @@
       "show": {
         "title": "Planilha de funções {_name}",
         "subheading": "Aqui estão as informações relacionadas a essa função criada em {_date}"
-      }
+      },
+      "error_delete": "Não é possível excluir esta função.",
+      "error_no_permissions": "Não é possível excluir uma função que ainda possui permissões."
     },
     "history": {
       "title": "Histórico",
@@ -318,7 +321,9 @@
         "title": "Envie um e-mail",
         "subheading": "Enviar um e-mail para um cliente ou grupo de clientes",
         "preview": "Visualizar"
-      }
+      },
+      "invalid_emails": "Os seguintes endereços de e-mail são inválidos: {_emails}",
+      "no_valid_emails": "Nenhum endereço de e-mail válido fornecido"
     },
     "products": {
       "tariff": "Tarifa",
@@ -350,7 +355,8 @@
       "config": {
         "btn": "Configurar a oferta",
         "title": "Configurando a oferta",
-        "success": "A configuração da oferta foi registrada com êxito."
+        "success": "A configuração da oferta foi registrada com êxito.",
+        "notfound": "Configuração do produto não encontrada."
       },
       "link": {
         "btn": "Link do pedido"
@@ -477,7 +483,8 @@
       "subheading": "Aqui está a lista de todos os clientes do sistema",
       "delete": {
         "error": "É impossível excluir o cliente porque as faturas ainda estão vinculadas a ele."
-      }
+      },
+      "no_customer": "Nenhum cliente"
     },
     "profile": {
       "show": {
@@ -515,7 +522,9 @@
         "total": "Total incluindo impostos",
         "by_currency": "Detalhe por moeda"
       },
-      "delete_balance_warning": "A exclusão de um crédito não modifica o saldo do cliente."
+      "delete_balance_warning": "A exclusão de um crédito não modifica o saldo do cliente.",
+      "amount": "Valor",
+      "deleted_success": "A nota de crédito {_number} foi excluída com sucesso."
     },
     "invoices": {
       "mass": {
@@ -544,8 +553,13 @@
       "deliveryqueued": "A entrega do produto foi colocada na fila de espera com sucesso",
       "notified": "O cliente foi notificado",
       "regenerate_pdf": "Regenerar PDF",
-      "notify": "Notifique o cliente",
-      "edit": "Editar a fatura",
+      "notify": {
+        "not_pending": "Somente faturas pendentes podem ser notificadas.",
+        "sent": "A notificação foi enviada."
+      },
+      "edit": {
+        "not_pending": "Somente faturas pendentes podem ser modificadas."
+      },
       "deliver": "Entregar",
       "delivered_at": "Entregue em {_date}",
       "cancelled_at": "Cancelado em {_date}",
@@ -568,7 +582,8 @@
         "not_in_draft": "A fatura não está em rascunhos",
         "empty": "Nenhum item foi adicionado a esta fatura",
         "set_in_draft": "A fatura agora é editável.",
-        "invoiceserviceinfo": "Uma fatura existente está disponível para este serviço. Ao adicionar este produto, a fatura #{_id} será cancelada."
+        "invoiceserviceinfo": "Uma fatura existente está disponível para este serviço. Ao adicionar este produto, a fatura #{_id} será cancelada.",
+        "not_in_pending": "A fatura não está pendente."
       },
       "show": {
         "notes": "Notas sobre a fatura",
@@ -632,7 +647,8 @@
       "paidsuccess": "A fatura foi marcada como paga com sucesso",
       "payinvoicebtn": "Debitar",
       "payinvoicetitle": "Pague a conta",
-      "payinvoicedescription": "Cobrar de uma fonte do cliente para pagar a conta."
+      "payinvoicedescription": "Cobrar de uma fonte do cliente para pagar a conta.",
+      "regenerated_pdf_success": "O PDF da fatura foi regenerado com sucesso."
     },
     "admins": {
       "title": "Pessoal",
@@ -793,7 +809,8 @@
             "force_2fa_admin": "Forçar autenticação dupla para administradores",
             "passkeys_enabled": "Autorizar chaves de acesso para clientes",
             "banned_emails_help": "Separados por vírgulas (por exemplo, mailinator.com, yopmail.com, exemple@example.com)",
-            "hash_driver_help": "/!\\ As senhas antigas não serão compatíveis com o novo driver. Você precisa redefinir as senhas de usuário."
+            "hash_driver_help": "/!\\ As senhas antigas não serão compatíveis com o novo driver. Você precisa redefinir as senhas de usuário.",
+            "gdpr_purge_inactive_days_help": "Número de dias de inatividade antes da eliminação dos dados do cliente (GDPR)."
           },
           "success": "As configurações de segurança foram salvas com sucesso."
         }
@@ -881,7 +898,9 @@
       "domain": "Domínio: {_domain}",
       "last_check": "Última verificação {_date}",
       "client_id": "ID do cliente",
-      "force": "Forçar verificação"
+      "force": "Forçar verificação",
+      "invalid": "A licença é inválida.",
+      "support_active": "Suporte ativo até {_date}"
     },
     "metadata": {
       "title": "Metadados",
@@ -924,6 +943,11 @@
       "sources": {
         "allocated": "Capacidade alocada",
         "used": "Consumo real"
+      }
+    },
+    "staffs": {
+      "badge": {
+        "expires_at": "Expira em {_date}"
       }
     }
   },
@@ -1075,7 +1099,9 @@
           "store_mode_tax": {
             "title": "Modo de imposto",
             "tax_included": "Imposto incluído",
-            "tax_excluded": "Imposto excluído"
+            "tax_excluded": "Imposto excluído",
+            "excluded": "Excluindo impostos (HT)",
+            "included": "Imposto incluído (TTC)"
           },
           "store_enabled": "Loja ativada",
           "store_redirect_url": "URL de redirecionamento (se desativada)"
@@ -1153,13 +1179,17 @@
         "balance_addition": "Adição de saldo à fatura",
         "balance_addition_description": "Adição de {_amount} deduzida da fatura.",
         "title": "Crédito",
-        "balance_not_enough": "O saldo não é suficiente para adicioná-lo à fatura."
+        "balance_not_enough": "O saldo não é suficiente para adicioná-lo à fatura.",
+        "disabled": "O pagamento por saldo está desabilitado.",
+        "exceeds_total": "O valor do saldo utilizado excede o total da fatura."
       },
       "credit_notes": "Ativos",
       "credit_note_number": "Número de crédito",
       "amount": "Quantia",
       "reason": "Padrão",
-      "date": "Data"
+      "date": "Data",
+      "not_found": "Fatura não encontrada.",
+      "payment_initiated": "Pagamento iniciado."
     },
     "emails": {
       "index": "Meus e-mails",
@@ -1191,7 +1221,8 @@
         "not_supported": "Este método de pagamento não é suportado",
         "not_found": "Este método de pagamento não foi encontrado",
         "generic": "Um erro ocorreu com este método de pagamento. Por favor, tente novamente mais tarde."
-      }
+      },
+      "redirect_required": "É necessário um redirecionamento para finalizar a adição do meio de pagamento."
     },
     "services": {
       "index": "Meus serviços",
@@ -1321,7 +1352,9 @@
         "answer": "A sua resposta",
         "answer_placeholder": "Introduza a sua resposta secreta...",
         "save": "Guardar a pergunta",
-        "update": "Atualizar a pergunta"
+        "update": "Atualizar a pergunta",
+        "answer_help": "A resposta à sua pergunta de segurança.",
+        "wrong_answer": "A resposta à pergunta de segurança está incorreta."
       },
       "delete": {
         "title": "Eliminar a minha conta",
@@ -1399,8 +1432,12 @@
         "trusted_device_revoked": "Dispositivo confiável revogado.",
         "trusted_devices_revoke_all": "Revogar tudo",
         "trusted_devices_revoked_all": "Todos os dispositivos confiáveis ​​foram revogados.",
-        "connected_accounts": "Contas conectadas"
-      }
+        "connected_accounts": "Contas conectadas",
+        "already_enabled": "A autenticação dupla já está ativada.",
+        "not_enabled": "A autenticação dupla não está ativada."
+      },
+      "changepassword": "Sua senha foi alterada com sucesso.",
+      "security_question_removed": "A pergunta de segurança foi removida."
     },
     "pending_invoices": "{_count} fatura(s) aguardando pagamento. Pague-os para evitar uma interrupção do serviço.",
     "subusers": {
@@ -1451,13 +1488,32 @@
         "invitation_accepted": "O convite foi aceito.",
         "service_required": "Selecione pelo menos um serviço ou permita todos os serviços.",
         "service_permission_required": "Selecione pelo menos uma permissão de serviço.",
-        "service_access_updated": "O acesso ao serviço foi atualizado."
+        "service_access_updated": "O acesso ao serviço foi atualizado.",
+        "invitation_email_mismatch": "Este convite destina-se a outro endereço de e-mail.",
+        "invitation_invalid": "Este convite é inválido ou expirou.",
+        "invitation_unavailable": "Este convite não está mais disponível.",
+        "must_verify_email": "Você deve verificar seu endereço de e-mail para aceitar este convite."
       },
       "mail": {
         "invitation_subject": "Convite para acessar uma conta",
         "invitation_body": "Você foi convidado para acessar a conta de :name. Abra este link: :url",
         "access_subject": "Acesso à conta concedido",
         "access_body": "Agora você tem acesso à conta de :name. Abra este link: :url"
+      },
+      "confirm": {
+        "accept_button": "Aceite o convite",
+        "decline_button": "Recusar",
+        "decline_confirm": "Tem certeza de que deseja recusar este convite?",
+        "details": "Detalhes do convite",
+        "expires_at": "Expira",
+        "owner": "Proprietário",
+        "permissions": "Permissões",
+        "scope": "Perímetro",
+        "scope_all_services": "Todos os serviços",
+        "scope_none": "Nenhum serviço específico",
+        "subtitle": "{_owner} convidou você para gerenciar seus serviços",
+        "title": "Convite para gerenciar serviços",
+        "warning": "Ao aceitar, você poderá acessar os serviços listados de acordo com as permissões concedidas."
       }
     },
     "logout": "Logout",
@@ -1485,7 +1541,8 @@
       "account_suspended": "A sua conta foi suspensa pela razão {_reason}. Por favor, contacte-nos para mais informações.",
       "service_name_updated": "O nome do serviço foi atualizado",
       "service_billing_updated": "As informações de cobrança foram atualizadas",
-      "email_must_be_verified": "Seu endereço de e-mail deve ser verificado para acessar esta página"
+      "email_must_be_verified": "Seu endereço de e-mail deve ser verificado para acessar esta página",
+      "service_upgrade_not_allowed": "Não é permitida a melhoria deste serviço."
     },
     "dashboard": {
       "monthly_usage": "Consumo acumulado neste mês"
@@ -1498,7 +1555,8 @@
         "download": "Baixar meus dados (ZIP)",
         "btn": "Gerar exportação de dados",
         "expired": "O link de download expirou ou o arquivo não existe mais.",
-        "info": "Por motivos de segurança, o link de download gerado é temporário e expira após 24 horas."
+        "info": "Por motivos de segurança, o link de download gerado é temporário e expira após 24 horas.",
+        "throttled": "Você já solicitou uma exportação recentemente. Por favor, tente novamente mais tarde."
       }
     }
   },
@@ -1850,7 +1908,8 @@
       "disabled": "A extensão foi desativada com sucesso.",
       "updated": "A extensão foi atualizada com sucesso.",
       "uninstalled": "A extensão foi desinstalada com sucesso.",
-      "uninstall_must_disable_first": "A extensão deve ser desativada antes de ser desinstalada."
+      "uninstall_must_disable_first": "A extensão deve ser desativada antes de ser desinstalada.",
+      "uninstall_failed": "Falha na desinstalação."
     }
   },
   "lang.fr.global": {
@@ -1983,7 +2042,9 @@
       "sent": "Enviado",
       "converted": "Convertido",
       "accepted": "Aceite",
-      "refused": "Recusado"
+      "refused": "Recusado",
+      "delivered": "Entregue",
+      "inactive": "Inativo"
     },
     "next": "Seguinte",
     "send": "Enviar",
@@ -2064,7 +2125,15 @@
     "reopen": "Reabrir",
     "roles": "Funções",
     "staffs": "Equipa",
-    "unblock": "Desbloquear"
+    "unblock": "Desbloquear",
+    "basket": "Cesta",
+    "from": "De",
+    "groupcannotdeleted": "Este grupo não pode ser excluído.",
+    "id": "ID",
+    "mass_actions": "Ações de grupo",
+    "never": "Nunca",
+    "test": "Teste",
+    "until": "Até"
   },
   "lang.fr.helpdesk": {
     "subject": "Assunto",
@@ -2118,7 +2187,8 @@
           "added": "O comentário foi adicionado",
           "add_comment": "Adicionar um comentário",
           "deleted": "O comentário foi removido"
-        }
+        },
+        "staff": "Membro da equipe"
       },
       "create": {
         "index": "Novo bilhete",
@@ -2128,7 +2198,12 @@
         "send": "Enviar",
         "relatednone": "Nenhum",
         "messagehelp": "Forneça o máximo de detalhes possível para nos ajudar a resolver seu problema."
-      }
+      },
+      "not_found": "Bilhete não encontrado.",
+      "staff": "Pessoal",
+      "ticket_closed_reply": "Incapaz de responder a um ticket fechado.",
+      "ticket_created": "Seu ticket foi criado.",
+      "ticket_message_cannot_edit": "Esta mensagem não pode ser editada."
     },
     "admin": {
       "title": "Central de Ajuda",
@@ -2184,6 +2259,15 @@
         "create": {
           "title": "Criar um ticket",
           "subheading": "Criar um novo ticket para um cliente"
+        },
+        "sla": {
+          "breached": "SLA excedido",
+          "breached_by": "em {_mins} min",
+          "due_in": "Vencimento em {_mins} min",
+          "first_response": "Primeira resposta",
+          "met": "SLA respeitado",
+          "resolution": "Resolução",
+          "title": "ELA"
         }
       },
       "departments": {
@@ -2224,6 +2308,9 @@
       "staff_reply": "Resposta do suporte",
       "you": "Você",
       "closed_notice": "Este ticket foi fechado. Abra um novo se tiver outra questão."
+    },
+    "tickets": {
+      "customer_not_found": "Cliente não encontrado."
     }
   },
   "lang.fr.http-statuses": {
@@ -2690,7 +2777,8 @@
       "errors": {
         "notfound": "Seção não encontrada",
         "advanced_personalization": "Ative o módulo de Personalização Avançada para acessar esta seção",
-        "sanitized_content": "O conteúdo contém diretivas PHP ou Blade proibidas."
+        "sanitized_content": "O conteúdo contém diretivas PHP ou Blade proibidas.",
+        "not_configurable": "Esta seção não é configurável."
       },
       "subheading": "Aqui estão as seções para a página {_name}",
       "description": "Personalize as seções da área do cliente",
@@ -3083,7 +3171,11 @@
           "state_preview": "Visão geral das mudanças",
           "state_applied": "Alterações aplicadas",
           "state_failed": "Falha",
-          "state_completed": "Finalizado"
+          "state_completed": "Finalizado",
+          "filtered_catalog_unsupported": "O catálogo filtrado não é suportado por este registrador.",
+          "form_errors_help": "Corrija os erros abaixo e tente novamente.",
+          "form_errors_title": "Erros de formulário",
+          "nameservers_minimum": "São necessários pelo menos dois servidores de nomes."
         }
       },
       "servers": {
@@ -3219,7 +3311,9 @@
           "upgrade_types": {
             "invoice": "Gerar uma fatura a ser paga pelo cliente",
             "no_invoice": "Melhore o serviço sem cobrança"
-          }
+          },
+          "new_product": "Novo produto",
+          "old_product": "Produto antigo"
         },
         "delivery": {
           "btn": "Entregando o serviço",
@@ -3401,6 +3495,10 @@
           "custom": "Costume"
         }
       }
+    },
+    "service": "Serviço",
+    "services": {
+      "not_found": "Serviço não encontrado."
     }
   },
   "lang.fr.recurring": {
@@ -3448,7 +3546,8 @@
       "removed": "Este produto foi removido do seu carrinho",
       "added": "Este produto foi adicionado ao seu carrinho de compras",
       "quantity_changed": "A quantidade foi alterada",
-      "already_ordered": "Você já solicitou um serviço {_product}"
+      "already_ordered": "Você já solicitou um serviço {_product}",
+      "validation_failed": "Falha na validação do carrinho."
     },
     "checkout": {
       "title": "Ordem",
@@ -3465,7 +3564,10 @@
       "choose_payment_method": "Meios de pagamento registrados",
       "payment_method_not_found": "Método de pagamento não encontrado",
       "not_use_payment_method": "Não use um meio de pagamento registrado",
-      "choose_payment_method_description": "Você pode escolher um meio de pagamento cadastrado para evitar ter que inserir suas informações de pagamento em cada pedido."
+      "choose_payment_method_description": "Você pode escolher um meio de pagamento cadastrado para evitar ter que inserir suas informações de pagamento em cada pedido.",
+      "empty": "O seu carrinho está vazio.",
+      "mustbeconfirmed": "Você deve confirmar seu pedido.",
+      "redirecting": "Redirecionamento para pagamento..."
     },
     "product": {
       "setupmessage": "Primeiro pagamento de {_first} {_currency} {_tax} e depois {_recurring} {_currency} {_tax} por {_unit}",
@@ -3473,7 +3575,9 @@
       "freemessage": "Este produto é gratuito até ser cancelado ou expirar.",
       "outofstock": "Esgotado",
       "personalized": "Costume",
-      "noproduct": "Nenhum produto encontrado"
+      "noproduct": "Nenhum produto encontrado",
+      "new": "Novo produto",
+      "old": "Produto antigo"
     },
     "config": {
       "title": "Configure sua oferta",

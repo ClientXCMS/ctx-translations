@@ -285,7 +285,11 @@
         "state_preview": "Resumen de cambios",
         "state_applied": "Cambios aplicados",
         "state_failed": "Falla",
-        "state_completed": "Finalizado"
+        "state_completed": "Finalizado",
+        "filtered_catalog_unsupported": "Este registrador no admite el catálogo filtrado.",
+        "form_errors_help": "Corrija los errores siguientes y vuelva a intentarlo.",
+        "form_errors_title": "Errores de forma",
+        "nameservers_minimum": "Se requieren al menos dos servidores de nombres."
       }
     },
     "servers": {
@@ -421,7 +425,9 @@
         "upgrade_types": {
           "invoice": "Generar una factura a pagar por el cliente",
           "no_invoice": "Mejorar el servicio sin facturación"
-        }
+        },
+        "new_product": "Producto nuevo",
+        "old_product": "Producto antiguo"
       },
       "delivery": {
         "btn": "Prestación del servicio",
@@ -603,5 +609,9 @@
         "custom": "Personalizado"
       }
     }
+  },
+  "service": "Servicio",
+  "services": {
+    "not_found": "Servicio no encontrado."
   }
 }

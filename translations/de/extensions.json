@@ -88,6 +88,7 @@
     "disabled": "Die Erweiterung wurde erfolgreich deaktiviert.",
     "updated": "Die Erweiterung wurde erfolgreich aktualisiert.",
     "uninstalled": "Die Erweiterung wurde erfolgreich deinstalliert.",
-    "uninstall_must_disable_first": "Die Erweiterung muss vor der Deinstallation deaktiviert werden."
+    "uninstall_must_disable_first": "Die Erweiterung muss vor der Deinstallation deaktiviert werden.",
+    "uninstall_failed": "Deinstallation fehlgeschlagen."
   }
 }

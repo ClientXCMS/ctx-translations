@@ -224,7 +224,11 @@
         "state_preview": "变更概览",
         "state_applied": "已应用更改",
         "state_failed": "失败",
-        "state_completed": "完成的"
+        "state_completed": "完成的",
+        "filtered_catalog_unsupported": "此注册商不支持过滤目录。",
+        "form_errors_help": "更正以下错误并重试。",
+        "form_errors_title": "表格错误",
+        "nameservers_minimum": "至少需要两个名称服务器。"
       }
     },
     "servers": {
@@ -359,7 +363,9 @@
         "upgrade_types": {
           "invoice": "生成要由客户支付的发票",
           "no_invoice": "改进无计费服务"
-        }
+        },
+        "new_product": "新产品",
+        "old_product": "旧产品"
       },
       "delivery": {
         "btn": "提供服务",
@@ -541,5 +547,9 @@
         "custom": "自定义"
       }
     }
+  },
+  "service": "服务",
+  "services": {
+    "not_found": "未找到服务。"
   }
 }

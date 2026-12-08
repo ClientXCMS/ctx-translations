@@ -44,7 +44,9 @@
                 "store_mode_tax": {
                     "title": "Режим на данъчно облагане",
                     "tax_included": "Данъкът е включен",
-                    "tax_excluded": "Данъкът не е включен"
+                    "tax_excluded": "Данъкът не е включен",
+                    "excluded": "Без данък (HT)",
+                    "included": "С включен данък (TTC)"
                 },
                 "store_enabled": "Магазинът е активиран",
                 "store_redirect_url": "URL адрес за пренасочване (ако е деактивиран)"

@@ -48,13 +48,17 @@
       "balance_addition": "Addition of balance to the invoice",
       "balance_addition_description": "Addition of {_amount} deducted from the invoice.",
       "title": "Credit",
-      "balance_not_enough": "The balance is not enough to add it to the invoice."
+      "balance_not_enough": "The balance is not enough to add it to the invoice.",
+      "disabled": "Payment by balance is disabled.",
+      "exceeds_total": "The balance amount used exceeds the invoice total."
     },
     "credit_notes": "Assets",
     "credit_note_number": "Credit number",
     "amount": "Amount",
     "reason": "Pattern",
-    "date": "Date"
+    "date": "Date",
+    "not_found": "Invoice not found.",
+    "payment_initiated": "Payment initiated."
   },
   "emails": {
     "index": "My emails",
@@ -86,7 +90,8 @@
       "not_supported": "This payment method is not supported",
       "not_found": "This payment method was not found",
       "generic": "An error occurred with this payment method. Please try again later."
-    }
+    },
+    "redirect_required": "A redirection is required to finalize the addition of the payment method."
   },
   "services": {
     "index": "My services",
@@ -216,7 +221,9 @@
       "answer": "Your answer",
       "answer_placeholder": "Enter your secret answer...",
       "save": "Save the question",
-      "update": "Update the question"
+      "update": "Update the question",
+      "answer_help": "The answer to your security question.",
+      "wrong_answer": "The answer to the security question is incorrect."
     },
     "delete": {
       "title": "Delete my account",
@@ -294,8 +301,12 @@
       "trusted_device_revoked": "Trusted device revoked.",
       "trusted_devices_revoke_all": "Revoke all",
       "trusted_devices_revoked_all": "All trusted devices have been revoked.",
-      "connected_accounts": "Connected accounts"
-    }
+      "connected_accounts": "Connected accounts",
+      "already_enabled": "Double authentication is already activated.",
+      "not_enabled": "Double authentication is not activated."
+    },
+    "changepassword": "Your password has been successfully changed.",
+    "security_question_removed": "The security question has been removed."
   },
   "pending_invoices": "{_count} invoice(s) awaiting payment. Please pay them to avoid a service interruption.",
   "subusers": {
@@ -346,13 +357,32 @@
       "invitation_accepted": "The invitation was accepted.",
       "service_required": "Select at least one service or allow all services.",
       "service_permission_required": "Select at least one service permission.",
-      "service_access_updated": "Access to the service has been updated."
+      "service_access_updated": "Access to the service has been updated.",
+      "invitation_email_mismatch": "This invitation is intended for another email address.",
+      "invitation_invalid": "This invitation is invalid or has expired.",
+      "invitation_unavailable": "This invitation is no longer available.",
+      "must_verify_email": "You must verify your email address to accept this invitation."
     },
     "mail": {
       "invitation_subject": "Invitation to access an account",
       "invitation_body": "You have been invited to access :name's account. Open this link: :url",
       "access_subject": "Account access granted",
       "access_body": "You now have access to :name's account. Open this link: :url"
+    },
+    "confirm": {
+      "accept_button": "Accept the invitation",
+      "decline_button": "Refuse",
+      "decline_confirm": "Are you sure you want to decline this invitation?",
+      "details": "Invitation details",
+      "expires_at": "Expires",
+      "owner": "Owner",
+      "permissions": "Permissions",
+      "scope": "Perimeter",
+      "scope_all_services": "All services",
+      "scope_none": "No specific service",
+      "subtitle": "{_owner} has invited you to manage its services",
+      "title": "Invitation to manage services",
+      "warning": "By accepting, you will be able to access the services listed according to the permissions granted."
     }
   },
   "logout": "Logout",
@@ -380,7 +410,8 @@
     "account_suspended": "Your account has been suspended for the following reason: {_reason}",
     "service_name_updated": "The name of the service has been updated",
     "service_billing_updated": "Billing information has been updated",
-    "email_must_be_verified": "Your email address must be verified to access this page"
+    "email_must_be_verified": "Your email address must be verified to access this page",
+    "service_upgrade_not_allowed": "Improvement of this service is not permitted."
   },
   "dashboard": {
     "monthly_usage": "Cumulative consumption this month"
@@ -393,7 +424,8 @@
       "download": "Download my data (ZIP)",
       "btn": "Generate data export",
       "expired": "The download link has expired or the file no longer exists.",
-      "info": "For security reasons, the generated download link is temporary and expires after 24 hours."
+      "info": "For security reasons, the generated download link is temporary and expires after 24 hours.",
+      "throttled": "You have already requested an export recently. Please try again later."
     }
   }
 }

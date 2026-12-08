@@ -44,7 +44,9 @@
         "store_mode_tax": {
           "title": "Tax mode",
           "tax_included": "Tax included",
-          "tax_excluded": "Tax excluded"
+          "tax_excluded": "Tax excluded",
+          "excluded": "Excluding tax (HT)",
+          "included": "Tax included (TTC)"
         },
         "store_enabled": "Store enabled",
         "store_redirect_url": "Redirect URL (if disabled)"

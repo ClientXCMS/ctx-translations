@@ -173,7 +173,8 @@
     "errors": {
       "notfound": "未找到部分",
       "advanced_personalization": "请启用 Advanced Customization 模块以访问此部分",
-      "sanitized_content": "内容包含被禁止的 PHP 或 Blade 指令。"
+      "sanitized_content": "内容包含被禁止的 PHP 或 Blade 指令。",
+      "not_configurable": "此部分不可配置。"
     },
     "subheading": "以下是 {_name} 页面的各个部分",
     "description": "自定义 Customer Area 的各个部分",

@@ -27,7 +27,8 @@
     "removed": "Este producto ha sido eliminado de su carrito",
     "added": "Este producto ha sido añadido a tu cesta de la compra",
     "quantity_changed": "La cantidad ha sido cambiada",
-    "already_ordered": "Ya ha solicitado un servicio {_product}"
+    "already_ordered": "Ya ha solicitado un servicio {_product}",
+    "validation_failed": "Falló la validación del carrito."
   },
   "checkout": {
     "title": "Orden",
@@ -44,7 +45,10 @@
     "choose_payment_method": "Medios de pago registrados",
     "payment_method_not_found": "Método de pago no encontrado",
     "not_use_payment_method": "No usar un medio de pago registrado",
-    "choose_payment_method_description": "Puedes elegir un método de pago guardado para evitar tener que ingresar tu información de pago en cada pedido."
+    "choose_payment_method_description": "Puedes elegir un método de pago guardado para evitar tener que ingresar tu información de pago en cada pedido.",
+    "empty": "Su cesta está vacía.",
+    "mustbeconfirmed": "Debes confirmar tu pedido.",
+    "redirecting": "Redirección al pago..."
   },
   "product": {
     "setupmessage": "Primer pago de {_first} {_currency} {_tax} luego {_recurring} {_currency} {_tax} por {_unit}",
@@ -52,7 +56,9 @@
     "freemessage": "Este producto es gratuito hasta que se cancele o caduque.",
     "outofstock": "Agotado",
     "personalized": "Personalizado",
-    "noproduct": "No se han encontrado productos"
+    "noproduct": "No se han encontrado productos",
+    "new": "Producto nuevo",
+    "old": "Producto antiguo"
   },
   "config": {
     "title": "Configurar la oferta",

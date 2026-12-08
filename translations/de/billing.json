@@ -44,7 +44,9 @@
         "store_mode_tax": {
           "title": "Steuerart",
           "tax_included": "Inklusive Steuer",
-          "tax_excluded": "Steuer ausgeschlossen"
+          "tax_excluded": "Steuer ausgeschlossen",
+          "excluded": "Ohne Steuer (HT)",
+          "included": "Inklusive Mehrwertsteuer (TTC)"
         },
         "store_enabled": "Shop aktiviert",
         "store_redirect_url": "Weiterleitungs-URL (wenn deaktiviert)"

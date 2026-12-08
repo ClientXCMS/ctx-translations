@@ -173,7 +173,8 @@
     "errors": {
       "notfound": "Seção não encontrada",
       "advanced_personalization": "Ative o módulo de Personalização Avançada para acessar esta seção",
-      "sanitized_content": "O conteúdo contém diretivas PHP ou Blade proibidas."
+      "sanitized_content": "O conteúdo contém diretivas PHP ou Blade proibidas.",
+      "not_configurable": "Esta seção não é configurável."
     },
     "subheading": "Aqui estão as seções para a página {_name}",
     "description": "Personalize as seções da área do cliente",

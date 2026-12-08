@@ -88,6 +88,7 @@
     "disabled": "L'estensione è stata disattivata con successo.",
     "updated": "L'estensione è stata aggiornata con successo.",
     "uninstalled": "L'estensione è stata disinstallata con successo.",
-    "uninstall_must_disable_first": "L'estensione deve essere disabilitata prima di essere disinstallata."
+    "uninstall_must_disable_first": "L'estensione deve essere disabilitata prima di essere disinstallata.",
+    "uninstall_failed": "Disinstallazione fallita."
   }
 }

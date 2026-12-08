@@ -50,7 +50,8 @@
         "added": "评论已添加",
         "add_comment": "添加评论",
         "deleted": "评论已被删除"
-      }
+      },
+      "staff": "职员"
     },
     "create": {
       "index": "新票",
@@ -60,7 +61,12 @@
       "send": "发送",
       "relatednone": "没有",
       "messagehelp": "请提供尽可能多的详细信息，以帮助我们解决您的问题。"
-    }
+    },
+    "not_found": "未找到票证。 \n第24条 工作人员\n第 25 条 人员",
+    "staff": "职员",
+    "ticket_closed_reply": "无法回复已关闭的工单。",
+    "ticket_created": "您的票证已创建。",
+    "ticket_message_cannot_edit": "此消息无法编辑。"
   },
   "admin": {
     "title": "帮助中心",
@@ -116,6 +122,15 @@
       "create": {
         "title": "创建工单",
         "subheading": "为客户创建新工单"
+      },
+      "sla": {
+        "breached": "超出 SLA",
+        "breached_by": "超出 {_mins} 分钟",
+        "due_in": "{_mins} 分钟后到期",
+        "first_response": "第一反应",
+        "met": "SLA 受到尊重",
+        "resolution": "解决",
+        "title": "肌萎缩侧索硬化症"
       }
     },
     "departments": {
@@ -156,5 +171,8 @@
     "staff_reply": "支持回复",
     "you": "您",
     "closed_notice": "此工单已关闭。如有其他问题，请新建工单。"
+  },
+  "tickets": {
+    "customer_not_found": "未找到客户。"
   }
 }

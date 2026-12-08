@@ -183,7 +183,8 @@
         "title": "服务分类",
         "renewals_avg": "平均续订数"
       }
-    }
+    },
+    "no_staff_stats": "无可用统计数据"
   },
   "roles": {
     "is_default_help": "此角色是默认角色，无法删除。",
@@ -206,7 +207,9 @@
     "show": {
       "title": "角色表 {_name}",
       "subheading": "以下是与在 {_date} 上创建的此角色相关的信息"
-    }
+    },
+    "error_delete": "无法删除该角色。",
+    "error_no_permissions": "无法删除仍具有权限的角色。"
   },
   "history": {
     "title": "历史记录",
@@ -257,7 +260,9 @@
       "title": "发送电子邮件",
       "subheading": "向客户或客户组发送电子邮件",
       "preview": "预览"
-    }
+    },
+    "invalid_emails": "以下电子邮件地址无效：{_emails}",
+    "no_valid_emails": "未提供有效的电子邮件地址"
   },
   "products": {
     "tariff": "资费",
@@ -289,7 +294,8 @@
     "config": {
       "btn": "配置产品/服务",
       "title": "配置选件",
-      "success": "选件配置已成功注册。"
+      "success": "选件配置已成功注册。",
+      "notfound": "未找到产品配置。"
     },
     "link": {
       "btn": "订单链接"
@@ -416,7 +422,8 @@
     "subheading": "以下是该系统的所有客户列表",
     "delete": {
       "error": "无法删除客户，因为发票仍与该客户相关联。"
-    }
+    },
+    "no_customer": "没有顾客"
   },
   "profile": {
     "show": {
@@ -454,7 +461,9 @@
       "total": "含税合计",
       "by_currency": "按货币分类的详细信息"
     },
-    "delete_balance_warning": "删除信用不会修改客户的余额。"
+    "delete_balance_warning": "删除信用不会修改客户的余额。",
+    "amount": "金额",
+    "deleted_success": "贷方票据 {_number} 已成功删除。"
   },
   "invoices": {
     "mass": {
@@ -483,8 +492,13 @@
     "deliveryqueued": "产品交付已成功加入队列",
     "notified": "客户已收到通知",
     "regenerate_pdf": "重新生成 PDF",
-    "notify": "通知客户",
-    "edit": "编辑发票",
+    "notify": {
+      "not_pending": "只能通知待处理的发票。",
+      "sent": "通知已发送。"
+    },
+    "edit": {
+      "not_pending": "只能修改待处理的发票。"
+    },
     "deliver": "交货",
     "delivered_at": "交付于{_date}",
     "cancelled_at": "取消于{_date}",
@@ -507,7 +521,8 @@
       "not_in_draft": "发票不是草稿",
       "empty": "此发票中未添加任何项目",
       "set_in_draft": "发票现在是可编辑的。",
-      "invoiceserviceinfo": "此服务可以使用现有发票。添加此产品后，发票 #{_id} 将被取消。"
+      "invoiceserviceinfo": "此服务可以使用现有发票。添加此产品后，发票 #{_id} 将被取消。",
+      "not_in_pending": "发票未待处理。"
     },
     "show": {
       "notes": "发票上的注释",
@@ -571,7 +586,8 @@
     "paidsuccess": "发票已标记为已成功支付",
     "payinvoicebtn": "借方",
     "payinvoicetitle": "支付账单",
-    "payinvoicedescription": "从客户来源收取费用以支付账单。"
+    "payinvoicedescription": "从客户来源收取费用以支付账单。",
+    "regenerated_pdf_success": "发票的 PDF 已成功重新生成。"
   },
   "admins": {
     "title": "员工",
@@ -726,7 +742,8 @@
           "force_2fa_admin": "强制管理员进行双重身份验证",
           "passkeys_enabled": "为客户端授权访问密钥",
           "banned_emails_help": "用逗号分隔（例如 mailinator.com、yopmail.com exemple@example.com）",
-          "hash_driver_help": "/！\\ 旧密码将与新驱动程序不兼容。您需要重置用户密码。"
+          "hash_driver_help": "/！\\ 旧密码将与新驱动程序不兼容。您需要重置用户密码。",
+          "gdpr_purge_inactive_days_help": "清除客户数据 (GDPR) 之前的不活动天数。"
         },
         "success": "安全设置已成功保存。"
       }
@@ -814,7 +831,9 @@
     "domain": "域：{_domain}",
     "last_check": "上次检查 {_date}",
     "client_id": "客户端 ID",
-    "force": "强制验证"
+    "force": "强制验证",
+    "invalid": "许可证无效。",
+    "support_active": "支持活动直至 {_date}"
   },
   "metadata": {
     "title": "元数据",
@@ -856,6 +875,11 @@
     "sources": {
       "allocated": "分配容量",
       "used": "实际消耗量"
+    }
+  },
+  "staffs": {
+    "badge": {
+      "expires_at": "于 {_date} 到期"
     }
   }
 }

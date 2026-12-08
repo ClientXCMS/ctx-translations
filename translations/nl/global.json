@@ -128,7 +128,9 @@
     "sent": "Verzonden",
     "converted": "Geconverteerd",
     "accepted": "Geaccepteerd",
-    "refused": "Geweigerd"
+    "refused": "Geweigerd",
+    "delivered": "Geleverd",
+    "inactive": "Inactief"
   },
   "next": "Volgend",
   "send": "Versturen",
@@ -209,5 +211,13 @@
   "reopen": "Heropenen",
   "roles": "Rollen",
   "staffs": "Personeel",
-  "unblock": "Deblokkeren"
+  "unblock": "Deblokkeren",
+  "basket": "Mandje",
+  "from": "Van",
+  "groupcannotdeleted": "Deze groep kan niet worden verwijderd.",
+  "id": "Identificatie",
+  "mass_actions": "Groepsacties",
+  "never": "Nooit",
+  "test": "Test",
+  "until": "Tot"
 }

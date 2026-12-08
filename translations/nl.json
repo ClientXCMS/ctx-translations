@@ -244,7 +244,8 @@
           "title": "Classificatie van diensten",
           "renewals_avg": "Gemiddelde verlengingen"
         }
-      }
+      },
+      "no_staff_stats": "Geen statistieken beschikbaar"
     },
     "roles": {
       "is_default_help": "Deze rol is de standaardrol en kan niet worden verwijderd.",
@@ -267,7 +268,9 @@
       "show": {
         "title": "Rol blad {_name}",
         "subheading": "Hier is de informatie met betrekking tot deze rol die is gemaakt op {_date}"
-      }
+      },
+      "error_delete": "Kan deze rol niet verwijderen.",
+      "error_no_permissions": "Kan een rol die nog steeds rechten heeft, niet verwijderen."
     },
     "history": {
       "title": "Systeem geschiedenis",
@@ -318,7 +321,9 @@
         "title": "Stuur een e-mail",
         "subheading": "Een e-mail sturen naar een klant of groep klanten",
         "preview": "Voorbeeld"
-      }
+      },
+      "invalid_emails": "De volgende e-mailadressen zijn ongeldig: {_emails}",
+      "no_valid_emails": "Geen geldig e-mailadres opgegeven"
     },
     "products": {
       "tariff": "Tarief",
@@ -350,7 +355,8 @@
       "config": {
         "btn": "Configureer de aanbieding",
         "title": "Het aanbod configureren",
-        "success": "De configuratie van de aanbieding is succesvol geregistreerd."
+        "success": "De configuratie van de aanbieding is succesvol geregistreerd.",
+        "notfound": "Productconfiguratie niet gevonden."
       },
       "link": {
         "btn": "Bestel Link"
@@ -477,7 +483,8 @@
       "subheading": "Hier is de lijst van alle klanten van het systeem",
       "delete": {
         "error": "Het is onmogelijk om de klant te verwijderen omdat er nog facturen aan gekoppeld zijn."
-      }
+      },
+      "no_customer": "Geen klanten"
     },
     "profile": {
       "show": {
@@ -515,7 +522,9 @@
         "total": "Totaal inclusief belasting",
         "by_currency": "Detail per valuta"
       },
-      "delete_balance_warning": "Het verwijderen van een tegoed heeft geen invloed op het saldo van de klant."
+      "delete_balance_warning": "Het verwijderen van een tegoed heeft geen invloed op het saldo van de klant.",
+      "amount": "Bedrag",
+      "deleted_success": "Creditnota {_number} is succesvol verwijderd."
     },
     "invoices": {
       "mass": {
@@ -544,8 +553,13 @@
       "deliveryqueued": "De levering van het product is succesvol in de wachtrij geplaatst",
       "notified": "De klant is op de hoogte gebracht",
       "regenerate_pdf": "PDF regenereren",
-      "notify": "De klant op de hoogte stellen",
-      "edit": "De factuur bewerken",
+      "notify": {
+        "not_pending": "Alleen openstaande facturen kunnen worden aangemeld.",
+        "sent": "De melding is verzonden."
+      },
+      "edit": {
+        "not_pending": "Alleen openstaande facturen kunnen worden gewijzigd."
+      },
       "deliver": "Leveren",
       "delivered_at": "Afgeleverd op {_date}",
       "cancelled_at": "Geannuleerd op {_date}",
@@ -568,7 +582,8 @@
         "not_in_draft": "De factuur is niet in concept",
         "empty": "Er zijn geen artikelen aan deze factuur toegevoegd",
         "set_in_draft": "De factuur kan nu worden bewerkt.",
-        "invoiceserviceinfo": "Voor deze service is een bestaande factuur beschikbaar. Door dit product toe te voegen, wordt de factuur #{_id} geannuleerd."
+        "invoiceserviceinfo": "Voor deze service is een bestaande factuur beschikbaar. Door dit product toe te voegen, wordt de factuur #{_id} geannuleerd.",
+        "not_in_pending": "De factuur is niet in behandeling."
       },
       "show": {
         "notes": "Opmerkingen op de factuur",
@@ -632,7 +647,8 @@
       "paidsuccess": "De factuur is gemarkeerd als succesvol betaald",
       "payinvoicebtn": "Debiteren",
       "payinvoicetitle": "Betaal de rekening",
-      "payinvoicedescription": "Breng kosten in rekening bij een klant om de rekening te betalen."
+      "payinvoicedescription": "Breng kosten in rekening bij een klant om de rekening te betalen.",
+      "regenerated_pdf_success": "De PDF van de factuur is succesvol opnieuw gegenereerd."
     },
     "admins": {
       "title": "Persoonlijk",
@@ -793,7 +809,8 @@
             "force_2fa_admin": "Forceer dubbele authenticatie voor beheerders",
             "passkeys_enabled": "Autoriseer toegangssleutels voor klanten",
             "banned_emails_help": "Gescheiden door komma's (bijv. mailinator.com, yopmail.com, exemple@example.com)",
-            "hash_driver_help": "/!\\ De oude wachtwoorden zijn niet compatibel met het nieuwe stuurprogramma. U moet gebruikerswachtwoorden opnieuw instellen."
+            "hash_driver_help": "/!\\ De oude wachtwoorden zijn niet compatibel met het nieuwe stuurprogramma. U moet gebruikerswachtwoorden opnieuw instellen.",
+            "gdpr_purge_inactive_days_help": "Aantal dagen van inactiviteit vóór het opschonen van klantgegevens (AVG)."
           },
           "success": "De beveiligingsinstellingen zijn succesvol opgeslagen."
         }
@@ -881,7 +898,9 @@
       "domain": "Domein: {_domain}",
       "last_check": "Laatst gecontroleerd {_date}",
       "client_id": "Klant-ID",
-      "force": "Verificatie forceren"
+      "force": "Verificatie forceren",
+      "invalid": "De licentie is ongeldig.",
+      "support_active": "Ondersteuning actief tot {_date}"
     },
     "metadata": {
       "title": "Metagegevens",
@@ -924,6 +943,11 @@
       "sources": {
         "allocated": "Toegewezen capaciteit",
         "used": "Werkelijk verbruik"
+      }
+    },
+    "staffs": {
+      "badge": {
+        "expires_at": "Verloopt op {_date}"
       }
     }
   },
@@ -1075,7 +1099,9 @@
           "store_mode_tax": {
             "title": "Belastingmodus",
             "tax_included": "Inclusief belasting",
-            "tax_excluded": "Exclusief belasting"
+            "tax_excluded": "Exclusief belasting",
+            "excluded": "Exclusief belasting (HT)",
+            "included": "Inclusief belasting (TTC)"
           },
           "store_enabled": "Winkel ingeschakeld",
           "store_redirect_url": "Omleidings-URL (indien uitgeschakeld)"
@@ -1153,13 +1179,17 @@
         "balance_addition": "Toevoegen van saldo aan de factuur",
         "balance_addition_description": "Toevoeging van {_amount} afgetrokken van de factuur.",
         "title": "Krediet",
-        "balance_not_enough": "Het saldo is niet voldoende om het aan de factuur toe te voegen."
+        "balance_not_enough": "Het saldo is niet voldoende om het aan de factuur toe te voegen.",
+        "disabled": "Betaling per saldo is uitgeschakeld.",
+        "exceeds_total": "Het gebruikte saldo overschrijdt het factuurtotaal."
       },
       "credit_notes": "Activa",
       "credit_note_number": "Kredietnummer",
       "amount": "Hoeveelheid",
       "reason": "Patroon",
-      "date": "Datum"
+      "date": "Datum",
+      "not_found": "Factuur niet gevonden.",
+      "payment_initiated": "Betaling gestart."
     },
     "emails": {
       "index": "Mijn e-mails",
@@ -1191,7 +1221,8 @@
         "not_supported": "Deze betaalmethode wordt niet ondersteund",
         "not_found": "Deze betaalmethode is niet gevonden",
         "generic": "Er is een fout opgetreden met deze betaalmethode. Probeer het later opnieuw."
-      }
+      },
+      "redirect_required": "Er is een omleiding nodig om de toevoeging van de betaalmethode af te ronden."
     },
     "services": {
       "index": "Mijn diensten",
@@ -1321,7 +1352,9 @@
         "answer": "Uw antwoord",
         "answer_placeholder": "Voer uw geheime antwoord in...",
         "save": "Vraag opslaan",
-        "update": "Vraag bijwerken"
+        "update": "Vraag bijwerken",
+        "answer_help": "Het antwoord op uw beveiligingsvraag.",
+        "wrong_answer": "Het antwoord op de beveiligingsvraag is onjuist."
       },
       "delete": {
         "title": "Mijn account verwijderen",
@@ -1399,8 +1432,12 @@
         "trusted_device_revoked": "Vertrouwd apparaat ingetrokken.",
         "trusted_devices_revoke_all": "Alles intrekken",
         "trusted_devices_revoked_all": "Alle vertrouwde apparaten zijn ingetrokken.",
-        "connected_accounts": "Verbonden accounts"
-      }
+        "connected_accounts": "Verbonden accounts",
+        "already_enabled": "Dubbele authenticatie is al geactiveerd.",
+        "not_enabled": "Dubbele authenticatie is niet geactiveerd."
+      },
+      "changepassword": "Uw wachtwoord is succesvol gewijzigd.",
+      "security_question_removed": "De beveiligingsvraag is verwijderd."
     },
     "pending_invoices": "{_count} factuur(en) in afwachting van betaling. Betaal ze om een onderbreking van de service te voorkomen.",
     "subusers": {
@@ -1451,13 +1488,32 @@
         "invitation_accepted": "De uitnodiging werd geaccepteerd.",
         "service_required": "Selecteer ten minste één service of sta alle services toe.",
         "service_permission_required": "Selecteer ten minste één servicemachtiging.",
-        "service_access_updated": "De toegang tot de service is bijgewerkt."
+        "service_access_updated": "De toegang tot de service is bijgewerkt.",
+        "invitation_email_mismatch": "Deze uitnodiging is bedoeld voor een ander e-mailadres.",
+        "invitation_invalid": "Deze uitnodiging is ongeldig of verlopen.",
+        "invitation_unavailable": "Deze uitnodiging is niet langer beschikbaar.",
+        "must_verify_email": "U moet uw e-mailadres verifiëren om deze uitnodiging te accepteren."
       },
       "mail": {
         "invitation_subject": "Uitnodiging voor toegang tot een account",
         "invitation_body": "Je bent uitgenodigd om toegang te krijgen tot het account van :name. Open deze link: :url",
         "access_subject": "Accounttoegang verleend",
         "access_body": "Je hebt nu toegang tot het account van :name. Open deze link: :url"
+      },
+      "confirm": {
+        "accept_button": "Accepteer de uitnodiging",
+        "decline_button": "Weigeren",
+        "decline_confirm": "Weet u zeker dat u deze uitnodiging wilt weigeren?",
+        "details": "Uitnodigingsdetails",
+        "expires_at": "Verloopt",
+        "owner": "Eigenaar",
+        "permissions": "Machtigingen",
+        "scope": "Omtrek",
+        "scope_all_services": "Alle diensten",
+        "scope_none": "Geen specifieke dienst",
+        "subtitle": "{_owner} heeft u uitgenodigd om zijn diensten te beheren",
+        "title": "Uitnodiging om services te beheren",
+        "warning": "Door te accepteren, krijgt u toegang tot de services die worden vermeld op basis van de verleende machtigingen."
       }
     },
     "logout": "Logout",
@@ -1485,7 +1541,8 @@
       "account_suspended": "Uw account is opgeschort om de volgende reden: {_reason}. Neem contact met ons op voor meer informatie.",
       "service_name_updated": "De naam van de dienst is bijgewerkt",
       "service_billing_updated": "Factuurgegevens zijn bijgewerkt",
-      "email_must_be_verified": "Uw e-mailadres moet worden geverifieerd om toegang te krijgen tot deze pagina"
+      "email_must_be_verified": "Uw e-mailadres moet worden geverifieerd om toegang te krijgen tot deze pagina",
+      "service_upgrade_not_allowed": "Verbetering van deze dienst is niet toegestaan."
     },
     "dashboard": {
       "monthly_usage": "Cumulatief verbruik deze maand"
@@ -1498,7 +1555,8 @@
         "download": "Mijn gegevens downloaden (ZIP)",
         "btn": "Gegevensexport genereren",
         "expired": "De downloadlink is verlopen of het bestand bestaat niet meer.",
-        "info": "Om veiligheidsredenen is de gegenereerde downloadlink tijdelijk en vervalt deze na 24 uur."
+        "info": "Om veiligheidsredenen is de gegenereerde downloadlink tijdelijk en vervalt deze na 24 uur.",
+        "throttled": "U heeft onlangs al een export aangevraagd. Probeer het later opnieuw."
       }
     }
   },
@@ -1850,7 +1908,8 @@
       "disabled": "De extensie is succesvol uitgeschakeld.",
       "updated": "De extensie is succesvol bijgewerkt.",
       "uninstalled": "De extensie is succesvol verwijderd.",
-      "uninstall_must_disable_first": "De extensie moet worden uitgeschakeld voordat deze kan worden verwijderd."
+      "uninstall_must_disable_first": "De extensie moet worden uitgeschakeld voordat deze kan worden verwijderd.",
+      "uninstall_failed": "Verwijdering mislukt."
     }
   },
   "lang.fr.global": {
@@ -1983,7 +2042,9 @@
       "sent": "Verzonden",
       "converted": "Geconverteerd",
       "accepted": "Geaccepteerd",
-      "refused": "Geweigerd"
+      "refused": "Geweigerd",
+      "delivered": "Geleverd",
+      "inactive": "Inactief"
     },
     "next": "Volgend",
     "send": "Versturen",
@@ -2064,7 +2125,15 @@
     "reopen": "Heropenen",
     "roles": "Rollen",
     "staffs": "Personeel",
-    "unblock": "Deblokkeren"
+    "unblock": "Deblokkeren",
+    "basket": "Mandje",
+    "from": "Van",
+    "groupcannotdeleted": "Deze groep kan niet worden verwijderd.",
+    "id": "Identificatie",
+    "mass_actions": "Groepsacties",
+    "never": "Nooit",
+    "test": "Test",
+    "until": "Tot"
   },
   "lang.fr.helpdesk": {
     "subject": "Onderwerp",
@@ -2118,7 +2187,8 @@
           "added": "De opmerking is toegevoegd",
           "add_comment": "Een opmerking toevoegen",
           "deleted": "De opmerking is verwijderd"
-        }
+        },
+        "staff": "Medewerker"
       },
       "create": {
         "index": "Nieuw ticket",
@@ -2128,7 +2198,12 @@
         "send": "Verzenden",
         "relatednone": "Geen",
         "messagehelp": "Geef zoveel mogelijk details om ons te helpen uw probleem op te lossen."
-      }
+      },
+      "not_found": "Ticket niet gevonden.",
+      "staff": "Personeel",
+      "ticket_closed_reply": "Kan niet reageren op een gesloten ticket.",
+      "ticket_created": "Uw ticket is aangemaakt.",
+      "ticket_message_cannot_edit": "Dit bericht kan niet worden bewerkt."
     },
     "admin": {
       "title": "Helpcentrum",
@@ -2184,6 +2259,15 @@
         "create": {
           "title": "Maak een ticket aan",
           "subheading": "Een nieuw ticket maken voor een klant"
+        },
+        "sla": {
+          "breached": "SLA overschreden",
+          "breached_by": "met {_mins} min",
+          "due_in": "Verschijnt over {_mins} min",
+          "first_response": "Eerste reactie",
+          "met": "SLA gerespecteerd",
+          "resolution": "Oplossing",
+          "title": "ALS"
         }
       },
       "departments": {
@@ -2224,6 +2308,9 @@
       "staff_reply": "Reactie van support",
       "you": "U",
       "closed_notice": "Dit ticket is gesloten. Open een nieuwe als u nog een vraag heeft."
+    },
+    "tickets": {
+      "customer_not_found": "Klant niet gevonden."
     }
   },
   "lang.fr.http-statuses": {
@@ -2690,7 +2777,8 @@
       "errors": {
         "notfound": "Sectie niet gevonden",
         "advanced_personalization": "Schakel de module Geavanceerde aanpassing in om toegang te krijgen tot dit gedeelte",
-        "sanitized_content": "De inhoud bevat verboden PHP- of Blade-richtlijnen."
+        "sanitized_content": "De inhoud bevat verboden PHP- of Blade-richtlijnen.",
+        "not_configurable": "Deze sectie kan niet worden geconfigureerd."
       },
       "subheading": "Hier zijn de secties voor de pagina {_name}",
       "description": "Beheer en pas de verschillende secties aan die beschikbaar zijn op de site om de inhoud op een efficiënte en intuïtieve manier voor gebruikers te organiseren en te structureren.",
@@ -3083,7 +3171,11 @@
           "state_preview": "Overzicht van wijzigingen",
           "state_applied": "Wijzigingen toegepast",
           "state_failed": "Mislukking",
-          "state_completed": "Afgerond"
+          "state_completed": "Afgerond",
+          "filtered_catalog_unsupported": "Gefilterde catalogus wordt niet ondersteund door deze registrar.",
+          "form_errors_help": "Corrigeer de onderstaande fouten en probeer het opnieuw.",
+          "form_errors_title": "Formulierfouten",
+          "nameservers_minimum": "Er zijn minimaal twee naamservers vereist."
         }
       },
       "servers": {
@@ -3219,7 +3311,9 @@
           "upgrade_types": {
             "invoice": "Genereer een factuur die door de klant moet worden betaald",
             "no_invoice": "Verbeter de facturaire service"
-          }
+          },
+          "new_product": "Nieuw product",
+          "old_product": "Oud product"
         },
         "delivery": {
           "btn": "Het leveren van de service",
@@ -3401,6 +3495,10 @@
           "custom": "Gewoonte"
         }
       }
+    },
+    "service": "Dienst",
+    "services": {
+      "not_found": "Dienst niet gevonden."
     }
   },
   "lang.fr.recurring": {
@@ -3448,7 +3546,8 @@
       "removed": "Dit product is uit uw winkelwagen verwijderd",
       "added": "Dit product is toegevoegd aan uw winkelwagen",
       "quantity_changed": "Aantal is gewijzigd",
-      "already_ordered": "U heeft al een {_product} service besteld"
+      "already_ordered": "U heeft al een {_product} service besteld",
+      "validation_failed": "Validatie winkelwagen mislukt."
     },
     "checkout": {
       "title": "Bevelen",
@@ -3465,7 +3564,10 @@
       "choose_payment_method": "Opgeslagen betaalmethoden",
       "payment_method_not_found": "Betalingsmethode niet gevonden",
       "not_use_payment_method": "Gebruik geen geregistreerde betaalmethode",
-      "choose_payment_method_description": "U kunt een opgeslagen betaalmethode kiezen om te voorkomen dat u uw betalingsgegevens bij elke bestelling opnieuw moet invoeren."
+      "choose_payment_method_description": "U kunt een opgeslagen betaalmethode kiezen om te voorkomen dat u uw betalingsgegevens bij elke bestelling opnieuw moet invoeren.",
+      "empty": "Uw winkelmandje is leeg.",
+      "mustbeconfirmed": "U moet uw bestelling bevestigen.",
+      "redirecting": "Omleiding naar betaling..."
     },
     "product": {
       "setupmessage": "Eerste betaling van {_first} {_currency} {_tax} dan {_recurring} {_currency} {_tax} door {_unit}",
@@ -3473,7 +3575,9 @@
       "freemessage": "Dit product is gratis totdat het wordt geannuleerd of verloopt.",
       "outofstock": "Niet op voorraad",
       "personalized": "Gewoonte",
-      "noproduct": "Geen producten gevonden"
+      "noproduct": "Geen producten gevonden",
+      "new": "Nieuw product",
+      "old": "Oud product"
     },
     "config": {
       "title": "Configureer uw aanbod",

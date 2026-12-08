@@ -50,7 +50,8 @@
         "added": "The comment has been added",
         "add_comment": "Add a comment",
         "deleted": "The comment has been deleted"
-      }
+      },
+      "staff": "Staff member"
     },
     "create": {
       "index": "New ticket",
@@ -60,7 +61,12 @@
       "send": "Send",
       "relatednone": "None",
       "messagehelp": "Please provide as much detail as possible to help us resolve your issue."
-    }
+    },
+    "not_found": "Ticket not found.",
+    "staff": "Personnel",
+    "ticket_closed_reply": "Unable to respond to a closed ticket.",
+    "ticket_created": "Your ticket has been created.",
+    "ticket_message_cannot_edit": "This message cannot be edited."
   },
   "admin": {
     "title": "Help Center",
@@ -116,6 +122,15 @@
       "create": {
         "title": "Create a ticket",
         "subheading": "Create a new ticket for a customer"
+      },
+      "sla": {
+        "breached": "SLA exceeded",
+        "breached_by": "by {_mins} min",
+        "due_in": "Due in {_mins} min",
+        "first_response": "First response",
+        "met": "SLA respected",
+        "resolution": "Resolution",
+        "title": "ALS"
       }
     },
     "departments": {
@@ -156,5 +171,8 @@
     "staff_reply": "Support reply",
     "you": "You",
     "closed_notice": "This ticket has been closed. Open a new one if you have a follow-up question."
+  },
+  "tickets": {
+    "customer_not_found": "Customer not found."
   }
 }

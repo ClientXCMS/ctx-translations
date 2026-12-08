@@ -181,7 +181,8 @@
         "title": "Classification of services",
         "renewals_avg": "Average renewals"
       }
-    }
+    },
+    "no_staff_stats": "No statistics available"
   },
   "roles": {
     "is_default_help": "This role is the default role and cannot be deleted.",
@@ -204,7 +205,9 @@
     "show": {
       "title": "Role sheet {_name}",
       "subheading": "Here is the information related to this role created on {_date}"
-    }
+    },
+    "error_delete": "Unable to delete this role.",
+    "error_no_permissions": "Unable to delete a role that still has permissions."
   },
   "history": {
     "title": "History",
@@ -255,7 +258,9 @@
       "title": "Send an email",
       "subheading": "Send an email to a customer or group of customers",
       "preview": "Preview"
-    }
+    },
+    "invalid_emails": "The following email addresses are invalid: {_emails}",
+    "no_valid_emails": "No valid email address provided"
   },
   "products": {
     "tariff": "Tariff",
@@ -287,7 +292,8 @@
     "config": {
       "btn": "Configure the offer",
       "title": "Configuring the offer",
-      "success": "The offer configuration has been successfully registered."
+      "success": "The offer configuration has been successfully registered.",
+      "notfound": "Product configuration not found."
     },
     "link": {
       "btn": "Order Link"
@@ -414,7 +420,8 @@
     "subheading": "Here is the list of all the customers of the system",
     "delete": {
       "error": "It is impossible to delete the customer because invoices are still linked to it."
-    }
+    },
+    "no_customer": "No customers"
   },
   "profile": {
     "show": {
@@ -452,7 +459,9 @@
       "total": "Total including tax",
       "by_currency": "Detail by currency"
     },
-    "delete_balance_warning": "Deleting a credit does not modify the customer's balance."
+    "delete_balance_warning": "Deleting a credit does not modify the customer's balance.",
+    "amount": "Amount",
+    "deleted_success": "Credit note {_number} has been successfully deleted."
   },
   "invoices": {
     "mass": {
@@ -481,8 +490,13 @@
     "deliveryqueued": "Product delivery has been queued successfully",
     "notified": "The customer has been notified",
     "regenerate_pdf": "Regenerate PDF",
-    "notify": "Notify the customer",
-    "edit": "Edit the invoice",
+    "notify": {
+      "not_pending": "Only pending invoices can be notified.",
+      "sent": "The notification has been sent."
+    },
+    "edit": {
+      "not_pending": "Only pending invoices can be modified."
+    },
     "deliver": "Deliver",
     "delivered_at": "Delivered on {_date}",
     "cancelled_at": "Cancelled on {_date}",
@@ -505,7 +519,8 @@
       "not_in_draft": "The invoice is not in drafts",
       "empty": "No items have been added to this invoice",
       "set_in_draft": "The invoice is now editable.",
-      "invoiceserviceinfo": "An existing invoice is available for this service. By adding this product, the invoice #{_id} will be cancelled."
+      "invoiceserviceinfo": "An existing invoice is available for this service. By adding this product, the invoice #{_id} will be cancelled.",
+      "not_in_pending": "The invoice is not pending."
     },
     "show": {
       "notes": "Notes on the invoice",
@@ -569,7 +584,8 @@
     "paidsuccess": "The invoice has been marked as successfully paid",
     "payinvoicebtn": "Debit",
     "payinvoicetitle": "Pay the bill",
-    "payinvoicedescription": "Charge from a customer source to pay the bill."
+    "payinvoicedescription": "Charge from a customer source to pay the bill.",
+    "regenerated_pdf_success": "The PDF of the invoice has been successfully regenerated."
   },
   "admins": {
     "title": "Staffs",
@@ -730,7 +746,8 @@
           "force_2fa_admin": "Force double authentication for administrators",
           "passkeys_enabled": "Authorize access keys for clients",
           "banned_emails_help": "Separated by commas (e.g. mailinator.com, yopmail.com, exemple@example.com)",
-          "hash_driver_help": "/!\\ The old passwords will not be compatible with the new driver. You need to reset user passwords."
+          "hash_driver_help": "/!\\ The old passwords will not be compatible with the new driver. You need to reset user passwords.",
+          "gdpr_purge_inactive_days_help": "Number of days of inactivity before purging customer data (GDPR)."
         },
         "success": "The security settings have been saved successfully."
       }
@@ -818,7 +835,9 @@
     "domain": "Domain: {_domain}",
     "last_check": "Last checked {_date}",
     "client_id": "Client ID",
-    "force": "Force verification"
+    "force": "Force verification",
+    "invalid": "The license is invalid.",
+    "support_active": "Support active until {_date}"
   },
   "metadata": {
     "title": "Metadata",
@@ -861,6 +880,11 @@
     "sources": {
       "allocated": "Allocated capacity",
       "used": "Actual consumption"
+    }
+  },
+  "staffs": {
+    "badge": {
+      "expires_at": "Expires on {_date}"
     }
   }
 }

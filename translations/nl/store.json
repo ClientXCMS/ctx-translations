@@ -27,7 +27,8 @@
     "removed": "Dit product is uit uw winkelwagen verwijderd",
     "added": "Dit product is toegevoegd aan uw winkelwagen",
     "quantity_changed": "Aantal is gewijzigd",
-    "already_ordered": "U heeft al een {_product} service besteld"
+    "already_ordered": "U heeft al een {_product} service besteld",
+    "validation_failed": "Validatie winkelwagen mislukt."
   },
   "checkout": {
     "title": "Bevelen",
@@ -44,7 +45,10 @@
     "choose_payment_method": "Opgeslagen betaalmethoden",
     "payment_method_not_found": "Betalingsmethode niet gevonden",
     "not_use_payment_method": "Gebruik geen geregistreerde betaalmethode",
-    "choose_payment_method_description": "U kunt een opgeslagen betaalmethode kiezen om te voorkomen dat u uw betalingsgegevens bij elke bestelling opnieuw moet invoeren."
+    "choose_payment_method_description": "U kunt een opgeslagen betaalmethode kiezen om te voorkomen dat u uw betalingsgegevens bij elke bestelling opnieuw moet invoeren.",
+    "empty": "Uw winkelmandje is leeg.",
+    "mustbeconfirmed": "U moet uw bestelling bevestigen.",
+    "redirecting": "Omleiding naar betaling..."
   },
   "product": {
     "setupmessage": "Eerste betaling van {_first} {_currency} {_tax} dan {_recurring} {_currency} {_tax} door {_unit}",
@@ -52,7 +56,9 @@
     "freemessage": "Dit product is gratis totdat het wordt geannuleerd of verloopt.",
     "outofstock": "Niet op voorraad",
     "personalized": "Gewoonte",
-    "noproduct": "Geen producten gevonden"
+    "noproduct": "Geen producten gevonden",
+    "new": "Nieuw product",
+    "old": "Oud product"
   },
   "config": {
     "title": "Configureer uw aanbod",

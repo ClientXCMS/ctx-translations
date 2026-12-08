@@ -27,7 +27,8 @@
     "removed": "Este produto foi removido do seu carrinho",
     "added": "Este produto foi adicionado ao seu carrinho de compras",
     "quantity_changed": "A quantidade foi alterada",
-    "already_ordered": "Você já solicitou um serviço {_product}"
+    "already_ordered": "Você já solicitou um serviço {_product}",
+    "validation_failed": "Falha na validação do carrinho."
   },
   "checkout": {
     "title": "Ordem",
@@ -44,7 +45,10 @@
     "choose_payment_method": "Meios de pagamento registrados",
     "payment_method_not_found": "Método de pagamento não encontrado",
     "not_use_payment_method": "Não use um meio de pagamento registrado",
-    "choose_payment_method_description": "Você pode escolher um meio de pagamento cadastrado para evitar ter que inserir suas informações de pagamento em cada pedido."
+    "choose_payment_method_description": "Você pode escolher um meio de pagamento cadastrado para evitar ter que inserir suas informações de pagamento em cada pedido.",
+    "empty": "O seu carrinho está vazio.",
+    "mustbeconfirmed": "Você deve confirmar seu pedido.",
+    "redirecting": "Redirecionamento para pagamento..."
   },
   "product": {
     "setupmessage": "Primeiro pagamento de {_first} {_currency} {_tax} e depois {_recurring} {_currency} {_tax} por {_unit}",
@@ -52,7 +56,9 @@
     "freemessage": "Este produto é gratuito até ser cancelado ou expirar.",
     "outofstock": "Esgotado",
     "personalized": "Costume",
-    "noproduct": "Nenhum produto encontrado"
+    "noproduct": "Nenhum produto encontrado",
+    "new": "Novo produto",
+    "old": "Produto antigo"
   },
   "config": {
     "title": "Configure sua oferta",

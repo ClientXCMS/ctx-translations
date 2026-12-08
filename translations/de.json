@@ -244,7 +244,8 @@
           "title": "Klassifizierung von Dienstleistungen",
           "renewals_avg": "Durchschnittliche Verlängerungen"
         }
-      }
+      },
+      "no_staff_stats": "Keine Statistiken verfügbar"
     },
     "roles": {
       "is_default_help": "Diese Rolle ist die Standardrolle und kann nicht gelöscht werden.",
@@ -267,7 +268,9 @@
       "show": {
         "title": "Rollenblatt {_name}",
         "subheading": "Hier sind die Informationen zu dieser Rolle, die am {_date} erstellt wurde."
-      }
+      },
+      "error_delete": "Diese Rolle kann nicht gelöscht werden.",
+      "error_no_permissions": "Eine Rolle, die noch über Berechtigungen verfügt, kann nicht gelöscht werden."
     },
     "history": {
       "title": "Historisch",
@@ -318,7 +321,9 @@
         "title": "Senden Sie eine E-Mail",
         "subheading": "Senden einer E-Mail an einen Kunden oder eine Gruppe von Kunden",
         "preview": "Vorschau"
-      }
+      },
+      "invalid_emails": "Folgende E-Mail-Adressen sind ungültig: {_emails}",
+      "no_valid_emails": "Keine gültige E-Mail-Adresse angegeben"
     },
     "products": {
       "tariff": "Tarif",
@@ -350,7 +355,8 @@
       "config": {
         "btn": "Konfigurieren des Angebots",
         "title": "Konfigurieren des Angebots",
-        "success": "Die Angebotskonfiguration wurde erfolgreich registriert."
+        "success": "Die Angebotskonfiguration wurde erfolgreich registriert.",
+        "notfound": "Produktkonfiguration nicht gefunden."
       },
       "link": {
         "btn": "Link bestellen"
@@ -477,7 +483,8 @@
       "subheading": "Hier ist die Liste aller Kunden des Systems",
       "delete": {
         "error": "Es ist nicht möglich, den Kunden zu löschen, da die Rechnungen noch mit ihm verknüpft sind."
-      }
+      },
+      "no_customer": "Keine Kunden"
     },
     "profile": {
       "show": {
@@ -515,7 +522,9 @@
         "total": "Gesamtsumme inklusive Steuern",
         "by_currency": "Detailliert nach Währung"
       },
-      "delete_balance_warning": "Durch das Löschen einer Gutschrift ändert sich nicht das Guthaben des Kunden."
+      "delete_balance_warning": "Durch das Löschen einer Gutschrift ändert sich nicht das Guthaben des Kunden.",
+      "amount": "Betrag",
+      "deleted_success": "Gutschrift {_number} wurde erfolgreich gelöscht."
     },
     "invoices": {
       "mass": {
@@ -544,8 +553,13 @@
       "deliveryqueued": "Die Produktlieferung wurde erfolgreich in die Warteschlange gestellt",
       "notified": "Der Kunde wurde benachrichtigt",
       "regenerate_pdf": "PDF regenerieren",
-      "notify": "Benachrichtigen Sie den Kunden",
-      "edit": "Bearbeiten der Rechnung",
+      "notify": {
+        "not_pending": "Es können nur ausstehende Rechnungen benachrichtigt werden.",
+        "sent": "Die Benachrichtigung wurde gesendet."
+      },
+      "edit": {
+        "not_pending": "Nur ausstehende Rechnungen können geändert werden."
+      },
       "deliver": "Liefern",
       "delivered_at": "Geliefert am {_date}",
       "cancelled_at": "Storniert am {_date}",
@@ -568,7 +582,8 @@
         "not_in_draft": "Die Rechnung liegt nicht in Entwürfen vor",
         "empty": "Dieser Rechnung wurden keine Artikel hinzugefügt",
         "set_in_draft": "Die Rechnung kann nun bearbeitet werden.",
-        "invoiceserviceinfo": "Für diesen Service steht eine vorhandene Rechnung zur Verfügung. Wenn Sie dieses Produkt hinzufügen, wird die Rechnung #{_id} storniert."
+        "invoiceserviceinfo": "Für diesen Service steht eine vorhandene Rechnung zur Verfügung. Wenn Sie dieses Produkt hinzufügen, wird die Rechnung #{_id} storniert.",
+        "not_in_pending": "Die Rechnung ist nicht ausstehend."
       },
       "show": {
         "notes": "Hinweise auf der Rechnung",
@@ -632,7 +647,8 @@
       "paidsuccess": "Die Rechnung wurde als erfolgreich bezahlt markiert",
       "payinvoicebtn": "Soll",
       "payinvoicetitle": "Bezahlen Sie die Rechnung",
-      "payinvoicedescription": "Belasten Sie die Rechnung von einer Kundenquelle, um die Rechnung zu bezahlen."
+      "payinvoicedescription": "Belasten Sie die Rechnung von einer Kundenquelle, um die Rechnung zu bezahlen.",
+      "regenerated_pdf_success": "Das PDF der Rechnung wurde erfolgreich neu generiert."
     },
     "admins": {
       "title": "Persönlich",
@@ -793,7 +809,8 @@
             "force_2fa_admin": "Erzwingen Sie eine doppelte Authentifizierung für Administratoren",
             "passkeys_enabled": "Autorisieren Sie Zugriffsschlüssel für Kunden",
             "banned_emails_help": "Durch Kommas getrennt (z. B. mailinator.com, yopmail.com, exemple@example.com)",
-            "hash_driver_help": "/!\\ Die alten Passwörter sind nicht mit dem neuen Treiber kompatibel. Sie müssen die Benutzerpasswörter zurücksetzen."
+            "hash_driver_help": "/!\\ Die alten Passwörter sind nicht mit dem neuen Treiber kompatibel. Sie müssen die Benutzerpasswörter zurücksetzen.",
+            "gdpr_purge_inactive_days_help": "Anzahl der Tage der Inaktivität, bevor Kundendaten gelöscht werden (DSGVO)."
           },
           "success": "Die Sicherheitseinstellungen wurden erfolgreich gespeichert."
         }
@@ -881,7 +898,9 @@
       "domain": "Bereich: {_domain}",
       "last_check": "Zuletzt überprüft {_date}",
       "client_id": "Client-ID",
-      "force": "Überprüfung erzwingen"
+      "force": "Überprüfung erzwingen",
+      "invalid": "Die Lizenz ist ungültig.",
+      "support_active": "Support aktiv bis {_date}"
     },
     "metadata": {
       "title": "Metadaten",
@@ -924,6 +943,11 @@
       "sources": {
         "allocated": "Zugewiesene Kapazität",
         "used": "Tatsächlicher Verbrauch"
+      }
+    },
+    "staffs": {
+      "badge": {
+        "expires_at": "Läuft am {_date} ab"
       }
     }
   },
@@ -1075,7 +1099,9 @@
           "store_mode_tax": {
             "title": "Steuerart",
             "tax_included": "Inklusive Steuer",
-            "tax_excluded": "Steuer ausgeschlossen"
+            "tax_excluded": "Steuer ausgeschlossen",
+            "excluded": "Ohne Steuer (HT)",
+            "included": "Inklusive Mehrwertsteuer (TTC)"
           },
           "store_enabled": "Shop aktiviert",
           "store_redirect_url": "Weiterleitungs-URL (wenn deaktiviert)"
@@ -1153,13 +1179,17 @@
         "balance_addition": "Hinzufügen des Guthabens zur Rechnung",
         "balance_addition_description": "Hinzufügung von {_amount} abzgl. von der Rechnung.",
         "title": "Kredit",
-        "balance_not_enough": "Der Saldo reicht nicht aus, um ihn zur Rechnung hinzuzufügen."
+        "balance_not_enough": "Der Saldo reicht nicht aus, um ihn zur Rechnung hinzuzufügen.",
+        "disabled": "Die Zahlung per Restbetrag ist deaktiviert.",
+        "exceeds_total": "Der verwendete Restbetrag übersteigt den Rechnungsbetrag."
       },
       "credit_notes": "Vermögenswerte",
       "credit_note_number": "Kreditnummer",
       "amount": "Menge",
       "reason": "Muster",
-      "date": "Datum"
+      "date": "Datum",
+      "not_found": "Rechnung nicht gefunden.",
+      "payment_initiated": "Zahlung veranlasst."
     },
     "emails": {
       "index": "Meine E-Mails",
@@ -1191,7 +1221,8 @@
         "not_supported": "Diese Zahlungsmethode wird nicht unterstützt",
         "not_found": "Diese Zahlungsmethode wurde nicht gefunden",
         "generic": "Bei dieser Zahlungsmethode ist ein Fehler aufgetreten. Bitte versuchen Sie es später erneut."
-      }
+      },
+      "redirect_required": "Um die Hinzufügung der Zahlungsart abzuschließen, ist eine Weiterleitung erforderlich."
     },
     "services": {
       "index": "Meine Leistungen",
@@ -1321,7 +1352,9 @@
         "answer": "Ihre Antwort",
         "answer_placeholder": "Geben Sie Ihre geheime Antwort ein...",
         "save": "Frage speichern",
-        "update": "Frage aktualisieren"
+        "update": "Frage aktualisieren",
+        "answer_help": "Die Antwort auf Ihre Sicherheitsfrage.",
+        "wrong_answer": "Die Antwort auf die Sicherheitsfrage ist falsch."
       },
       "delete": {
         "title": "Mein Konto löschen",
@@ -1399,8 +1432,12 @@
         "trusted_device_revoked": "Vertrauenswürdiges Gerät widerrufen.",
         "trusted_devices_revoke_all": "Alles widerrufen",
         "trusted_devices_revoked_all": "Alle vertrauenswürdigen Geräte wurden widerrufen.",
-        "connected_accounts": "Verbundene Konten"
-      }
+        "connected_accounts": "Verbundene Konten",
+        "already_enabled": "Die doppelte Authentifizierung ist bereits aktiviert.",
+        "not_enabled": "Die doppelte Authentifizierung ist nicht aktiviert."
+      },
+      "changepassword": "Ihr Passwort wurde erfolgreich geändert.",
+      "security_question_removed": "Die Sicherheitsfrage wurde entfernt."
     },
     "pending_invoices": "{_count} Rechnung(en), die auf Zahlung warten. Bitte zahlen Sie diese, um eine Unterbrechung des Dienstes zu vermeiden.",
     "subusers": {
@@ -1451,13 +1488,32 @@
         "invitation_accepted": "Die Einladung wurde angenommen.",
         "service_required": "Wählen Sie mindestens einen Dienst aus oder lassen Sie alle Dienste zu.",
         "service_permission_required": "Wählen Sie mindestens eine Dienstberechtigung aus.",
-        "service_access_updated": "Der Zugriff auf den Dienst wurde aktualisiert."
+        "service_access_updated": "Der Zugriff auf den Dienst wurde aktualisiert.",
+        "invitation_email_mismatch": "Diese Einladung ist für eine andere E-Mail-Adresse bestimmt.",
+        "invitation_invalid": "Diese Einladung ist ungültig oder abgelaufen.",
+        "invitation_unavailable": "Diese Einladung ist nicht mehr verfügbar.",
+        "must_verify_email": "Sie müssen Ihre E-Mail-Adresse bestätigen, um diese Einladung anzunehmen."
       },
       "mail": {
         "invitation_subject": "Einladung zum Zugriff auf ein Konto",
         "invitation_body": "Sie wurden eingeladen, auf das Konto von :name zuzugreifen. Öffnen Sie diesen Link: :url",
         "access_subject": "Kontozugriff gewährt",
         "access_body": "Sie haben jetzt Zugriff auf das Konto von :name. Öffnen Sie diesen Link: :url"
+      },
+      "confirm": {
+        "accept_button": "Nehmen Sie die Einladung an",
+        "decline_button": "Verweigern",
+        "decline_confirm": "Möchten Sie diese Einladung wirklich ablehnen?",
+        "details": "Einzelheiten zur Einladung",
+        "expires_at": "Läuft ab",
+        "owner": "Eigentümer",
+        "permissions": "Berechtigungen",
+        "scope": "Perimeter",
+        "scope_all_services": "Alle Dienstleistungen",
+        "scope_none": "Kein spezifischer Service",
+        "subtitle": "{_owner} hat Sie eingeladen, seine Dienste zu verwalten",
+        "title": "Einladung zur Verwaltung von Diensten",
+        "warning": "Wenn Sie zustimmen, können Sie auf die aufgeführten Dienste entsprechend den gewährten Berechtigungen zugreifen."
       }
     },
     "logout": "Abmeldung",
@@ -1485,7 +1541,8 @@
       "account_suspended": "Ihr Konto wurde aus folgendem Grund suspendiert: {_reason}. Bitte kontaktieren Sie uns für weitere Informationen.",
       "service_name_updated": "Der Name des Dienstes wurde aktualisiert",
       "service_billing_updated": "Die Rechnungsinformationen wurden aktualisiert",
-      "email_must_be_verified": "Ihre E-Mail-Adresse muss verifiziert sein, um auf diese Seite zugreifen zu können"
+      "email_must_be_verified": "Ihre E-Mail-Adresse muss verifiziert sein, um auf diese Seite zugreifen zu können",
+      "service_upgrade_not_allowed": "Eine Verbesserung dieses Dienstes ist nicht gestattet."
     },
     "dashboard": {
       "monthly_usage": "Kumulierter Verbrauch in diesem Monat"
@@ -1498,7 +1555,8 @@
         "download": "Meine Daten herunterladen (ZIP)",
         "btn": "Datenexport generieren",
         "expired": "Der Download-Link ist abgelaufen oder die Datei existiert nicht mehr.",
-        "info": "Aus Sicherheitsgründen ist der generierte Download-Link temporär und läuft nach 24 Stunden ab."
+        "info": "Aus Sicherheitsgründen ist der generierte Download-Link temporär und läuft nach 24 Stunden ab.",
+        "throttled": "Sie haben kürzlich bereits einen Export beantragt. Bitte versuchen Sie es später noch einmal."
       }
     }
   },
@@ -1850,7 +1908,8 @@
       "disabled": "Die Erweiterung wurde erfolgreich deaktiviert.",
       "updated": "Die Erweiterung wurde erfolgreich aktualisiert.",
       "uninstalled": "Die Erweiterung wurde erfolgreich deinstalliert.",
-      "uninstall_must_disable_first": "Die Erweiterung muss vor der Deinstallation deaktiviert werden."
+      "uninstall_must_disable_first": "Die Erweiterung muss vor der Deinstallation deaktiviert werden.",
+      "uninstall_failed": "Deinstallation fehlgeschlagen."
     }
   },
   "lang.fr.global": {
@@ -1983,7 +2042,9 @@
       "sent": "Gesendet",
       "converted": "Konvertiert",
       "accepted": "Akzeptiert",
-      "refused": "Abgelehnt"
+      "refused": "Abgelehnt",
+      "delivered": "Geliefert",
+      "inactive": "Inaktiv"
     },
     "next": "Nächster",
     "send": "Senden",
@@ -2064,7 +2125,15 @@
     "reopen": "Wieder öffnen",
     "roles": "Rollen",
     "staffs": "Personal",
-    "unblock": "Entsperren"
+    "unblock": "Entsperren",
+    "basket": "Warenkorb",
+    "from": "Von",
+    "groupcannotdeleted": "Diese Gruppe kann nicht gelöscht werden.",
+    "id": "ID",
+    "mass_actions": "Gruppenaktionen",
+    "never": "Niemals",
+    "test": "Test",
+    "until": "Bis"
   },
   "lang.fr.helpdesk": {
     "subject": "Betreff",
@@ -2118,7 +2187,8 @@
           "added": "Der Kommentar wurde hinzugefügt",
           "add_comment": "Einen Kommentar hinzufügen",
           "deleted": "Der Kommentar wurde gelöscht"
-        }
+        },
+        "staff": "Mitarbeiter"
       },
       "create": {
         "index": "Neues Ticket",
@@ -2128,7 +2198,12 @@
         "send": "Senden",
         "relatednone": "Nichts",
         "messagehelp": "Bitte geben Sie so viele Details wie möglich an, damit wir Ihr Problem lösen können."
-      }
+      },
+      "not_found": "Ticket nicht gefunden.",
+      "staff": "Personal",
+      "ticket_closed_reply": "Auf ein geschlossenes Ticket kann nicht reagiert werden.",
+      "ticket_created": "Ihr Ticket wurde erstellt.",
+      "ticket_message_cannot_edit": "Diese Nachricht kann nicht bearbeitet werden."
     },
     "admin": {
       "title": "Hilfe-Center",
@@ -2184,6 +2259,15 @@
         "create": {
           "title": "Erstellen eines Tickets",
           "subheading": "Erstellen eines neuen Tickets für einen Kunden"
+        },
+        "sla": {
+          "breached": "SLA überschritten",
+          "breached_by": "um {_mins} Min",
+          "due_in": "Fällig in {_mins} Min",
+          "first_response": "Erste Antwort",
+          "met": "SLA respektiert",
+          "resolution": "Auflösung",
+          "title": "ALS"
         }
       },
       "departments": {
@@ -2224,6 +2308,9 @@
       "staff_reply": "Antwort vom Support",
       "you": "Sie",
       "closed_notice": "Dieses Ticket wurde geschlossen. Öffnen Sie ein neues, wenn Sie eine weitere Frage haben."
+    },
+    "tickets": {
+      "customer_not_found": "Kunde nicht gefunden."
     }
   },
   "lang.fr.http-statuses": {
@@ -2690,7 +2777,8 @@
       "errors": {
         "notfound": "Abschnitt nicht gefunden",
         "advanced_personalization": "Bitte aktivieren Sie das Modul Erweiterte Anpassung, um auf diesen Abschnitt zuzugreifen",
-        "sanitized_content": "Der Inhalt enthält verbotene PHP- oder Blade-Direktiven."
+        "sanitized_content": "Der Inhalt enthält verbotene PHP- oder Blade-Direktiven.",
+        "not_configurable": "Dieser Abschnitt ist nicht konfigurierbar."
       },
       "subheading": "Hier sind die Abschnitte für die Seite {_name}",
       "description": "Passen Sie die Abschnitte des Kundenbereichs an",
@@ -3083,7 +3171,11 @@
           "state_preview": "Übersicht über Änderungen",
           "state_applied": "Änderungen übernommen",
           "state_failed": "Versagen",
-          "state_completed": "Fertig"
+          "state_completed": "Fertig",
+          "filtered_catalog_unsupported": "Der gefilterte Katalog wird von diesem Registrar nicht unterstützt.",
+          "form_errors_help": "Korrigieren Sie die folgenden Fehler und versuchen Sie es erneut.",
+          "form_errors_title": "Formfehler",
+          "nameservers_minimum": "Es sind mindestens zwei Nameserver erforderlich."
         }
       },
       "servers": {
@@ -3219,7 +3311,9 @@
           "upgrade_types": {
             "invoice": "Generieren Sie eine Rechnung, die vom Kunden bezahlt werden soll",
             "no_invoice": "Verbessern Sie den kostenlosen Service"
-          }
+          },
+          "new_product": "Neues Produkt",
+          "old_product": "Altes Produkt"
         },
         "delivery": {
           "btn": "Den Service bereitstellen",
@@ -3401,6 +3495,10 @@
           "custom": "Benutzerdefiniert"
         }
       }
+    },
+    "service": "Service",
+    "services": {
+      "not_found": "Dienst nicht gefunden."
     }
   },
   "lang.fr.recurring": {
@@ -3448,7 +3546,8 @@
       "removed": "Dieses Produkt wurde aus Ihrem Warenkorb entfernt",
       "added": "Dieses Produkt wurde in den Warenkorb gelegt",
       "quantity_changed": "Menge wurde geändert",
-      "already_ordered": "Sie haben bereits einen {_product}-Service bestellt"
+      "already_ordered": "Sie haben bereits einen {_product}-Service bestellt",
+      "validation_failed": "Warenkorbvalidierung fehlgeschlagen."
     },
     "checkout": {
       "title": "Bestellung",
@@ -3465,7 +3564,10 @@
       "choose_payment_method": "Gespeicherte Zahlungsmethoden",
       "payment_method_not_found": "Zahlungsmittel nicht gefunden",
       "not_use_payment_method": "Verwenden Sie keine gespeicherten Zahlungsmittel.",
-      "choose_payment_method_description": "Sie können ein gespeichertes Zahlungsmittel auswählen, um zu vermeiden, dass Sie Ihre Zahlungsinformationen bei jeder Bestellung eingeben müssen."
+      "choose_payment_method_description": "Sie können ein gespeichertes Zahlungsmittel auswählen, um zu vermeiden, dass Sie Ihre Zahlungsinformationen bei jeder Bestellung eingeben müssen.",
+      "empty": "Ihr Warenkorb ist leer.",
+      "mustbeconfirmed": "Sie müssen Ihre Bestellung bestätigen.",
+      "redirecting": "Weiterleitung zur Zahlung..."
     },
     "product": {
       "setupmessage": "Erste Zahlung von {_first} {_currency} {_tax} dann {_recurring} {_currency} {_tax} bis {_unit}",
@@ -3473,7 +3575,9 @@
       "freemessage": "Dieses Produkt ist kostenlos, bis es auf Widerruf storniert wird oder abläuft.",
       "outofstock": "Nicht vorrätig",
       "personalized": "Benutzerdefiniert",
-      "noproduct": "Keine Produkte gefunden"
+      "noproduct": "Keine Produkte gefunden",
+      "new": "Neues Produkt",
+      "old": "Altes Produkt"
     },
     "config": {
       "title": "Konfigurieren Sie Ihr Angebot",

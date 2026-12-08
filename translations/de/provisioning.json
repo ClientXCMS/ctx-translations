@@ -285,7 +285,11 @@
         "state_preview": "Übersicht über Änderungen",
         "state_applied": "Änderungen übernommen",
         "state_failed": "Versagen",
-        "state_completed": "Fertig"
+        "state_completed": "Fertig",
+        "filtered_catalog_unsupported": "Der gefilterte Katalog wird von diesem Registrar nicht unterstützt.",
+        "form_errors_help": "Korrigieren Sie die folgenden Fehler und versuchen Sie es erneut.",
+        "form_errors_title": "Formfehler",
+        "nameservers_minimum": "Es sind mindestens zwei Nameserver erforderlich."
       }
     },
     "servers": {
@@ -421,7 +425,9 @@
         "upgrade_types": {
           "invoice": "Generieren Sie eine Rechnung, die vom Kunden bezahlt werden soll",
           "no_invoice": "Verbessern Sie den kostenlosen Service"
-        }
+        },
+        "new_product": "Neues Produkt",
+        "old_product": "Altes Produkt"
       },
       "delivery": {
         "btn": "Den Service bereitstellen",
@@ -603,5 +609,9 @@
         "custom": "Benutzerdefiniert"
       }
     }
+  },
+  "service": "Service",
+  "services": {
+    "not_found": "Dienst nicht gefunden."
   }
 }

@@ -44,7 +44,9 @@
         "store_mode_tax": {
           "title": "Belastingmodus",
           "tax_included": "Inclusief belasting",
-          "tax_excluded": "Exclusief belasting"
+          "tax_excluded": "Exclusief belasting",
+          "excluded": "Exclusief belasting (HT)",
+          "included": "Inclusief belasting (TTC)"
         },
         "store_enabled": "Winkel ingeschakeld",
         "store_redirect_url": "Omleidings-URL (indien uitgeschakeld)"

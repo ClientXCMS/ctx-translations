@@ -88,6 +88,7 @@
     "disabled": "La extensión ha sido desactivada con éxito.",
     "updated": "La extensión se ha actualizado con éxito.",
     "uninstalled": "La extensión ha sido desinstalada con éxito.",
-    "uninstall_must_disable_first": "La extensión debe ser desactivada antes de ser desinstalada."
+    "uninstall_must_disable_first": "La extensión debe ser desactivada antes de ser desinstalada.",
+    "uninstall_failed": "Falló la desinstalación."
   }
 }

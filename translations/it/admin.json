@@ -181,7 +181,8 @@
         "title": "Classificazione dei servizi",
         "renewals_avg": "Rinnovi medi"
       }
-    }
+    },
+    "no_staff_stats": "Nessuna statistica disponibile"
   },
   "roles": {
     "is_default_help": "Questo ruolo è quello predefinito e non può essere eliminato.",
@@ -204,7 +205,9 @@
     "show": {
       "title": "Foglio dei ruoli {_name}",
       "subheading": "Di seguito sono riportate le informazioni relative a questo ruolo creato il {_date}"
-    }
+    },
+    "error_delete": "Impossibile eliminare questo ruolo.",
+    "error_no_permissions": "Impossibile eliminare un ruolo che dispone ancora di autorizzazioni."
   },
   "history": {
     "title": "Storico",
@@ -255,7 +258,9 @@
       "title": "Invia un'e-mail",
       "subheading": "Inviare un'email a un cliente o a un gruppo di clienti",
       "preview": "Anteprima"
-    }
+    },
+    "invalid_emails": "I seguenti indirizzi email non sono validi: {_emails}",
+    "no_valid_emails": "Nessun indirizzo email valido fornito"
   },
   "products": {
     "tariff": "Tariffa",
@@ -287,7 +292,8 @@
     "config": {
       "btn": "Configura l'offerta",
       "title": "Configurazione dell'offerta",
-      "success": "La configurazione dell'offerta è stata registrata correttamente."
+      "success": "La configurazione dell'offerta è stata registrata correttamente.",
+      "notfound": "Configurazione prodotto non trovata."
     },
     "link": {
       "btn": "Link per l'ordine"
@@ -414,7 +420,8 @@
     "subheading": "Ecco l'elenco di tutti i clienti del sistema",
     "delete": {
       "error": "È impossibile eliminare il cliente perché le fatture sono ancora collegate ad esso."
-    }
+    },
+    "no_customer": "Nessun cliente"
   },
   "profile": {
     "show": {
@@ -452,7 +459,9 @@
       "total": "Totale IVA inclusa",
       "by_currency": "Dettaglio per valuta"
     },
-    "delete_balance_warning": "L'eliminazione di un credito non modifica il saldo del cliente."
+    "delete_balance_warning": "L'eliminazione di un credito non modifica il saldo del cliente.",
+    "amount": "Importo",
+    "deleted_success": "La nota di credito {_number} è stata eliminata con successo."
   },
   "invoices": {
     "mass": {
@@ -481,8 +490,13 @@
     "deliveryqueued": "La consegna del prodotto è stata messa in coda con successo",
     "notified": "Il cliente è stato avvisato",
     "regenerate_pdf": "Rigenera PDF",
-    "notify": "Avvisare il cliente",
-    "edit": "Modificare la fattura",
+    "notify": {
+      "not_pending": "Possono essere notificate solo le fatture in sospeso.",
+      "sent": "La notifica è stata inviata."
+    },
+    "edit": {
+      "not_pending": "È possibile modificare solo le fatture in sospeso."
+    },
     "deliver": "Consegnare",
     "delivered_at": "Consegnato il {_date}",
     "cancelled_at": "Annullato il {_date}",
@@ -505,7 +519,8 @@
       "not_in_draft": "La fattura non è in bozza",
       "empty": "Nessun articolo è stato aggiunto a questa fattura",
       "set_in_draft": "La fattura è ora modificabile.",
-      "invoiceserviceinfo": "Per questo servizio è disponibile una fattura esistente. Aggiungendo questo prodotto, la fattura #{_id} verrà annullata."
+      "invoiceserviceinfo": "Per questo servizio è disponibile una fattura esistente. Aggiungendo questo prodotto, la fattura #{_id} verrà annullata.",
+      "not_in_pending": "La fattura non è pendente."
     },
     "show": {
       "notes": "Note sulla fattura",
@@ -569,7 +584,8 @@
     "paidsuccess": "La fattura è stata contrassegnata come pagata correttamente",
     "payinvoicebtn": "Addebitare",
     "payinvoicetitle": "Paga il conto",
-    "payinvoicedescription": "Addebita da una fonte del cliente per pagare la fattura."
+    "payinvoicedescription": "Addebita da una fonte del cliente per pagare la fattura.",
+    "regenerated_pdf_success": "Il PDF della fattura è stato rigenerato con successo."
   },
   "admins": {
     "title": "Personale",
@@ -730,7 +746,8 @@
           "force_2fa_admin": "Forza la doppia autenticazione per gli amministratori",
           "passkeys_enabled": "Autorizzare le chiavi di accesso per i client",
           "banned_emails_help": "Separati da virgole (ad es. mailinator.com, yopmail.com, exemple@example.com)",
-          "hash_driver_help": "/!\\ Le vecchie password non saranno compatibili con il nuovo driver. È necessario reimpostare le password degli utenti."
+          "hash_driver_help": "/!\\ Le vecchie password non saranno compatibili con il nuovo driver. È necessario reimpostare le password degli utenti.",
+          "gdpr_purge_inactive_days_help": "Numero di giorni di inattività prima dell'eliminazione dei dati del cliente (GDPR)."
         },
         "success": "Le impostazioni di sicurezza sono state salvate correttamente."
       }
@@ -818,7 +835,9 @@
     "domain": "Dominio: {_domain}",
     "last_check": "Ultima verifica {_date}",
     "client_id": "ID cliente",
-    "force": "Verifica della forza"
+    "force": "Verifica della forza",
+    "invalid": "La licenza non è valida.",
+    "support_active": "Supporto attivo fino al {_date}"
   },
   "metadata": {
     "title": "Metadati",
@@ -861,6 +880,11 @@
     "sources": {
       "allocated": "Capacità assegnata",
       "used": "Consumo effettivo"
+    }
+  },
+  "staffs": {
+    "badge": {
+      "expires_at": "Scade il {_date}"
     }
   }
 }

@@ -246,7 +246,8 @@
           "title": "服务分类",
           "renewals_avg": "平均续订数"
         }
-      }
+      },
+      "no_staff_stats": "无可用统计数据"
     },
     "roles": {
       "is_default_help": "此角色是默认角色，无法删除。",
@@ -269,7 +270,9 @@
       "show": {
         "title": "角色表 {_name}",
         "subheading": "以下是与在 {_date} 上创建的此角色相关的信息"
-      }
+      },
+      "error_delete": "无法删除该角色。",
+      "error_no_permissions": "无法删除仍具有权限的角色。"
     },
     "history": {
       "title": "历史记录",
@@ -320,7 +323,9 @@
         "title": "发送电子邮件",
         "subheading": "向客户或客户组发送电子邮件",
         "preview": "预览"
-      }
+      },
+      "invalid_emails": "以下电子邮件地址无效：{_emails}",
+      "no_valid_emails": "未提供有效的电子邮件地址"
     },
     "products": {
       "tariff": "资费",
@@ -352,7 +357,8 @@
       "config": {
         "btn": "配置产品/服务",
         "title": "配置选件",
-        "success": "选件配置已成功注册。"
+        "success": "选件配置已成功注册。",
+        "notfound": "未找到产品配置。"
       },
       "link": {
         "btn": "订单链接"
@@ -479,7 +485,8 @@
       "subheading": "以下是该系统的所有客户列表",
       "delete": {
         "error": "无法删除客户，因为发票仍与该客户相关联。"
-      }
+      },
+      "no_customer": "没有顾客"
     },
     "profile": {
       "show": {
@@ -517,7 +524,9 @@
         "total": "含税合计",
         "by_currency": "按货币分类的详细信息"
       },
-      "delete_balance_warning": "删除信用不会修改客户的余额。"
+      "delete_balance_warning": "删除信用不会修改客户的余额。",
+      "amount": "金额",
+      "deleted_success": "贷方票据 {_number} 已成功删除。"
     },
     "invoices": {
       "mass": {
@@ -546,8 +555,13 @@
       "deliveryqueued": "产品交付已成功加入队列",
       "notified": "客户已收到通知",
       "regenerate_pdf": "重新生成 PDF",
-      "notify": "通知客户",
-      "edit": "编辑发票",
+      "notify": {
+        "not_pending": "只能通知待处理的发票。",
+        "sent": "通知已发送。"
+      },
+      "edit": {
+        "not_pending": "只能修改待处理的发票。"
+      },
       "deliver": "交货",
       "delivered_at": "交付于{_date}",
       "cancelled_at": "取消于{_date}",
@@ -570,7 +584,8 @@
         "not_in_draft": "发票不是草稿",
         "empty": "此发票中未添加任何项目",
         "set_in_draft": "发票现在是可编辑的。",
-        "invoiceserviceinfo": "此服务可以使用现有发票。添加此产品后，发票 #{_id} 将被取消。"
+        "invoiceserviceinfo": "此服务可以使用现有发票。添加此产品后，发票 #{_id} 将被取消。",
+        "not_in_pending": "发票未待处理。"
       },
       "show": {
         "notes": "发票上的注释",
@@ -634,7 +649,8 @@
       "paidsuccess": "发票已标记为已成功支付",
       "payinvoicebtn": "借方",
       "payinvoicetitle": "支付账单",
-      "payinvoicedescription": "从客户来源收取费用以支付账单。"
+      "payinvoicedescription": "从客户来源收取费用以支付账单。",
+      "regenerated_pdf_success": "发票的 PDF 已成功重新生成。"
     },
     "admins": {
       "title": "员工",
@@ -789,7 +805,8 @@
             "force_2fa_admin": "强制管理员进行双重身份验证",
             "passkeys_enabled": "为客户端授权访问密钥",
             "banned_emails_help": "用逗号分隔（例如 mailinator.com、yopmail.com exemple@example.com）",
-            "hash_driver_help": "/！\\ 旧密码将与新驱动程序不兼容。您需要重置用户密码。"
+            "hash_driver_help": "/！\\ 旧密码将与新驱动程序不兼容。您需要重置用户密码。",
+            "gdpr_purge_inactive_days_help": "清除客户数据 (GDPR) 之前的不活动天数。"
           },
           "success": "安全设置已成功保存。"
         }
@@ -877,7 +894,9 @@
       "domain": "域：{_domain}",
       "last_check": "上次检查 {_date}",
       "client_id": "客户端 ID",
-      "force": "强制验证"
+      "force": "强制验证",
+      "invalid": "许可证无效。",
+      "support_active": "支持活动直至 {_date}"
     },
     "metadata": {
       "title": "元数据",
@@ -919,6 +938,11 @@
       "sources": {
         "allocated": "分配容量",
         "used": "实际消耗量"
+      }
+    },
+    "staffs": {
+      "badge": {
+        "expires_at": "于 {_date} 到期"
       }
     }
   },
@@ -1061,7 +1085,9 @@
           "store_mode_tax": {
             "title": "税务模式",
             "tax_included": "含税",
-            "tax_excluded": "不含税"
+            "tax_excluded": "不含税",
+            "excluded": "不含税 (HT)",
+            "included": "含税 (TTC)"
           },
           "store_enabled": "启用商店",
           "store_redirect_url": "重定向 URL（如果禁用）"
@@ -1122,13 +1148,17 @@
         "balance_addition": "在账单中添加余额",
         "balance_addition_description": "从发票中扣除的金额为 {_amount}.",
         "title": "信贷",
-        "balance_not_enough": "余额不足，无法将其添加到账单中。"
+        "balance_not_enough": "余额不足，无法将其添加到账单中。",
+        "disabled": "余额付款已禁用。",
+        "exceeds_total": "使用的余额金额超过发票总额。"
       },
       "credit_notes": "资产",
       "credit_note_number": "信用号",
       "amount": "数量",
       "reason": "图案",
-      "date": "日期"
+      "date": "日期",
+      "not_found": "未找到发票。",
+      "payment_initiated": "付款已启动。"
     },
     "emails": {
       "index": "我的电子邮件",
@@ -1159,7 +1189,8 @@
       "errors": {
         "not_supported": "不支持此付款方式",
         "not_found": "未找到此付款方式"
-      }
+      },
+      "redirect_required": "需要重定向才能完成付款方式的添加。"
     },
     "services": {
       "index": "我的服务",
@@ -1288,7 +1319,9 @@
         "answer": "您的答案",
         "answer_placeholder": "输入您的秘密答案...",
         "save": "保存问题",
-        "update": "更新问题"
+        "update": "更新问题",
+        "answer_help": "您的安全问题的答案。",
+        "wrong_answer": "安全问题的答案不正确。"
       },
       "delete": {
         "title": "删除我的账户",
@@ -1365,8 +1398,12 @@
         "trusted_device_revoked": "可信设备已被撤销。",
         "trusted_devices_revoke_all": "全部撤销",
         "trusted_devices_revoked_all": "所有受信任的设备均已被撤销。",
-        "connected_accounts": "关联账户"
-      }
+        "connected_accounts": "关联账户",
+        "already_enabled": "双重身份验证已激活。",
+        "not_enabled": "双重身份验证未激活。"
+      },
+      "changepassword": "您的密码已成功更改。",
+      "security_question_removed": "安全问题已被删除。"
     },
     "pending_invoices": "{_count} 张等待付款的发票。请向他们付款以避免服务中断。",
     "subusers": {
@@ -1417,13 +1454,32 @@
         "invitation_accepted": "邀请被接受了。",
         "service_required": "至少选择一项服务或允许所有服务。",
         "service_permission_required": "至少选择一项服务权限。",
-        "service_access_updated": "该服务的访问权限已更新。"
+        "service_access_updated": "该服务的访问权限已更新。",
+        "invitation_email_mismatch": "此邀请适用于另一个电子邮件地址。",
+        "invitation_invalid": "此邀请无效或已过期。",
+        "invitation_unavailable": "此邀请不再可用。",
+        "must_verify_email": "您必须验证您的电子邮件地址才能接受此邀请。"
       },
       "mail": {
         "invitation_subject": "邀请访问帐户",
         "invitation_body": "您已被邀请访问 :name 的帐户。 打开此链接：:url",
         "access_subject": "已授予帐户访问权限",
         "access_body": "您现在可以访问 :name 的帐户。 打开此链接：:url"
+      },
+      "confirm": {
+        "accept_button": "接受邀请",
+        "decline_button": "拒绝",
+        "decline_confirm": "您确定要拒绝此邀请吗？",
+        "details": "邀请详情",
+        "expires_at": "过期",
+        "owner": "所有者",
+        "permissions": "权限",
+        "scope": "周长",
+        "scope_all_services": "所有服务",
+        "scope_none": "无具体服务",
+        "subtitle": "{_owner} 邀请您管理其服务",
+        "title": "邀请管理服务",
+        "warning": "接受后，您将能够根据授予的权限访问列出的服务。"
       }
     },
     "logout": "注销",
@@ -1451,7 +1507,8 @@
       "account_suspended": "您的账户已被暂停，原因：{_reason}。请联系我们获取更多信息。",
       "service_name_updated": "服务名称已更新",
       "service_billing_updated": "账单信息已更新",
-      "email_must_be_verified": "您的电子邮件地址必须经过验证才能访问此页面"
+      "email_must_be_verified": "您的电子邮件地址必须经过验证才能访问此页面",
+      "service_upgrade_not_allowed": "不允许改进本服务。"
     },
     "dashboard": {
       "monthly_usage": "本月累计消费"
@@ -1464,7 +1521,8 @@
         "download": "下载我的数据 (ZIP)",
         "btn": "生成数据导出",
         "expired": "下载链接已过期或文件不再存在。",
-        "info": "出于安全原因，生成的下载链接是临时的，并在 24 小时后过期。"
+        "info": "出于安全原因，生成的下载链接是临时的，并在 24 小时后过期。",
+        "throttled": "您最近已请求导出。 请稍后重试。"
       }
     }
   },
@@ -1527,6 +1585,142 @@
         "title": "创建优惠券",
         "subheading": "创建新的折扣券"
       }
+    }
+  },
+  "lang.fr.einvoicing": {
+    "profile": {
+      "title": "账单信息",
+      "description": "请注明您是作为个人、企业还是协会进行购买。 此信息将冻结在您的下一张发票上。",
+      "type": "客户类型",
+      "individual": "特别的",
+      "business": "商业",
+      "association": "协会",
+      "legal_name": "公司名称",
+      "rna_number": "RNA数",
+      "siren": "警笛",
+      "siret": "西雷特",
+      "vat_number": "增值税号",
+      "tax_registration_number": "地方税务标识符",
+      "tax_subject_status": "协会税务情况",
+      "tax_subject_status_help": "此信息确定交易是否属于电子发票或电子报告。",
+      "tax_status_unknown": "我还不知道",
+      "tax_status_non_taxable": "协会无需缴纳增值税",
+      "tax_status_taxable_not_vat_liable": "协会须缴纳但不承担增值税",
+      "tax_status_vat_liable": "协会缴纳增值税",
+      "additional_details": "附加账单信息",
+      "additional_details_help": "显示在发票上的自由文本。 请勿注明公司名称、SIREN 或增值税号。",
+      "required": "在继续订单之前，请先填写您的账单信息。",
+      "saved": "您的帐单信息已保存。"
+    },
+    "admin": {
+      "tab": "电子发票",
+      "title": "税务概况和发票",
+      "description": "下一次开具发票时，该信息将被冻结。",
+      "identity": "纳税身份",
+      "address": "帐单地址",
+      "dashboard": {
+        "title": "电子发票",
+        "description": "跟踪电子发票、电子报告周期和可报告收款。",
+        "local_warning_title": "本地模拟模式",
+        "local_warning_description": "生成的文件不会传输到批准的平台或 DGFiP。",
+        "provider": "活跃供应商",
+        "regime": "增值税制度",
+        "timezone": "税区",
+        "activation": "激活",
+        "disabled": "残疾人",
+        "documents": "电子文件",
+        "documents_description": "由活跃提供商生成或传输的发票和贷方票据。",
+        "periods": "电子报告期",
+        "periods_description": "根据会计日历分组的交易和收款批次。",
+        "payments": "收集和报销",
+        "payments_description": "电子报告考虑到不可变的财务变动日志。",
+        "empty_documents": "目前没有电子文档。",
+        "empty_periods": "目前没有电子报告期。",
+        "empty_payments": "没有收据或退款记录。",
+        "document": "文档",
+        "provider_column": "提供商",
+        "status": "地位",
+        "error": "最后一个错误",
+        "actions": "行动",
+        "type": "种类",
+        "period": "时期",
+        "deadline": "到期日",
+        "invoice": "账单",
+        "amount": "数量",
+        "date": "日期",
+        "retry": "重新启动",
+        "download_pdf": "PDF",
+        "download_xml": "XML",
+        "download_manifest": "显现",
+        "no_error": "没有任何",
+        "settings": "配置",
+        "accounting_exports": "会计出口",
+        "accounting_exports_description": "同步到 Abby、Pennylane 和其他会计目的地。",
+        "empty_accounting_exports": "目前没有会计出口。",
+        "accounting_only": "会计同步",
+        "event": "事件",
+        "external_id": "外部标识符"
+      }
+    },
+    "status": {
+      "complete": "完整档案",
+      "incomplete": "个人资料不完整",
+      "pending": "待验证"
+    },
+    "settings": {
+      "legal_entity": "卖方的税务身份",
+      "operation_category": "运营的通常性质",
+      "goods": "货物交付",
+      "services": "服务",
+      "mixed": "商品和服务",
+      "vat_on_debits": "基于借方的应缴增值税",
+      "seller_street": "卖家之道",
+      "seller_address2": "卖家的附加地址",
+      "seller_zipcode": "卖家的邮政编码",
+      "seller_city": "卖家所在城市",
+      "seller_country": "卖家所在国家/地区",
+      "seller_country_help": "两个字母的 ISO 国家/地区代码，例如 FR。",
+      "electronic_section": "Factur-X 和电子报告",
+      "enabled": "启用新文档",
+      "provider": "活跃供应商",
+      "vat_regime": "增值税制度",
+      "timezone": "税区",
+      "activation_date": "激活日期",
+      "activation_date_help": "在此日期之前发出的文件将不会被追溯处理。",
+      "regimes": {
+        "real_normal_monthly": "实际月正常值",
+        "real_normal_quarterly": "实际季度正常",
+        "simplified": "简化饮食",
+        "franchise_base": "基本特许经营"
+      }
+    },
+    "document_statuses": {
+      "pending": "等候接听",
+      "generated": "生成",
+      "submitted": "提起",
+      "delivered": "书",
+      "accepted": "公认",
+      "rejected": "被拒绝",
+      "failed": "错误",
+      "open": "打开",
+      "closed": "关闭",
+      "waiting_payment": "等待付款",
+      "completed": "完成的",
+      "manual_review": "人工审核"
+    },
+    "report_types": {
+      "transaction": "交易",
+      "payment": "收据"
+    },
+    "payment_types": {
+      "payment": "收藏",
+      "refund": "退款"
+    },
+    "accounting_events": {
+      "invoice": "发票已开具",
+      "credit_note": "已发出",
+      "payment": "收藏",
+      "refund": "退款"
     }
   },
   "lang.fr.errors": {
@@ -1675,7 +1869,8 @@
       "disabled": "扩展已成功禁用。",
       "updated": "扩展已成功更新。",
       "uninstalled": "插件已成功卸载。",
-      "uninstall_must_disable_first": "必须先禁用插件才能进行卸载。"
+      "uninstall_must_disable_first": "必须先禁用插件才能进行卸载。",
+      "uninstall_failed": "卸载失败。"
     }
   },
   "lang.fr.global": {
@@ -1808,7 +2003,9 @@
       "sent": "已发送",
       "converted": "已转换",
       "accepted": "已接受",
-      "refused": "已拒绝"
+      "refused": "已拒绝",
+      "delivered": "已交付",
+      "inactive": "无效"
     },
     "next": "下一步",
     "send": "发送",
@@ -1889,7 +2086,15 @@
     "reopen": "重新打开",
     "roles": "角色",
     "staffs": "员工",
-    "unblock": "解除封锁"
+    "unblock": "解除封锁",
+    "basket": "购物车",
+    "from": "从",
+    "groupcannotdeleted": "该群组无法删除。",
+    "id": "ID",
+    "mass_actions": "集体行动",
+    "never": "从不",
+    "test": "测试",
+    "until": "直到"
   },
   "lang.fr.helpdesk": {
     "subject": "主题",
@@ -1943,7 +2148,8 @@
           "added": "评论已添加",
           "add_comment": "添加评论",
           "deleted": "评论已被删除"
-        }
+        },
+        "staff": "职员"
       },
       "create": {
         "index": "新票",
@@ -1953,7 +2159,12 @@
         "send": "发送",
         "relatednone": "没有",
         "messagehelp": "请提供尽可能多的详细信息，以帮助我们解决您的问题。"
-      }
+      },
+      "not_found": "未找到票证。 \n第24条 工作人员\n第 25 条 人员",
+      "staff": "职员",
+      "ticket_closed_reply": "无法回复已关闭的工单。",
+      "ticket_created": "您的票证已创建。",
+      "ticket_message_cannot_edit": "此消息无法编辑。"
     },
     "admin": {
       "title": "帮助中心",
@@ -2009,6 +2220,15 @@
         "create": {
           "title": "创建工单",
           "subheading": "为客户创建新工单"
+        },
+        "sla": {
+          "breached": "超出 SLA",
+          "breached_by": "超出 {_mins} 分钟",
+          "due_in": "{_mins} 分钟后到期",
+          "first_response": "第一反应",
+          "met": "SLA 受到尊重",
+          "resolution": "解决",
+          "title": "肌萎缩侧索硬化症"
         }
       },
       "departments": {
@@ -2049,6 +2269,9 @@
       "staff_reply": "支持回复",
       "you": "您",
       "closed_notice": "此工单已关闭。如有其他问题，请新建工单。"
+    },
+    "tickets": {
+      "customer_not_found": "未找到客户。"
     }
   },
   "lang.fr.http-statuses": {
@@ -2130,6 +2353,56 @@
     "598": "网络读取超时错误",
     "599": "网络连接超时错误",
     "unknownError": "未知错误"
+  },
+  "lang.fr.mailcow": {
+    "product": {
+      "no_data": "订购时无需额外信息。"
+    },
+    "config": {
+      "server": "邮牛服务器",
+      "max_domains": "最大域数",
+      "max_mailboxes": "每个域的最大框数",
+      "max_aliases": "每个域的最大别名数",
+      "default_quota_mib": "盒子默认配额（MiB）",
+      "max_quota_mib": "盒子最大配额（MiB）",
+      "domain_quota_mib": "总域配额 (MiB)",
+      "rate_limit_value": "发送限制值",
+      "rate_limit_frame": "发送限制期限",
+      "backup_mx": "备份 MX 服务器",
+      "relay_all_recipients": "转发所有收件人",
+      "seconds": "秒数",
+      "minutes": "分钟",
+      "hours": "时间"
+    },
+    "panel": {
+      "title": "电子邮件域",
+      "permission": "管理 Mailcow 域",
+      "usage": ":max 上使用的已用域",
+      "empty": "尚未配置任何域。",
+      "mailboxes": "盒子",
+      "aliases": "别名",
+      "admin": "行政人员",
+      "password": "密码",
+      "status_active": "积极的",
+      "status_suspended": "暂停"
+    },
+    "actions": {
+      "add": "添加域名",
+      "delete": "删除",
+      "delete_confirm": "永久删除该域及其所有电子邮件数据吗？",
+      "dns": "导出 DNS",
+      "domain_admin": "邮牛管理局"
+    },
+    "messages": {
+      "domain_created": "Mailcow 域已创建。",
+      "domain_deleted": "Mailcow 域已被删除。"
+    },
+    "errors": {
+      "domain_exists": "该域已配置。",
+      "domain_limit": "已达到此服务的域限制。",
+      "config_missing": "找不到 Mailcow 产品配置。",
+      "api": "Mailcow 无法处理该请求。"
+    }
   },
   "lang.fr.maintenance": {
     "settings": {
@@ -2406,7 +2679,8 @@
       "errors": {
         "notfound": "未找到部分",
         "advanced_personalization": "请启用 Advanced Customization 模块以访问此部分",
-        "sanitized_content": "内容包含被禁止的 PHP 或 Blade 指令。"
+        "sanitized_content": "内容包含被禁止的 PHP 或 Blade 指令。",
+        "not_configurable": "此部分不可配置。"
       },
       "subheading": "以下是 {_name} 页面的各个部分",
       "description": "自定义 Customer Area 的各个部分",
@@ -2724,7 +2998,11 @@
           "state_preview": "变更概览",
           "state_applied": "已应用更改",
           "state_failed": "失败",
-          "state_completed": "完成的"
+          "state_completed": "完成的",
+          "filtered_catalog_unsupported": "此注册商不支持过滤目录。",
+          "form_errors_help": "更正以下错误并重试。",
+          "form_errors_title": "表格错误",
+          "nameservers_minimum": "至少需要两个名称服务器。"
         }
       },
       "servers": {
@@ -2859,7 +3137,9 @@
           "upgrade_types": {
             "invoice": "生成要由客户支付的发票",
             "no_invoice": "改进无计费服务"
-          }
+          },
+          "new_product": "新产品",
+          "old_product": "旧产品"
         },
         "delivery": {
           "btn": "提供服务",
@@ -3041,6 +3321,10 @@
           "custom": "自定义"
         }
       }
+    },
+    "service": "服务",
+    "services": {
+      "not_found": "未找到服务。"
     }
   },
   "lang.fr.recurring": {
@@ -3088,7 +3372,8 @@
       "removed": "此产品已从您的购物车中删除",
       "added": "此产品已添加到您的购物车",
       "quantity_changed": "数量已更改",
-      "already_ordered": "您已经订购了 {_product} 服务"
+      "already_ordered": "您已经订购了 {_product} 服务",
+      "validation_failed": "购物车验证失败。"
     },
     "checkout": {
       "title": "订单",
@@ -3105,7 +3390,10 @@
       "choose_payment_method": "已登记的支付方式",
       "payment_method_not_found": "支付方式未找到",
       "not_use_payment_method": "请勿使用已注册的支付方式",
-      "choose_payment_method_description": "您可以选择一种已注册的付款方式，以避免每次下订单时输入付款信息。"
+      "choose_payment_method_description": "您可以选择一种已注册的付款方式，以避免每次下订单时输入付款信息。",
+      "empty": "您的购物篮是空的。",
+      "mustbeconfirmed": "您必须确认您的订单。",
+      "redirecting": "重定向至付款..."
     },
     "product": {
       "setupmessage": "{_unit} 先支付 {_first} {_currency} {_tax}，然后 {_recurring} {_currency} {_tax}",
@@ -3113,7 +3401,9 @@
       "freemessage": "此产品在取消或过期之前是免费的。",
       "outofstock": "缺货",
       "personalized": "个性化",
-      "noproduct": "未找到产品"
+      "noproduct": "未找到产品",
+      "new": "新产品",
+      "old": "旧产品"
     },
     "config": {
       "title": "配置产品/服务",
@@ -3400,192 +3690,6 @@
     "upgrade": {
       "title": "服务升级",
       "description": "服务已升级"
-    }
-  },
-  "lang.fr.mailcow": {
-    "product": {
-      "no_data": "订购时无需额外信息。"
-    },
-    "config": {
-      "server": "邮牛服务器",
-      "max_domains": "最大域数",
-      "max_mailboxes": "每个域的最大框数",
-      "max_aliases": "每个域的最大别名数",
-      "default_quota_mib": "盒子默认配额（MiB）",
-      "max_quota_mib": "盒子最大配额（MiB）",
-      "domain_quota_mib": "总域配额 (MiB)",
-      "rate_limit_value": "发送限制值",
-      "rate_limit_frame": "发送限制期限",
-      "backup_mx": "备份 MX 服务器",
-      "relay_all_recipients": "转发所有收件人",
-      "seconds": "秒数",
-      "minutes": "分钟",
-      "hours": "时间"
-    },
-    "panel": {
-      "title": "电子邮件域",
-      "permission": "管理 Mailcow 域",
-      "usage": ":max 上使用的已用域",
-      "empty": "尚未配置任何域。",
-      "mailboxes": "盒子",
-      "aliases": "别名",
-      "admin": "行政人员",
-      "password": "密码",
-      "status_active": "积极的",
-      "status_suspended": "暂停"
-    },
-    "actions": {
-      "add": "添加域名",
-      "delete": "删除",
-      "delete_confirm": "永久删除该域及其所有电子邮件数据吗？",
-      "dns": "导出 DNS",
-      "domain_admin": "邮牛管理局"
-    },
-    "messages": {
-      "domain_created": "Mailcow 域已创建。",
-      "domain_deleted": "Mailcow 域已被删除。"
-    },
-    "errors": {
-      "domain_exists": "该域已配置。",
-      "domain_limit": "已达到此服务的域限制。",
-      "config_missing": "找不到 Mailcow 产品配置。",
-      "api": "Mailcow 无法处理该请求。"
-    }
-  },
-  "lang.fr.einvoicing": {
-    "profile": {
-      "title": "账单信息",
-      "description": "请注明您是作为个人、企业还是协会进行购买。 此信息将冻结在您的下一张发票上。",
-      "type": "客户类型",
-      "individual": "特别的",
-      "business": "商业",
-      "association": "协会",
-      "legal_name": "公司名称",
-      "rna_number": "RNA数",
-      "siren": "警笛",
-      "siret": "西雷特",
-      "vat_number": "增值税号",
-      "tax_registration_number": "地方税务标识符",
-      "tax_subject_status": "协会税务情况",
-      "tax_subject_status_help": "此信息确定交易是否属于电子发票或电子报告。",
-      "tax_status_unknown": "我还不知道",
-      "tax_status_non_taxable": "协会无需缴纳增值税",
-      "tax_status_taxable_not_vat_liable": "协会须缴纳但不承担增值税",
-      "tax_status_vat_liable": "协会缴纳增值税",
-      "additional_details": "附加账单信息",
-      "additional_details_help": "显示在发票上的自由文本。 请勿注明公司名称、SIREN 或增值税号。",
-      "required": "在继续订单之前，请先填写您的账单信息。",
-      "saved": "您的帐单信息已保存。"
-    },
-    "admin": {
-      "tab": "电子发票",
-      "title": "税务概况和发票",
-      "description": "下一次开具发票时，该信息将被冻结。",
-      "identity": "纳税身份",
-      "address": "帐单地址",
-      "dashboard": {
-        "title": "电子发票",
-        "description": "跟踪电子发票、电子报告周期和可报告收款。",
-        "local_warning_title": "本地模拟模式",
-        "local_warning_description": "生成的文件不会传输到批准的平台或 DGFiP。",
-        "provider": "活跃供应商",
-        "regime": "增值税制度",
-        "timezone": "税区",
-        "activation": "激活",
-        "disabled": "残疾人",
-        "documents": "电子文件",
-        "documents_description": "由活跃提供商生成或传输的发票和贷方票据。",
-        "periods": "电子报告期",
-        "periods_description": "根据会计日历分组的交易和收款批次。",
-        "payments": "收集和报销",
-        "payments_description": "电子报告考虑到不可变的财务变动日志。",
-        "empty_documents": "目前没有电子文档。",
-        "empty_periods": "目前没有电子报告期。",
-        "empty_payments": "没有收据或退款记录。",
-        "document": "文档",
-        "provider_column": "提供商",
-        "status": "地位",
-        "error": "最后一个错误",
-        "actions": "行动",
-        "type": "种类",
-        "period": "时期",
-        "deadline": "到期日",
-        "invoice": "账单",
-        "amount": "数量",
-        "date": "日期",
-        "retry": "重新启动",
-        "download_pdf": "PDF",
-        "download_xml": "XML",
-        "download_manifest": "显现",
-        "no_error": "没有任何",
-        "settings": "配置",
-        "accounting_exports": "会计出口",
-        "accounting_exports_description": "同步到 Abby、Pennylane 和其他会计目的地。",
-        "empty_accounting_exports": "目前没有会计出口。",
-        "accounting_only": "会计同步",
-        "event": "事件",
-        "external_id": "外部标识符"
-      }
-    },
-    "status": {
-      "complete": "完整档案",
-      "incomplete": "个人资料不完整",
-      "pending": "待验证"
-    },
-    "settings": {
-      "legal_entity": "卖方的税务身份",
-      "operation_category": "运营的通常性质",
-      "goods": "货物交付",
-      "services": "服务",
-      "mixed": "商品和服务",
-      "vat_on_debits": "基于借方的应缴增值税",
-      "seller_street": "卖家之道",
-      "seller_address2": "卖家的附加地址",
-      "seller_zipcode": "卖家的邮政编码",
-      "seller_city": "卖家所在城市",
-      "seller_country": "卖家所在国家/地区",
-      "seller_country_help": "两个字母的 ISO 国家/地区代码，例如 FR。",
-      "electronic_section": "Factur-X 和电子报告",
-      "enabled": "启用新文档",
-      "provider": "活跃供应商",
-      "vat_regime": "增值税制度",
-      "timezone": "税区",
-      "activation_date": "激活日期",
-      "activation_date_help": "在此日期之前发出的文件将不会被追溯处理。",
-      "regimes": {
-        "real_normal_monthly": "实际月正常值",
-        "real_normal_quarterly": "实际季度正常",
-        "simplified": "简化饮食",
-        "franchise_base": "基本特许经营"
-      }
-    },
-    "document_statuses": {
-      "pending": "等候接听",
-      "generated": "生成",
-      "submitted": "提起",
-      "delivered": "书",
-      "accepted": "公认",
-      "rejected": "被拒绝",
-      "failed": "错误",
-      "open": "打开",
-      "closed": "关闭",
-      "waiting_payment": "等待付款",
-      "completed": "完成的",
-      "manual_review": "人工审核"
-    },
-    "report_types": {
-      "transaction": "交易",
-      "payment": "收据"
-    },
-    "payment_types": {
-      "payment": "收藏",
-      "refund": "退款"
-    },
-    "accounting_events": {
-      "invoice": "发票已开具",
-      "credit_note": "已发出",
-      "payment": "收藏",
-      "refund": "退款"
     }
   }
 }

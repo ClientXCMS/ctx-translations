@@ -48,13 +48,17 @@
       "balance_addition": "Añadir saldo a la factura",
       "balance_addition_description": "Adición de {_amount} deducida de la factura.",
       "title": "Crédito",
-      "balance_not_enough": "El saldo no es suficiente para agregarlo a la factura."
+      "balance_not_enough": "El saldo no es suficiente para agregarlo a la factura.",
+      "disabled": "Se inhabilita el pago por saldo.",
+      "exceeds_total": "El importe del saldo utilizado supera el total de la factura."
     },
     "credit_notes": "Activos",
     "credit_note_number": "Número de crédito",
     "amount": "Cantidad",
     "reason": "Patrón",
-    "date": "Fecha"
+    "date": "Fecha",
+    "not_found": "Factura no encontrada.",
+    "payment_initiated": "Pago iniciado."
   },
   "emails": {
     "index": "Mis correos electrónicos",
@@ -86,7 +90,8 @@
       "not_supported": "Este método de pago no es compatible",
       "not_found": "No se encontró este método de pago",
       "generic": "Se produjo un error con este método de pago. Por favor, intente de nuevo más tarde."
-    }
+    },
+    "redirect_required": "Se requiere una redirección para finalizar la adición del método de pago."
   },
   "services": {
     "index": "Mis servicios",
@@ -216,7 +221,9 @@
       "answer": "Su respuesta",
       "answer_placeholder": "Introduzca su respuesta secreta...",
       "save": "Guardar la pregunta",
-      "update": "Actualizar la pregunta"
+      "update": "Actualizar la pregunta",
+      "answer_help": "La respuesta a su pregunta de seguridad.",
+      "wrong_answer": "La respuesta a la pregunta de seguridad es incorrecta."
     },
     "delete": {
       "title": "Eliminar mi cuenta",
@@ -294,8 +301,12 @@
       "trusted_device_revoked": "Dispositivo de confianza revocado.",
       "trusted_devices_revoke_all": "Revocar todo",
       "trusted_devices_revoked_all": "Todos los dispositivos confiables han sido revocados.",
-      "connected_accounts": "Cuentas conectadas"
-    }
+      "connected_accounts": "Cuentas conectadas",
+      "already_enabled": "La doble autenticación ya está activada.",
+      "not_enabled": "La doble autenticación no está activada."
+    },
+    "changepassword": "Su contraseña ha sido cambiada exitosamente.",
+    "security_question_removed": "Se ha eliminado la pregunta de seguridad."
   },
   "pending_invoices": "{_count} factura(s) pendiente(s) de pago. Por favor, págueles para evitar una interrupción del servicio.",
   "subusers": {
@@ -346,13 +357,32 @@
       "invitation_accepted": "La invitación fue aceptada.",
       "service_required": "Seleccione al menos un servicio o permita todos los servicios.",
       "service_permission_required": "Seleccione al menos un permiso de servicio.",
-      "service_access_updated": "Se ha actualizado el acceso al servicio."
+      "service_access_updated": "Se ha actualizado el acceso al servicio.",
+      "invitation_email_mismatch": "Esta invitación está destinada a otra dirección de correo electrónico.",
+      "invitation_invalid": "Esta invitación no es válida o ha caducado.",
+      "invitation_unavailable": "Esta invitación ya no está disponible.",
+      "must_verify_email": "Debe verificar su dirección de correo electrónico para aceptar esta invitación."
     },
     "mail": {
       "invitation_subject": "Invitación para acceder a una cuenta",
       "invitation_body": "Has sido invitado a acceder a la cuenta de :name. Abra este enlace: :url",
       "access_subject": "Acceso a la cuenta concedido",
       "access_body": "Ahora tienes acceso a la cuenta de :name. Abra este enlace: :url"
+    },
+    "confirm": {
+      "accept_button": "acepta la invitación",
+      "decline_button": "Rechazar",
+      "decline_confirm": "¿Está seguro de que desea rechazar esta invitación?",
+      "details": "Detalles de la invitación",
+      "expires_at": "Vence",
+      "owner": "Dueño",
+      "permissions": "Permisos",
+      "scope": "Perímetro",
+      "scope_all_services": "Todos los servicios",
+      "scope_none": "Ningún servicio específico",
+      "subtitle": "{_owner} te ha invitado a gestionar sus servicios",
+      "title": "Invitación para gestionar servicios.",
+      "warning": "Al aceptar podrá acceder a los servicios listados según los permisos otorgados."
     }
   },
   "logout": "Cerrar sesión",
@@ -380,7 +410,8 @@
     "account_suspended": "Su cuenta ha sido suspendida por la razón {_reason}. Por favor, contáctenos para más información.",
     "service_name_updated": "Se ha actualizado el nombre del servicio",
     "service_billing_updated": "La información de facturación se ha actualizado",
-    "email_must_be_verified": "Su dirección de correo electrónico debe estar verificada para acceder a esta página"
+    "email_must_be_verified": "Su dirección de correo electrónico debe estar verificada para acceder a esta página",
+    "service_upgrade_not_allowed": "No se permite la mejora de este servicio."
   },
   "dashboard": {
     "monthly_usage": "Consumo acumulado este mes"
@@ -393,7 +424,8 @@
       "download": "Descargar mis datos (ZIP)",
       "btn": "Generar exportación de datos",
       "expired": "El enlace de descarga ha caducado o el archivo ya no existe.",
-      "info": "Por razones de seguridad, el enlace de descarga generado es temporal y caduca después de 24 horas."
+      "info": "Por razones de seguridad, el enlace de descarga generado es temporal y caduca después de 24 horas.",
+      "throttled": "Ya ha solicitado una exportación recientemente. Inténtelo de nuevo más tarde."
     }
   }
 }

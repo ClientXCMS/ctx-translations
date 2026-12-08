@@ -285,7 +285,11 @@
         "state_preview": "Overview of changes",
         "state_applied": "Changes applied",
         "state_failed": "Failure",
-        "state_completed": "Finished"
+        "state_completed": "Finished",
+        "filtered_catalog_unsupported": "Filtered catalog is not supported by this registrar.",
+        "form_errors_help": "Correct the errors below and try again.",
+        "form_errors_title": "Form errors",
+        "nameservers_minimum": "At least two nameservers are required."
       }
     },
     "servers": {
@@ -421,7 +425,9 @@
         "upgrade_types": {
           "invoice": "Generate an invoice to be paid by the customer",
           "no_invoice": "Improve billless service"
-        }
+        },
+        "new_product": "New product",
+        "old_product": "Old product"
       },
       "delivery": {
         "btn": "Delivering the service",
@@ -603,5 +609,9 @@
         "custom": "Custom"
       }
     }
+  },
+  "service": "Service",
+  "services": {
+    "not_found": "Service not found."
   }
 }

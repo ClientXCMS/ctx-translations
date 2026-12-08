@@ -27,7 +27,8 @@
     "removed": "Dieses Produkt wurde aus Ihrem Warenkorb entfernt",
     "added": "Dieses Produkt wurde in den Warenkorb gelegt",
     "quantity_changed": "Menge wurde geändert",
-    "already_ordered": "Sie haben bereits einen {_product}-Service bestellt"
+    "already_ordered": "Sie haben bereits einen {_product}-Service bestellt",
+    "validation_failed": "Warenkorbvalidierung fehlgeschlagen."
   },
   "checkout": {
     "title": "Bestellung",
@@ -44,7 +45,10 @@
     "choose_payment_method": "Gespeicherte Zahlungsmethoden",
     "payment_method_not_found": "Zahlungsmittel nicht gefunden",
     "not_use_payment_method": "Verwenden Sie keine gespeicherten Zahlungsmittel.",
-    "choose_payment_method_description": "Sie können ein gespeichertes Zahlungsmittel auswählen, um zu vermeiden, dass Sie Ihre Zahlungsinformationen bei jeder Bestellung eingeben müssen."
+    "choose_payment_method_description": "Sie können ein gespeichertes Zahlungsmittel auswählen, um zu vermeiden, dass Sie Ihre Zahlungsinformationen bei jeder Bestellung eingeben müssen.",
+    "empty": "Ihr Warenkorb ist leer.",
+    "mustbeconfirmed": "Sie müssen Ihre Bestellung bestätigen.",
+    "redirecting": "Weiterleitung zur Zahlung..."
   },
   "product": {
     "setupmessage": "Erste Zahlung von {_first} {_currency} {_tax} dann {_recurring} {_currency} {_tax} bis {_unit}",
@@ -52,7 +56,9 @@
     "freemessage": "Dieses Produkt ist kostenlos, bis es auf Widerruf storniert wird oder abläuft.",
     "outofstock": "Nicht vorrätig",
     "personalized": "Benutzerdefiniert",
-    "noproduct": "Keine Produkte gefunden"
+    "noproduct": "Keine Produkte gefunden",
+    "new": "Neues Produkt",
+    "old": "Altes Produkt"
   },
   "config": {
     "title": "Konfigurieren Sie Ihr Angebot",

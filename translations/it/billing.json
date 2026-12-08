@@ -44,7 +44,9 @@
         "store_mode_tax": {
           "title": "Modalità di tassazione",
           "tax_included": "Tassa inclusa",
-          "tax_excluded": "Imposta esclusa"
+          "tax_excluded": "Imposta esclusa",
+          "excluded": "Tasse escluse (HT)",
+          "included": "Tasse incluse (TTC)"
         },
         "store_enabled": "Negozio attivato",
         "store_redirect_url": "URL di reindirizzamento (se disattivato)"

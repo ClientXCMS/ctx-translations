@@ -173,7 +173,8 @@
     "errors": {
       "notfound": "Sectie niet gevonden",
       "advanced_personalization": "Schakel de module Geavanceerde aanpassing in om toegang te krijgen tot dit gedeelte",
-      "sanitized_content": "De inhoud bevat verboden PHP- of Blade-richtlijnen."
+      "sanitized_content": "De inhoud bevat verboden PHP- of Blade-richtlijnen.",
+      "not_configurable": "Deze sectie kan niet worden geconfigureerd."
     },
     "subheading": "Hier zijn de secties voor de pagina {_name}",
     "description": "Beheer en pas de verschillende secties aan die beschikbaar zijn op de site om de inhoud op een efficiënte en intuïtieve manier voor gebruikers te organiseren en te structureren.",

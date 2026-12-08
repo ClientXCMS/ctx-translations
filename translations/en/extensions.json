@@ -88,6 +88,7 @@
     "disabled": "The extension has been successfully disabled.",
     "updated": "The extension has been updated successfully.",
     "uninstalled": "The extension has been successfully uninstalled.",
-    "uninstall_must_disable_first": "The extension must be disabled before being uninstalled."
+    "uninstall_must_disable_first": "The extension must be disabled before being uninstalled.",
+    "uninstall_failed": "Uninstallation failed."
   }
 }

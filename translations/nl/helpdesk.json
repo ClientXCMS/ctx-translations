@@ -50,7 +50,8 @@
         "added": "De opmerking is toegevoegd",
         "add_comment": "Een opmerking toevoegen",
         "deleted": "De opmerking is verwijderd"
-      }
+      },
+      "staff": "Medewerker"
     },
     "create": {
       "index": "Nieuw ticket",
@@ -60,7 +61,12 @@
       "send": "Verzenden",
       "relatednone": "Geen",
       "messagehelp": "Geef zoveel mogelijk details om ons te helpen uw probleem op te lossen."
-    }
+    },
+    "not_found": "Ticket niet gevonden.",
+    "staff": "Personeel",
+    "ticket_closed_reply": "Kan niet reageren op een gesloten ticket.",
+    "ticket_created": "Uw ticket is aangemaakt.",
+    "ticket_message_cannot_edit": "Dit bericht kan niet worden bewerkt."
   },
   "admin": {
     "title": "Helpcentrum",
@@ -116,6 +122,15 @@
       "create": {
         "title": "Maak een ticket aan",
         "subheading": "Een nieuw ticket maken voor een klant"
+      },
+      "sla": {
+        "breached": "SLA overschreden",
+        "breached_by": "met {_mins} min",
+        "due_in": "Verschijnt over {_mins} min",
+        "first_response": "Eerste reactie",
+        "met": "SLA gerespecteerd",
+        "resolution": "Oplossing",
+        "title": "ALS"
       }
     },
     "departments": {
@@ -156,5 +171,8 @@
     "staff_reply": "Reactie van support",
     "you": "U",
     "closed_notice": "Dit ticket is gesloten. Open een nieuwe als u nog een vraag heeft."
+  },
+  "tickets": {
+    "customer_not_found": "Klant niet gevonden."
   }
 }

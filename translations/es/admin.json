@@ -181,7 +181,8 @@
         "title": "Clasificación de los servicios",
         "renewals_avg": "Promedio de renovaciones"
       }
-    }
+    },
+    "no_staff_stats": "No hay estadísticas disponibles"
   },
   "roles": {
     "is_default_help": "Esta función es la función predeterminada y no se puede eliminar.",
@@ -204,7 +205,9 @@
     "show": {
       "title": "Hoja de roles {_name}",
       "subheading": "Esta es la información relacionada con este rol creado en {_date}"
-    }
+    },
+    "error_delete": "No se puede eliminar este rol.",
+    "error_no_permissions": "No se puede eliminar un rol que todavía tiene permisos."
   },
   "history": {
     "title": "Histórico",
@@ -255,7 +258,9 @@
       "title": "Enviar un e-mail",
       "subheading": "Enviar un correo electrónico a un cliente o grupo de clientes",
       "preview": "Previsualizar"
-    }
+    },
+    "invalid_emails": "Las siguientes direcciones de correo electrónico no son válidas: {_emails}",
+    "no_valid_emails": "No se proporcionó una dirección de correo electrónico válida"
   },
   "products": {
     "tariff": "Arancel",
@@ -287,7 +292,8 @@
     "config": {
       "btn": "Configurar la oferta",
       "title": "Configuración de la oferta",
-      "success": "La configuración de la oferta se ha registrado correctamente."
+      "success": "La configuración de la oferta se ha registrado correctamente.",
+      "notfound": "Configuración del producto no encontrada."
     },
     "link": {
       "btn": "Enlace de pedido"
@@ -414,7 +420,8 @@
     "subheading": "Aquí está la lista de todos los clientes del sistema",
     "delete": {
       "error": "Es imposible eliminar el cliente porque las facturas siguen vinculadas a él."
-    }
+    },
+    "no_customer": "Ningún cliente"
   },
   "profile": {
     "show": {
@@ -452,7 +459,9 @@
       "total": "Total incluyendo impuestos",
       "by_currency": "Detalle por moneda"
     },
-    "delete_balance_warning": "Eliminar un crédito no modifica el saldo del cliente."
+    "delete_balance_warning": "Eliminar un crédito no modifica el saldo del cliente.",
+    "amount": "Monto",
+    "deleted_success": "La nota de crédito {_number} se ha eliminado correctamente."
   },
   "invoices": {
     "mass": {
@@ -481,8 +490,13 @@
     "deliveryqueued": "La entrega del producto se ha puesto en cola correctamente",
     "notified": "El cliente ha sido notificado",
     "regenerate_pdf": "Regenerar PDF",
-    "notify": "Notificar al cliente",
-    "edit": "Editar la factura",
+    "notify": {
+      "not_pending": "Sólo se pueden notificar facturas pendientes.",
+      "sent": "La notificación ha sido enviada."
+    },
+    "edit": {
+      "not_pending": "Sólo se pueden modificar facturas pendientes."
+    },
     "deliver": "Entregar",
     "delivered_at": "Entregado el {_date}",
     "cancelled_at": "Anulado el {_date}",
@@ -505,7 +519,8 @@
       "not_in_draft": "La factura no está en borradores",
       "empty": "No se han añadido artículos a esta factura",
       "set_in_draft": "La factura ahora es editable.",
-      "invoiceserviceinfo": "Hay una factura existente disponible para este servicio. Al agregar este producto, la factura #{_id} será cancelada."
+      "invoiceserviceinfo": "Hay una factura existente disponible para este servicio. Al agregar este producto, la factura #{_id} será cancelada.",
+      "not_in_pending": "La factura no está pendiente."
     },
     "show": {
       "notes": "Notas sobre la factura",
@@ -569,7 +584,8 @@
     "paidsuccess": "La factura se ha marcado como pagada correctamente",
     "payinvoicebtn": "Débito",
     "payinvoicetitle": "Pagar la factura",
-    "payinvoicedescription": "Cobrar de una fuente del cliente para pagar la factura."
+    "payinvoicedescription": "Cobrar de una fuente del cliente para pagar la factura.",
+    "regenerated_pdf_success": "El PDF de la factura se ha regenerado correctamente."
   },
   "admins": {
     "title": "Personal",
@@ -730,7 +746,8 @@
           "force_2fa_admin": "Forzar doble autenticación para administradores",
           "passkeys_enabled": "Autorizar claves de acceso para clientes",
           "banned_emails_help": "Separados por comas (por ejemplo, mailinator.com, yopmail.com, exemple@example.com)",
-          "hash_driver_help": "/!\\ Las contraseñas antiguas no serán compatibles con el nuevo controlador. Debe restablecer las contraseñas de los usuarios."
+          "hash_driver_help": "/!\\ Las contraseñas antiguas no serán compatibles con el nuevo controlador. Debe restablecer las contraseñas de los usuarios.",
+          "gdpr_purge_inactive_days_help": "Número de días de inactividad antes de eliminar los datos del cliente (GDPR)."
         },
         "success": "La configuración de seguridad se ha guardado correctamente."
       }
@@ -818,7 +835,9 @@
     "domain": "Dominio: {_domain}",
     "last_check": "Última comprobación {_date}",
     "client_id": "ID de cliente",
-    "force": "Forzar verificación"
+    "force": "Forzar verificación",
+    "invalid": "La licencia no es válida.",
+    "support_active": "Soporte activo hasta {_date}"
   },
   "metadata": {
     "title": "Metadatos",
@@ -861,6 +880,11 @@
     "sources": {
       "allocated": "Capacidad asignada",
       "used": "Consumo real"
+    }
+  },
+  "staffs": {
+    "badge": {
+      "expires_at": "Vence el {_date}"
     }
   }
 }

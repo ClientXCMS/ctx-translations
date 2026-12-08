@@ -27,7 +27,8 @@
     "removed": "此产品已从您的购物车中删除",
     "added": "此产品已添加到您的购物车",
     "quantity_changed": "数量已更改",
-    "already_ordered": "您已经订购了 {_product} 服务"
+    "already_ordered": "您已经订购了 {_product} 服务",
+    "validation_failed": "购物车验证失败。"
   },
   "checkout": {
     "title": "订单",
@@ -44,7 +45,10 @@
     "choose_payment_method": "已登记的支付方式",
     "payment_method_not_found": "支付方式未找到",
     "not_use_payment_method": "请勿使用已注册的支付方式",
-    "choose_payment_method_description": "您可以选择一种已注册的付款方式，以避免每次下订单时输入付款信息。"
+    "choose_payment_method_description": "您可以选择一种已注册的付款方式，以避免每次下订单时输入付款信息。",
+    "empty": "您的购物篮是空的。",
+    "mustbeconfirmed": "您必须确认您的订单。",
+    "redirecting": "重定向至付款..."
   },
   "product": {
     "setupmessage": "{_unit} 先支付 {_first} {_currency} {_tax}，然后 {_recurring} {_currency} {_tax}",
@@ -52,7 +56,9 @@
     "freemessage": "此产品在取消或过期之前是免费的。",
     "outofstock": "缺货",
     "personalized": "个性化",
-    "noproduct": "未找到产品"
+    "noproduct": "未找到产品",
+    "new": "新产品",
+    "old": "旧产品"
   },
   "config": {
     "title": "配置产品/服务",

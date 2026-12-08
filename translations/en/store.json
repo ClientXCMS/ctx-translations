@@ -27,7 +27,8 @@
     "removed": "This product has been removed from your cart",
     "added": "This product has been added to your shopping cart",
     "quantity_changed": "Quantity has been changed",
-    "already_ordered": "You have already ordered a {_product} service"
+    "already_ordered": "You have already ordered a {_product} service",
+    "validation_failed": "Cart validation failed."
   },
   "checkout": {
     "title": "Order",
@@ -44,7 +45,10 @@
     "choose_payment_method": "Registered payment methods",
     "payment_method_not_found": "Payment method not found",
     "not_use_payment_method": "Do not use a registered payment method.",
-    "choose_payment_method_description": "You can choose a saved payment method to avoid entering your payment information with each order."
+    "choose_payment_method_description": "You can choose a saved payment method to avoid entering your payment information with each order.",
+    "empty": "Your basket is empty.",
+    "mustbeconfirmed": "You must confirm your order.",
+    "redirecting": "Redirection to payment..."
   },
   "product": {
     "setupmessage": "First payment of {_first} {_currency} {_tax} then {_recurring} {_currency} {_tax} by {_unit}",
@@ -52,7 +56,9 @@
     "freemessage": "This product is free of charge until cancelled or expires.",
     "outofstock": "Out of stock",
     "personalized": "Custom",
-    "noproduct": "No products found"
+    "noproduct": "No products found",
+    "new": "New product",
+    "old": "Old product"
   },
   "config": {
     "title": "Configure your offer",

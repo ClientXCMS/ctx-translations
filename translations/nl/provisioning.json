@@ -285,7 +285,11 @@
         "state_preview": "Overzicht van wijzigingen",
         "state_applied": "Wijzigingen toegepast",
         "state_failed": "Mislukking",
-        "state_completed": "Afgerond"
+        "state_completed": "Afgerond",
+        "filtered_catalog_unsupported": "Gefilterde catalogus wordt niet ondersteund door deze registrar.",
+        "form_errors_help": "Corrigeer de onderstaande fouten en probeer het opnieuw.",
+        "form_errors_title": "Formulierfouten",
+        "nameservers_minimum": "Er zijn minimaal twee naamservers vereist."
       }
     },
     "servers": {
@@ -421,7 +425,9 @@
         "upgrade_types": {
           "invoice": "Genereer een factuur die door de klant moet worden betaald",
           "no_invoice": "Verbeter de facturaire service"
-        }
+        },
+        "new_product": "Nieuw product",
+        "old_product": "Oud product"
       },
       "delivery": {
         "btn": "Het leveren van de service",
@@ -603,5 +609,9 @@
         "custom": "Gewoonte"
       }
     }
+  },
+  "service": "Dienst",
+  "services": {
+    "not_found": "Dienst niet gevonden."
   }
 }

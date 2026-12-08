@@ -88,6 +88,7 @@
     "disabled": "De extensie is succesvol uitgeschakeld.",
     "updated": "De extensie is succesvol bijgewerkt.",
     "uninstalled": "De extensie is succesvol verwijderd.",
-    "uninstall_must_disable_first": "De extensie moet worden uitgeschakeld voordat deze kan worden verwijderd."
+    "uninstall_must_disable_first": "De extensie moet worden uitgeschakeld voordat deze kan worden verwijderd.",
+    "uninstall_failed": "Verwijdering mislukt."
   }
 }

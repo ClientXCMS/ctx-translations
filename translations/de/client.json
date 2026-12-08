@@ -48,13 +48,17 @@
       "balance_addition": "Hinzufügen des Guthabens zur Rechnung",
       "balance_addition_description": "Hinzufügung von {_amount} abzgl. von der Rechnung.",
       "title": "Kredit",
-      "balance_not_enough": "Der Saldo reicht nicht aus, um ihn zur Rechnung hinzuzufügen."
+      "balance_not_enough": "Der Saldo reicht nicht aus, um ihn zur Rechnung hinzuzufügen.",
+      "disabled": "Die Zahlung per Restbetrag ist deaktiviert.",
+      "exceeds_total": "Der verwendete Restbetrag übersteigt den Rechnungsbetrag."
     },
     "credit_notes": "Vermögenswerte",
     "credit_note_number": "Kreditnummer",
     "amount": "Menge",
     "reason": "Muster",
-    "date": "Datum"
+    "date": "Datum",
+    "not_found": "Rechnung nicht gefunden.",
+    "payment_initiated": "Zahlung veranlasst."
   },
   "emails": {
     "index": "Meine E-Mails",
@@ -86,7 +90,8 @@
       "not_supported": "Diese Zahlungsmethode wird nicht unterstützt",
       "not_found": "Diese Zahlungsmethode wurde nicht gefunden",
       "generic": "Bei dieser Zahlungsmethode ist ein Fehler aufgetreten. Bitte versuchen Sie es später erneut."
-    }
+    },
+    "redirect_required": "Um die Hinzufügung der Zahlungsart abzuschließen, ist eine Weiterleitung erforderlich."
   },
   "services": {
     "index": "Meine Leistungen",
@@ -216,7 +221,9 @@
       "answer": "Ihre Antwort",
       "answer_placeholder": "Geben Sie Ihre geheime Antwort ein...",
       "save": "Frage speichern",
-      "update": "Frage aktualisieren"
+      "update": "Frage aktualisieren",
+      "answer_help": "Die Antwort auf Ihre Sicherheitsfrage.",
+      "wrong_answer": "Die Antwort auf die Sicherheitsfrage ist falsch."
     },
     "delete": {
       "title": "Mein Konto löschen",
@@ -294,8 +301,12 @@
       "trusted_device_revoked": "Vertrauenswürdiges Gerät widerrufen.",
       "trusted_devices_revoke_all": "Alles widerrufen",
       "trusted_devices_revoked_all": "Alle vertrauenswürdigen Geräte wurden widerrufen.",
-      "connected_accounts": "Verbundene Konten"
-    }
+      "connected_accounts": "Verbundene Konten",
+      "already_enabled": "Die doppelte Authentifizierung ist bereits aktiviert.",
+      "not_enabled": "Die doppelte Authentifizierung ist nicht aktiviert."
+    },
+    "changepassword": "Ihr Passwort wurde erfolgreich geändert.",
+    "security_question_removed": "Die Sicherheitsfrage wurde entfernt."
   },
   "pending_invoices": "{_count} Rechnung(en), die auf Zahlung warten. Bitte zahlen Sie diese, um eine Unterbrechung des Dienstes zu vermeiden.",
   "subusers": {
@@ -346,13 +357,32 @@
       "invitation_accepted": "Die Einladung wurde angenommen.",
       "service_required": "Wählen Sie mindestens einen Dienst aus oder lassen Sie alle Dienste zu.",
       "service_permission_required": "Wählen Sie mindestens eine Dienstberechtigung aus.",
-      "service_access_updated": "Der Zugriff auf den Dienst wurde aktualisiert."
+      "service_access_updated": "Der Zugriff auf den Dienst wurde aktualisiert.",
+      "invitation_email_mismatch": "Diese Einladung ist für eine andere E-Mail-Adresse bestimmt.",
+      "invitation_invalid": "Diese Einladung ist ungültig oder abgelaufen.",
+      "invitation_unavailable": "Diese Einladung ist nicht mehr verfügbar.",
+      "must_verify_email": "Sie müssen Ihre E-Mail-Adresse bestätigen, um diese Einladung anzunehmen."
     },
     "mail": {
       "invitation_subject": "Einladung zum Zugriff auf ein Konto",
       "invitation_body": "Sie wurden eingeladen, auf das Konto von :name zuzugreifen. Öffnen Sie diesen Link: :url",
       "access_subject": "Kontozugriff gewährt",
       "access_body": "Sie haben jetzt Zugriff auf das Konto von :name. Öffnen Sie diesen Link: :url"
+    },
+    "confirm": {
+      "accept_button": "Nehmen Sie die Einladung an",
+      "decline_button": "Verweigern",
+      "decline_confirm": "Möchten Sie diese Einladung wirklich ablehnen?",
+      "details": "Einzelheiten zur Einladung",
+      "expires_at": "Läuft ab",
+      "owner": "Eigentümer",
+      "permissions": "Berechtigungen",
+      "scope": "Perimeter",
+      "scope_all_services": "Alle Dienstleistungen",
+      "scope_none": "Kein spezifischer Service",
+      "subtitle": "{_owner} hat Sie eingeladen, seine Dienste zu verwalten",
+      "title": "Einladung zur Verwaltung von Diensten",
+      "warning": "Wenn Sie zustimmen, können Sie auf die aufgeführten Dienste entsprechend den gewährten Berechtigungen zugreifen."
     }
   },
   "logout": "Abmeldung",
@@ -380,7 +410,8 @@
     "account_suspended": "Ihr Konto wurde aus folgendem Grund suspendiert: {_reason}. Bitte kontaktieren Sie uns für weitere Informationen.",
     "service_name_updated": "Der Name des Dienstes wurde aktualisiert",
     "service_billing_updated": "Die Rechnungsinformationen wurden aktualisiert",
-    "email_must_be_verified": "Ihre E-Mail-Adresse muss verifiziert sein, um auf diese Seite zugreifen zu können"
+    "email_must_be_verified": "Ihre E-Mail-Adresse muss verifiziert sein, um auf diese Seite zugreifen zu können",
+    "service_upgrade_not_allowed": "Eine Verbesserung dieses Dienstes ist nicht gestattet."
   },
   "dashboard": {
     "monthly_usage": "Kumulierter Verbrauch in diesem Monat"
@@ -393,7 +424,8 @@
       "download": "Meine Daten herunterladen (ZIP)",
       "btn": "Datenexport generieren",
       "expired": "Der Download-Link ist abgelaufen oder die Datei existiert nicht mehr.",
-      "info": "Aus Sicherheitsgründen ist der generierte Download-Link temporär und läuft nach 24 Stunden ab."
+      "info": "Aus Sicherheitsgründen ist der generierte Download-Link temporär und läuft nach 24 Stunden ab.",
+      "throttled": "Sie haben kürzlich bereits einen Export beantragt. Bitte versuchen Sie es später noch einmal."
     }
   }
 }

@@ -31,13 +31,17 @@
       "balance_addition": "在账单中添加余额",
       "balance_addition_description": "从发票中扣除的金额为 {_amount}.",
       "title": "信贷",
-      "balance_not_enough": "余额不足，无法将其添加到账单中。"
+      "balance_not_enough": "余额不足，无法将其添加到账单中。",
+      "disabled": "余额付款已禁用。",
+      "exceeds_total": "使用的余额金额超过发票总额。"
     },
     "credit_notes": "资产",
     "credit_note_number": "信用号",
     "amount": "数量",
     "reason": "图案",
-    "date": "日期"
+    "date": "日期",
+    "not_found": "未找到发票。",
+    "payment_initiated": "付款已启动。"
   },
   "emails": {
     "index": "我的电子邮件",
@@ -68,7 +72,8 @@
     "errors": {
       "not_supported": "不支持此付款方式",
       "not_found": "未找到此付款方式"
-    }
+    },
+    "redirect_required": "需要重定向才能完成付款方式的添加。"
   },
   "services": {
     "index": "我的服务",
@@ -197,7 +202,9 @@
       "answer": "您的答案",
       "answer_placeholder": "输入您的秘密答案...",
       "save": "保存问题",
-      "update": "更新问题"
+      "update": "更新问题",
+      "answer_help": "您的安全问题的答案。",
+      "wrong_answer": "安全问题的答案不正确。"
     },
     "delete": {
       "title": "删除我的账户",
@@ -274,8 +281,12 @@
       "trusted_device_revoked": "可信设备已被撤销。",
       "trusted_devices_revoke_all": "全部撤销",
       "trusted_devices_revoked_all": "所有受信任的设备均已被撤销。",
-      "connected_accounts": "关联账户"
-    }
+      "connected_accounts": "关联账户",
+      "already_enabled": "双重身份验证已激活。",
+      "not_enabled": "双重身份验证未激活。"
+    },
+    "changepassword": "您的密码已成功更改。",
+    "security_question_removed": "安全问题已被删除。"
   },
   "pending_invoices": "{_count} 张等待付款的发票。请向他们付款以避免服务中断。",
   "subusers": {
@@ -326,13 +337,32 @@
       "invitation_accepted": "邀请被接受了。",
       "service_required": "至少选择一项服务或允许所有服务。",
       "service_permission_required": "至少选择一项服务权限。",
-      "service_access_updated": "该服务的访问权限已更新。"
+      "service_access_updated": "该服务的访问权限已更新。",
+      "invitation_email_mismatch": "此邀请适用于另一个电子邮件地址。",
+      "invitation_invalid": "此邀请无效或已过期。",
+      "invitation_unavailable": "此邀请不再可用。",
+      "must_verify_email": "您必须验证您的电子邮件地址才能接受此邀请。"
     },
     "mail": {
       "invitation_subject": "邀请访问帐户",
       "invitation_body": "您已被邀请访问 :name 的帐户。 打开此链接：:url",
       "access_subject": "已授予帐户访问权限",
       "access_body": "您现在可以访问 :name 的帐户。 打开此链接：:url"
+    },
+    "confirm": {
+      "accept_button": "接受邀请",
+      "decline_button": "拒绝",
+      "decline_confirm": "您确定要拒绝此邀请吗？",
+      "details": "邀请详情",
+      "expires_at": "过期",
+      "owner": "所有者",
+      "permissions": "权限",
+      "scope": "周长",
+      "scope_all_services": "所有服务",
+      "scope_none": "无具体服务",
+      "subtitle": "{_owner} 邀请您管理其服务",
+      "title": "邀请管理服务",
+      "warning": "接受后，您将能够根据授予的权限访问列出的服务。"
     }
   },
   "logout": "注销",
@@ -360,7 +390,8 @@
     "account_suspended": "您的账户已被暂停，原因：{_reason}。请联系我们获取更多信息。",
     "service_name_updated": "服务名称已更新",
     "service_billing_updated": "账单信息已更新",
-    "email_must_be_verified": "您的电子邮件地址必须经过验证才能访问此页面"
+    "email_must_be_verified": "您的电子邮件地址必须经过验证才能访问此页面",
+    "service_upgrade_not_allowed": "不允许改进本服务。"
   },
   "dashboard": {
     "monthly_usage": "本月累计消费"
@@ -373,7 +404,8 @@
       "download": "下载我的数据 (ZIP)",
       "btn": "生成数据导出",
       "expired": "下载链接已过期或文件不再存在。",
-      "info": "出于安全原因，生成的下载链接是临时的，并在 24 小时后过期。"
+      "info": "出于安全原因，生成的下载链接是临时的，并在 24 小时后过期。",
+      "throttled": "您最近已请求导出。 请稍后重试。"
     }
   }
 }

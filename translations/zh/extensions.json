@@ -88,6 +88,7 @@
     "disabled": "扩展已成功禁用。",
     "updated": "扩展已成功更新。",
     "uninstalled": "插件已成功卸载。",
-    "uninstall_must_disable_first": "必须先禁用插件才能进行卸载。"
+    "uninstall_must_disable_first": "必须先禁用插件才能进行卸载。",
+    "uninstall_failed": "卸载失败。"
   }
 }

@@ -128,7 +128,9 @@
     "sent": "已发送",
     "converted": "已转换",
     "accepted": "已接受",
-    "refused": "已拒绝"
+    "refused": "已拒绝",
+    "delivered": "已交付",
+    "inactive": "无效"
   },
   "next": "下一步",
   "send": "发送",
@@ -209,5 +211,13 @@
   "reopen": "重新打开",
   "roles": "角色",
   "staffs": "员工",
-  "unblock": "解除封锁"
+  "unblock": "解除封锁",
+  "basket": "购物车",
+  "from": "从",
+  "groupcannotdeleted": "该群组无法删除。",
+  "id": "ID",
+  "mass_actions": "集体行动",
+  "never": "从不",
+  "test": "测试",
+  "until": "直到"
 }

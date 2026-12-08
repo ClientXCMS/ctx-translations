@@ -48,13 +48,17 @@
       "balance_addition": "Toevoegen van saldo aan de factuur",
       "balance_addition_description": "Toevoeging van {_amount} afgetrokken van de factuur.",
       "title": "Krediet",
-      "balance_not_enough": "Het saldo is niet voldoende om het aan de factuur toe te voegen."
+      "balance_not_enough": "Het saldo is niet voldoende om het aan de factuur toe te voegen.",
+      "disabled": "Betaling per saldo is uitgeschakeld.",
+      "exceeds_total": "Het gebruikte saldo overschrijdt het factuurtotaal."
     },
     "credit_notes": "Activa",
     "credit_note_number": "Kredietnummer",
     "amount": "Hoeveelheid",
     "reason": "Patroon",
-    "date": "Datum"
+    "date": "Datum",
+    "not_found": "Factuur niet gevonden.",
+    "payment_initiated": "Betaling gestart."
   },
   "emails": {
     "index": "Mijn e-mails",
@@ -86,7 +90,8 @@
       "not_supported": "Deze betaalmethode wordt niet ondersteund",
       "not_found": "Deze betaalmethode is niet gevonden",
       "generic": "Er is een fout opgetreden met deze betaalmethode. Probeer het later opnieuw."
-    }
+    },
+    "redirect_required": "Er is een omleiding nodig om de toevoeging van de betaalmethode af te ronden."
   },
   "services": {
     "index": "Mijn diensten",
@@ -216,7 +221,9 @@
       "answer": "Uw antwoord",
       "answer_placeholder": "Voer uw geheime antwoord in...",
       "save": "Vraag opslaan",
-      "update": "Vraag bijwerken"
+      "update": "Vraag bijwerken",
+      "answer_help": "Het antwoord op uw beveiligingsvraag.",
+      "wrong_answer": "Het antwoord op de beveiligingsvraag is onjuist."
     },
     "delete": {
       "title": "Mijn account verwijderen",
@@ -294,8 +301,12 @@
       "trusted_device_revoked": "Vertrouwd apparaat ingetrokken.",
       "trusted_devices_revoke_all": "Alles intrekken",
       "trusted_devices_revoked_all": "Alle vertrouwde apparaten zijn ingetrokken.",
-      "connected_accounts": "Verbonden accounts"
-    }
+      "connected_accounts": "Verbonden accounts",
+      "already_enabled": "Dubbele authenticatie is al geactiveerd.",
+      "not_enabled": "Dubbele authenticatie is niet geactiveerd."
+    },
+    "changepassword": "Uw wachtwoord is succesvol gewijzigd.",
+    "security_question_removed": "De beveiligingsvraag is verwijderd."
   },
   "pending_invoices": "{_count} factuur(en) in afwachting van betaling. Betaal ze om een onderbreking van de service te voorkomen.",
   "subusers": {
@@ -346,13 +357,32 @@
       "invitation_accepted": "De uitnodiging werd geaccepteerd.",
       "service_required": "Selecteer ten minste één service of sta alle services toe.",
       "service_permission_required": "Selecteer ten minste één servicemachtiging.",
-      "service_access_updated": "De toegang tot de service is bijgewerkt."
+      "service_access_updated": "De toegang tot de service is bijgewerkt.",
+      "invitation_email_mismatch": "Deze uitnodiging is bedoeld voor een ander e-mailadres.",
+      "invitation_invalid": "Deze uitnodiging is ongeldig of verlopen.",
+      "invitation_unavailable": "Deze uitnodiging is niet langer beschikbaar.",
+      "must_verify_email": "U moet uw e-mailadres verifiëren om deze uitnodiging te accepteren."
     },
     "mail": {
       "invitation_subject": "Uitnodiging voor toegang tot een account",
       "invitation_body": "Je bent uitgenodigd om toegang te krijgen tot het account van :name. Open deze link: :url",
       "access_subject": "Accounttoegang verleend",
       "access_body": "Je hebt nu toegang tot het account van :name. Open deze link: :url"
+    },
+    "confirm": {
+      "accept_button": "Accepteer de uitnodiging",
+      "decline_button": "Weigeren",
+      "decline_confirm": "Weet u zeker dat u deze uitnodiging wilt weigeren?",
+      "details": "Uitnodigingsdetails",
+      "expires_at": "Verloopt",
+      "owner": "Eigenaar",
+      "permissions": "Machtigingen",
+      "scope": "Omtrek",
+      "scope_all_services": "Alle diensten",
+      "scope_none": "Geen specifieke dienst",
+      "subtitle": "{_owner} heeft u uitgenodigd om zijn diensten te beheren",
+      "title": "Uitnodiging om services te beheren",
+      "warning": "Door te accepteren, krijgt u toegang tot de services die worden vermeld op basis van de verleende machtigingen."
     }
   },
   "logout": "Logout",
@@ -380,7 +410,8 @@
     "account_suspended": "Uw account is opgeschort om de volgende reden: {_reason}. Neem contact met ons op voor meer informatie.",
     "service_name_updated": "De naam van de dienst is bijgewerkt",
     "service_billing_updated": "Factuurgegevens zijn bijgewerkt",
-    "email_must_be_verified": "Uw e-mailadres moet worden geverifieerd om toegang te krijgen tot deze pagina"
+    "email_must_be_verified": "Uw e-mailadres moet worden geverifieerd om toegang te krijgen tot deze pagina",
+    "service_upgrade_not_allowed": "Verbetering van deze dienst is niet toegestaan."
   },
   "dashboard": {
     "monthly_usage": "Cumulatief verbruik deze maand"
@@ -393,7 +424,8 @@
       "download": "Mijn gegevens downloaden (ZIP)",
       "btn": "Gegevensexport genereren",
       "expired": "De downloadlink is verlopen of het bestand bestaat niet meer.",
-      "info": "Om veiligheidsredenen is de gegenereerde downloadlink tijdelijk en vervalt deze na 24 uur."
+      "info": "Om veiligheidsredenen is de gegenereerde downloadlink tijdelijk en vervalt deze na 24 uur.",
+      "throttled": "U heeft onlangs al een export aangevraagd. Probeer het later opnieuw."
     }
   }
 }

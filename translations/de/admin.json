@@ -181,7 +181,8 @@
         "title": "Klassifizierung von Dienstleistungen",
         "renewals_avg": "Durchschnittliche Verlängerungen"
       }
-    }
+    },
+    "no_staff_stats": "Keine Statistiken verfügbar"
   },
   "roles": {
     "is_default_help": "Diese Rolle ist die Standardrolle und kann nicht gelöscht werden.",
@@ -204,7 +205,9 @@
     "show": {
       "title": "Rollenblatt {_name}",
       "subheading": "Hier sind die Informationen zu dieser Rolle, die am {_date} erstellt wurde."
-    }
+    },
+    "error_delete": "Diese Rolle kann nicht gelöscht werden.",
+    "error_no_permissions": "Eine Rolle, die noch über Berechtigungen verfügt, kann nicht gelöscht werden."
   },
   "history": {
     "title": "Historisch",
@@ -255,7 +258,9 @@
       "title": "Senden Sie eine E-Mail",
       "subheading": "Senden einer E-Mail an einen Kunden oder eine Gruppe von Kunden",
       "preview": "Vorschau"
-    }
+    },
+    "invalid_emails": "Folgende E-Mail-Adressen sind ungültig: {_emails}",
+    "no_valid_emails": "Keine gültige E-Mail-Adresse angegeben"
   },
   "products": {
     "tariff": "Tarif",
@@ -287,7 +292,8 @@
     "config": {
       "btn": "Konfigurieren des Angebots",
       "title": "Konfigurieren des Angebots",
-      "success": "Die Angebotskonfiguration wurde erfolgreich registriert."
+      "success": "Die Angebotskonfiguration wurde erfolgreich registriert.",
+      "notfound": "Produktkonfiguration nicht gefunden."
     },
     "link": {
       "btn": "Link bestellen"
@@ -414,7 +420,8 @@
     "subheading": "Hier ist die Liste aller Kunden des Systems",
     "delete": {
       "error": "Es ist nicht möglich, den Kunden zu löschen, da die Rechnungen noch mit ihm verknüpft sind."
-    }
+    },
+    "no_customer": "Keine Kunden"
   },
   "profile": {
     "show": {
@@ -452,7 +459,9 @@
       "total": "Gesamtsumme inklusive Steuern",
       "by_currency": "Detailliert nach Währung"
     },
-    "delete_balance_warning": "Durch das Löschen einer Gutschrift ändert sich nicht das Guthaben des Kunden."
+    "delete_balance_warning": "Durch das Löschen einer Gutschrift ändert sich nicht das Guthaben des Kunden.",
+    "amount": "Betrag",
+    "deleted_success": "Gutschrift {_number} wurde erfolgreich gelöscht."
   },
   "invoices": {
     "mass": {
@@ -481,8 +490,13 @@
     "deliveryqueued": "Die Produktlieferung wurde erfolgreich in die Warteschlange gestellt",
     "notified": "Der Kunde wurde benachrichtigt",
     "regenerate_pdf": "PDF regenerieren",
-    "notify": "Benachrichtigen Sie den Kunden",
-    "edit": "Bearbeiten der Rechnung",
+    "notify": {
+      "not_pending": "Es können nur ausstehende Rechnungen benachrichtigt werden.",
+      "sent": "Die Benachrichtigung wurde gesendet."
+    },
+    "edit": {
+      "not_pending": "Nur ausstehende Rechnungen können geändert werden."
+    },
     "deliver": "Liefern",
     "delivered_at": "Geliefert am {_date}",
     "cancelled_at": "Storniert am {_date}",
@@ -505,7 +519,8 @@
       "not_in_draft": "Die Rechnung liegt nicht in Entwürfen vor",
       "empty": "Dieser Rechnung wurden keine Artikel hinzugefügt",
       "set_in_draft": "Die Rechnung kann nun bearbeitet werden.",
-      "invoiceserviceinfo": "Für diesen Service steht eine vorhandene Rechnung zur Verfügung. Wenn Sie dieses Produkt hinzufügen, wird die Rechnung #{_id} storniert."
+      "invoiceserviceinfo": "Für diesen Service steht eine vorhandene Rechnung zur Verfügung. Wenn Sie dieses Produkt hinzufügen, wird die Rechnung #{_id} storniert.",
+      "not_in_pending": "Die Rechnung ist nicht ausstehend."
     },
     "show": {
       "notes": "Hinweise auf der Rechnung",
@@ -569,7 +584,8 @@
     "paidsuccess": "Die Rechnung wurde als erfolgreich bezahlt markiert",
     "payinvoicebtn": "Soll",
     "payinvoicetitle": "Bezahlen Sie die Rechnung",
-    "payinvoicedescription": "Belasten Sie die Rechnung von einer Kundenquelle, um die Rechnung zu bezahlen."
+    "payinvoicedescription": "Belasten Sie die Rechnung von einer Kundenquelle, um die Rechnung zu bezahlen.",
+    "regenerated_pdf_success": "Das PDF der Rechnung wurde erfolgreich neu generiert."
   },
   "admins": {
     "title": "Persönlich",
@@ -730,7 +746,8 @@
           "force_2fa_admin": "Erzwingen Sie eine doppelte Authentifizierung für Administratoren",
           "passkeys_enabled": "Autorisieren Sie Zugriffsschlüssel für Kunden",
           "banned_emails_help": "Durch Kommas getrennt (z. B. mailinator.com, yopmail.com, exemple@example.com)",
-          "hash_driver_help": "/!\\ Die alten Passwörter sind nicht mit dem neuen Treiber kompatibel. Sie müssen die Benutzerpasswörter zurücksetzen."
+          "hash_driver_help": "/!\\ Die alten Passwörter sind nicht mit dem neuen Treiber kompatibel. Sie müssen die Benutzerpasswörter zurücksetzen.",
+          "gdpr_purge_inactive_days_help": "Anzahl der Tage der Inaktivität, bevor Kundendaten gelöscht werden (DSGVO)."
         },
         "success": "Die Sicherheitseinstellungen wurden erfolgreich gespeichert."
       }
@@ -818,7 +835,9 @@
     "domain": "Bereich: {_domain}",
     "last_check": "Zuletzt überprüft {_date}",
     "client_id": "Client-ID",
-    "force": "Überprüfung erzwingen"
+    "force": "Überprüfung erzwingen",
+    "invalid": "Die Lizenz ist ungültig.",
+    "support_active": "Support aktiv bis {_date}"
   },
   "metadata": {
     "title": "Metadaten",
@@ -861,6 +880,11 @@
     "sources": {
       "allocated": "Zugewiesene Kapazität",
       "used": "Tatsächlicher Verbrauch"
+    }
+  },
+  "staffs": {
+    "badge": {
+      "expires_at": "Läuft am {_date} ab"
     }
   }
 }
