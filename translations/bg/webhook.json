@@ -1,32 +1,32 @@
 {
-    "url": "URL адрес на webhook",
-    "variables": "Налични променливи: {_variables}",
-    "checkout": {
-        "title": "Нова поръчка",
-        "description": "Направена е нова поръчка"
-    },
-    "domain": "Домейн",
-    "renew": {
-        "title": "Подновяване на услугата",
-        "description": "Подновена е услуга"
-    },
-    "ticket": {
-        "title": "Нов тикет",
-        "description": "Създаден е нов тикет"
-    },
-    "ticket_answer": {
-        "title": "Отговор на тикет",
-        "description": "На тикет е отговорено"
-    },
-    "ticket_closed": {
-        "title": "Затваряне на тикет",
-        "description": "Тикет току-що е затворен"
-    },
-    "ticket_staff": {
-        "title": "Отговор на тикет от персонала"
-    },
-    "upgrade": {
-        "title": "Надграждане на услуга",
-        "description": "Една услуга беше надградена"
-    }
+  "url": "URL адрес на webhook",
+  "variables": "Налични променливи: {_variables}",
+  "checkout": {
+    "title": "Нова поръчка",
+    "description": "Направена е нова поръчка"
+  },
+  "domain": "Домейн",
+  "renew": {
+    "title": "Подновяване на услугата",
+    "description": "Подновена е услуга"
+  },
+  "ticket": {
+    "title": "Нов тикет",
+    "description": "Създаден е нов тикет"
+  },
+  "ticket_answer": {
+    "title": "Отговор на тикет",
+    "description": "На тикет е отговорено"
+  },
+  "ticket_closed": {
+    "title": "Затваряне на тикет",
+    "description": "Тикет току-що е затворен"
+  },
+  "ticket_staff": {
+    "title": "Отговор на тикет от персонала"
+  },
+  "upgrade": {
+    "title": "Надграждане на услуга",
+    "description": "Една услуга беше надградена"
+  }
 }
