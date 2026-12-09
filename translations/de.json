@@ -553,13 +553,8 @@
       "deliveryqueued": "Die Produktlieferung wurde erfolgreich in die Warteschlange gestellt",
       "notified": "Der Kunde wurde benachrichtigt",
       "regenerate_pdf": "PDF regenerieren",
-      "notify": {
-        "not_pending": "Es können nur ausstehende Rechnungen benachrichtigt werden.",
-        "sent": "Die Benachrichtigung wurde gesendet."
-      },
-      "edit": {
-        "not_pending": "Nur ausstehende Rechnungen können geändert werden."
-      },
+      "notify": "Benachrichtigen Sie den Kunden",
+      "edit": "Bearbeiten der Rechnung",
       "deliver": "Liefern",
       "delivered_at": "Geliefert am {_date}",
       "cancelled_at": "Storniert am {_date}",

@@ -553,13 +553,8 @@
       "deliveryqueued": "De levering van het product is succesvol in de wachtrij geplaatst",
       "notified": "De klant is op de hoogte gebracht",
       "regenerate_pdf": "PDF regenereren",
-      "notify": {
-        "not_pending": "Alleen openstaande facturen kunnen worden aangemeld.",
-        "sent": "De melding is verzonden."
-      },
-      "edit": {
-        "not_pending": "Alleen openstaande facturen kunnen worden gewijzigd."
-      },
+      "notify": "De klant op de hoogte stellen",
+      "edit": "De factuur bewerken",
       "deliver": "Leveren",
       "delivered_at": "Afgeleverd op {_date}",
       "cancelled_at": "Geannuleerd op {_date}",

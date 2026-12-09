@@ -553,13 +553,8 @@
       "deliveryqueued": "La consegna del prodotto è stata messa in coda con successo",
       "notified": "Il cliente è stato avvisato",
       "regenerate_pdf": "Rigenera PDF",
-      "notify": {
-        "not_pending": "Possono essere notificate solo le fatture in sospeso.",
-        "sent": "La notifica è stata inviata."
-      },
-      "edit": {
-        "not_pending": "È possibile modificare solo le fatture in sospeso."
-      },
+      "notify": "Avvisare il cliente",
+      "edit": "Modificare la fattura",
       "deliver": "Consegnare",
       "delivered_at": "Consegnato il {_date}",
       "cancelled_at": "Annullato il {_date}",

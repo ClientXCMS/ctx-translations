@@ -553,13 +553,8 @@
       "deliveryqueued": "La entrega del producto se ha puesto en cola correctamente",
       "notified": "El cliente ha sido notificado",
       "regenerate_pdf": "Regenerar PDF",
-      "notify": {
-        "not_pending": "Sólo se pueden notificar facturas pendientes.",
-        "sent": "La notificación ha sido enviada."
-      },
-      "edit": {
-        "not_pending": "Sólo se pueden modificar facturas pendientes."
-      },
+      "notify": "Notificar al cliente",
+      "edit": "Editar la factura",
       "deliver": "Entregar",
       "delivered_at": "Entregado el {_date}",
       "cancelled_at": "Anulado el {_date}",

@@ -490,13 +490,8 @@
     "deliveryqueued": "Product delivery has been queued successfully",
     "notified": "The customer has been notified",
     "regenerate_pdf": "Regenerate PDF",
-    "notify": {
-      "not_pending": "Only pending invoices can be notified.",
-      "sent": "The notification has been sent."
-    },
-    "edit": {
-      "not_pending": "Only pending invoices can be modified."
-    },
+    "notify": "Notify the customer",
+    "edit": "Edit the invoice",
     "deliver": "Deliver",
     "delivered_at": "Delivered on {_date}",
     "cancelled_at": "Cancelled on {_date}",

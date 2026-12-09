@@ -492,13 +492,8 @@
     "deliveryqueued": "产品交付已成功加入队列",
     "notified": "客户已收到通知",
     "regenerate_pdf": "重新生成 PDF",
-    "notify": {
-      "not_pending": "只能通知待处理的发票。",
-      "sent": "通知已发送。"
-    },
-    "edit": {
-      "not_pending": "只能修改待处理的发票。"
-    },
+    "notify": "通知客户",
+    "edit": "编辑发票",
     "deliver": "交货",
     "delivered_at": "交付于{_date}",
     "cancelled_at": "取消于{_date}",
@@ -587,7 +582,10 @@
     "payinvoicebtn": "借方",
     "payinvoicetitle": "支付账单",
     "payinvoicedescription": "从客户来源收取费用以支付账单。",
-    "regenerated_pdf_success": "发票的 PDF 已成功重新生成。"
+    "regenerated_pdf_success": "发票的 PDF 已成功重新生成。",
+    "notify_not_pending": "只能通知待处理的发票。",
+    "notify_sent": "通知已发送。",
+    "edit_not_pending": "只能修改待处理的发票。"
   },
   "admins": {
     "title": "员工",
