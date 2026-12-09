@@ -585,7 +585,10 @@
     "payinvoicebtn": "Debit",
     "payinvoicetitle": "Pay the bill",
     "payinvoicedescription": "Charge from a customer source to pay the bill.",
-    "regenerated_pdf_success": "The PDF of the invoice has been successfully regenerated."
+    "regenerated_pdf_success": "The PDF of the invoice has been successfully regenerated.",
+    "edit_not_pending": "Only pending bills can be changed.",
+    "notify_not_pending": "Only pending invoices can be notified.",
+    "notify_sent": "The notification has been sent."
   },
   "admins": {
     "title": "Staffs",

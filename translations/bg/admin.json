@@ -585,7 +585,10 @@
     "payinvoicebtn": "Дебит",
     "payinvoicetitle": "Платете фактурата",
     "payinvoicedescription": "Дебит от клиентски източник за плащане на фактурата.",
-    "regenerated_pdf_success": "PDF файлът на фактурата е успешно регенериран."
+    "regenerated_pdf_success": "PDF файлът на фактурата е успешно регенериран.",
+    "edit_not_pending": "Могат да се променят само фактури.",
+    "notify_not_pending": "Могат да се подават само фактури, които са в неизпълнение.",
+    "notify_sent": "Известието е изпратено."
   },
   "admins": {
     "title": "Лична",

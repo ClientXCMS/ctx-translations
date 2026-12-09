@@ -648,7 +648,10 @@
       "payinvoicebtn": "Débito",
       "payinvoicetitle": "Pagar la factura",
       "payinvoicedescription": "Cobrar de una fuente del cliente para pagar la factura.",
-      "regenerated_pdf_success": "El PDF de la factura se ha regenerado correctamente."
+      "regenerated_pdf_success": "El PDF de la factura se ha regenerado correctamente.",
+      "edit_not_pending": "Sólo las facturas en espera pueden ser modificadas.",
+      "notify_not_pending": "Sólo las facturas en espera pueden ser notificadas.",
+      "notify_sent": "La notificación ha sido enviada."
     },
     "admins": {
       "title": "Personal",

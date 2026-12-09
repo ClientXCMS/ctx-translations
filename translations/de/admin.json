@@ -585,7 +585,10 @@
     "payinvoicebtn": "Soll",
     "payinvoicetitle": "Bezahlen Sie die Rechnung",
     "payinvoicedescription": "Belasten Sie die Rechnung von einer Kundenquelle, um die Rechnung zu bezahlen.",
-    "regenerated_pdf_success": "Das PDF der Rechnung wurde erfolgreich neu generiert."
+    "regenerated_pdf_success": "Das PDF der Rechnung wurde erfolgreich neu generiert.",
+    "edit_not_pending": "Nur wartende Rechnungen können geändert werden.",
+    "notify_not_pending": "Nur wartende Rechnungen können benachrichtigt werden.",
+    "notify_sent": "Die Benachrichtigung wurde gesendet."
   },
   "admins": {
     "title": "Persönlich",

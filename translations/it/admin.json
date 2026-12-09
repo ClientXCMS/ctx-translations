@@ -585,7 +585,10 @@
     "payinvoicebtn": "Addebitare",
     "payinvoicetitle": "Paga il conto",
     "payinvoicedescription": "Addebita da una fonte del cliente per pagare la fattura.",
-    "regenerated_pdf_success": "Il PDF della fattura è stato rigenerato con successo."
+    "regenerated_pdf_success": "Il PDF della fattura è stato rigenerato con successo.",
+    "edit_not_pending": "Solo le fatture in attesa possono essere modificate.",
+    "notify_not_pending": "Solo le fatture in attesa possono essere notificate.",
+    "notify_sent": "La notifica è stata inviata."
   },
   "admins": {
     "title": "Personale",

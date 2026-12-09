@@ -585,7 +585,10 @@
     "payinvoicebtn": "Debiteren",
     "payinvoicetitle": "Betaal de rekening",
     "payinvoicedescription": "Breng kosten in rekening bij een klant om de rekening te betalen.",
-    "regenerated_pdf_success": "De PDF van de factuur is succesvol opnieuw gegenereerd."
+    "regenerated_pdf_success": "De PDF van de factuur is succesvol opnieuw gegenereerd.",
+    "edit_not_pending": "Alleen rekeningen in afwachting kunnen worden gewijzigd.",
+    "notify_not_pending": "Alleen facturen in afwachting kunnen worden meegedeeld.",
+    "notify_sent": "De kennisgeving is verzonden."
   },
   "admins": {
     "title": "Persoonlijk",

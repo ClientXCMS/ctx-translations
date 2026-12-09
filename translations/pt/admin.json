@@ -585,7 +585,10 @@
     "payinvoicebtn": "Debitar",
     "payinvoicetitle": "Pague a conta",
     "payinvoicedescription": "Cobrar de uma fonte do cliente para pagar a conta.",
-    "regenerated_pdf_success": "O PDF da fatura foi regenerado com sucesso."
+    "regenerated_pdf_success": "O PDF da fatura foi regenerado com sucesso.",
+    "edit_not_pending": "Somente as faturas pendentes podem ser alteradas.",
+    "notify_not_pending": "Somente as faturas em espera podem ser notificadas.",
+    "notify_sent": "A notificação foi enviada."
   },
   "admins": {
     "title": "Pessoal",
