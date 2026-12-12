@@ -34,7 +34,8 @@
         "rates": {
           "title": "Btw-tarief",
           "vat_rate_by_country": "Btw-tarief per land van de klant",
-          "vat_rate_fixed": "Vast btw-tarief"
+          "vat_rate_fixed": "Vast btw-tarief",
+          "vat_rate_by_company_country": "BTW-tarief van het land van de onderneming die betaalt (anders dan het land van de klant)"
         },
         "display_product_price": {
           "title": "Weergave van productprijzen",

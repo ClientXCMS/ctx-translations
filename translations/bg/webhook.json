@@ -1,0 +1,32 @@
+{
+  "url": "URL на Webhook",
+  "variables": "Променливи: {_variables}",
+  "checkout": {
+    "title": "Нова заповед",
+    "description": "Направена е нова поръчка"
+  },
+  "domain": "Областта",
+  "renew": {
+    "title": "Обновяване на услугата",
+    "description": "Услугата е подновена."
+  },
+  "ticket": {
+    "title": "Нов билет",
+    "description": "Създаден е нов билет"
+  },
+  "ticket_answer": {
+    "title": "Отговор на билет",
+    "description": "Билетът получи отговор"
+  },
+  "ticket_closed": {
+    "title": "Затваряне на билет",
+    "description": "Билетът е бил затворен."
+  },
+  "ticket_staff": {
+    "title": "Отговор на билет от служител"
+  },
+  "upgrade": {
+    "title": "Услуги на ниво",
+    "description": "Услугата е актуализирана"
+  }
+}

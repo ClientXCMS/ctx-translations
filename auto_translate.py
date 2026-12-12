@@ -20,7 +20,7 @@ from translation_engine import TranslationEngine
 
 TRANSLATIONS_DIR = "translations"
 FR = "fr"
-LANGUAGES = ["en", "de", "es", "it", "nl", "pt"]
+LANGUAGES = ["en", "de", "es", "it", "nl", "pt", "bg"]
 BUDGET_FILE = ".translation_budget.json"
 HASHES_FILENAME = ".translation_hashes"
 DAILY_CHARACTER_BUDGET = int(os.environ.get("TRANSLATION_DAILY_CHARACTER_BUDGET", "200000"))

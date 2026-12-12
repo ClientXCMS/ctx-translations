@@ -26,7 +26,7 @@ def compare_translations(source_file, target_file):
 if __name__ == "__main__":
     translations_dir = "translations"
     source_lang = "fr.json"
-    languages = ["de.json", "en.json", "es.json", "it.json", "nl.json", "pt.json", "zh.json"]
+    languages = ["de.json", "en.json", "es.json", "it.json", "nl.json", "pt.json", "zh.json", "bg.json"]
     
     all_missing = {}
     for lang in languages:

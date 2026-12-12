@@ -1,0 +1,75 @@
+{
+  "admin": {
+    "upgrades": {
+      "title": "Подобрения на услугите",
+      "description": "Обърнете внимание на подобренията, направени от клиентите в техните услуги"
+    },
+    "global_balance": "Глобални пари",
+    "settings": {
+      "title": "фактуриране",
+      "description": "Настройте опциите за фактуриране, като валута, данъци и условия за плащане.",
+      "success": "Параметрите за фактуриране са записани успешно.",
+      "webhookoncheckout": "Уебсайтът на Checkout",
+      "tax": "Управление на ДДС",
+      "fields": {
+        "store_vat_enabled": "Активиране на ДДС",
+        "customermustbeconfirmed": "Клиентът трябва да бъде потвърден, за да поръча",
+        "toslink": "Връзка към Общите условия за продажба",
+        "invoice_prefix": "Предварително фактуриране",
+        "billing_mode": "Начин на фактуриране",
+        "billing_modes": {
+          "proforma": "Проформа",
+          "invoice": "Фактура"
+        },
+        "add_setupfee_on_upgrade": "Добавяне на разходи за конфигурация при подобрение",
+        "minimum_days_to_force_renewal_with_upgrade": "Минимални срокове в дни за принуждаване на подновяване с подобрение",
+        "remove_pending_invoice": "Действие по фактури в очакване след (ден)",
+        "remove_pending_invoice_help": "0 за изключване",
+        "allow_add_balance_to_invoices": "Добавяне на допълнителни суми към фактури",
+        "remove_pending_invoice_types": {
+          "delete": "премахване",
+          "cancel": "Отмени"
+        },
+        "vat_default_country": "Страни по подразбиране за ДДС",
+        "rates": {
+          "title": "Ставка на ДДС",
+          "vat_rate_by_country": "Ставка на ДДС по държави на клиента",
+          "vat_rate_fixed": "Фиксиран размер на ДДС",
+          "vat_rate_by_company_country": "Ставка на ДДС в страната на предприятието, което плаща (освен в страната на клиента)"
+        },
+        "display_product_price": {
+          "title": "Показване на цени на продуктите",
+          "included": "Включено - Показаната цена е TTC",
+          "excluded": "Изключено - Намерената цена е HT"
+        },
+        "store_mode_tax": {
+          "title": "начин на данъчно облагане",
+          "tax_included": "Данък включен",
+          "tax_excluded": "Данъкът е изключен"
+        },
+        "store_enabled": "Активиран магазин",
+        "store_redirect_url": "URL адрес на пренасочване (ако е деактивиран)"
+      }
+    },
+    "title": "фактуриране",
+    "subheading": "Управление на абонаменти и плащания",
+    "subscriptions": {
+      "create": {
+        "title": "Създаване на абонамент",
+        "subheading": "Създаване на абонамент за клиент"
+      },
+      "title": "абонаментите",
+      "description": "Управление на текущите абонаменти за автоматично подновяване на клиенти.",
+      "last_payment_at": "Последно плащане",
+      "active_subscription": "Активни абонаменти",
+      "services_empty": "Няма намерени услуги",
+      "earn": {
+        "service_subscription_help": "Тези данни се основават на {_date}",
+        "monthly": "абонаментите",
+        "monthly_earn": "Обновяване",
+        "subscription_and_services": "Поддръжка и подновяване на услуги",
+        "monthly_help": "Абонаментите се отчитат при подновяване"
+      }
+    }
+  }
+}

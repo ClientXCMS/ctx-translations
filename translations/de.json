@@ -1093,7 +1093,8 @@
           "rates": {
             "title": "Mehrwertsteuersatz",
             "vat_rate_by_country": "Mehrwertsteuersatz nach Land des Kunden",
-            "vat_rate_fixed": "Fester Mehrwertsteuersatz"
+            "vat_rate_fixed": "Fester Mehrwertsteuersatz",
+            "vat_rate_by_company_country": "Mehrwertsteuersatz des Landes des bezahlenden Unternehmens (außer dem Land des Kunden)"
           },
           "display_product_price": {
             "title": "Anzeige des Produktpreises",
@@ -1608,7 +1609,13 @@
       "chorus_service_code": "Service-Code für Chorus Pro",
       "chorus_commitment_number": "Verpflichtungsnummer Chorus Pro",
       "vat_number": "Umsatzsteuer-Identifikationsnummer",
+      "vat_number_validated": "Bestätigt von VIES die {_date}.",
+      "vat_number_unvalidated": "Nicht bestätigt von VIES: Die Nummer bestimmt nicht das Land des Unternehmens.",
+      "vat_number_invalid": "Diese Mehrwertsteuernummer innerhalb der Gemeinschaft wird von der VIES-Dienststelle der Europäischen Kommission nicht anerkannt. Bitte überprüfen Sie diese oder lassen Sie das Feld leer.",
       "tax_registration_number": "Identifiant fiscal local",
+      "company_country": "Länder des Unternehmens",
+      "company_country_help": "Länder, deren Mehrwertsteuer gilt, wenn dieser Modus aktiviert ist.Informationen werden automatisch von der von VIES bestätigten Mehrwertsteuer-Nummer angezeigt; wählen Sie ein Land aus, um es zu erzwingen, oder lassen Sie es leer, um das Land der bestätigten Nummer zu verwenden, wenn es keine Kontonummer gibt.",
+      "vat_applied": "Anwendbare Mehrwertsteuer: {_country} ( {_rate} %)",
       "tax_subject_status": "Steuerliche Situation des Vereins",
       "tax_subject_status_help": "Diese Informationen bestimmen, ob die Transaktion unter die elektronische Rechnungsstellung oder das E-Reporting fällt.",
       "tax_status_unknown": "Ich weiß es noch nicht",
@@ -1682,6 +1689,8 @@
       "services": "Dienstleistungen",
       "mixed": "Waren und Dienstleistungen",
       "vat_on_debits": "Die Mehrwertsteuer ist aufgrund der Belastung zu zahlen",
+      "vies_check": "Überprüfen Sie die intra-EU-Mehrwertsteuernummern bei VIES",
+      "vies_check_help": "Eine von VIES abgelehnte Nummer wird abgelehnt. Wenn VIES nicht verfügbar ist, wird die Nummer akzeptiert, ohne bestätigt zu werden. Nur eine bestätigte Nummer bestimmt das Unternehmensland; das Team kann sie auch aus dem Kundenblatt auswählen.",
       "seller_street": "Der Weg des Verkäufers",
       "seller_address2": "Zusätzliche Adresse des Verkäufers",
       "seller_zipcode": "Postleitzahl des Verkäufers",
