@@ -197,7 +197,8 @@
         "title": "Classificatie van diensten",
         "renewals_avg": "Gemiddelde verlengingen"
       }
-    }
+    },
+    "no_staff_stats": "Geen statistieken beschikbaar"
   },
   "roles": {
     "is_default_help": "Deze rol is de standaardrol en kan niet worden verwijderd.",
@@ -223,7 +224,9 @@
     "show": {
       "title": "Rol blad {_name}",
       "subheading": "Hier is de informatie met betrekking tot deze rol die is gemaakt op {_date}"
-    }
+    },
+    "error_delete": "Deze rol kan niet worden verwijderd.",
+    "error_no_permissions": "Het is niet mogelijk om een rol te verwijderen die nog toestemmingen heeft."
   },
   "history": {
     "title": "Systeem geschiedenis",
@@ -274,7 +277,9 @@
       "title": "Stuur een e-mail",
       "subheading": "Een e-mail sturen naar een klant of groep klanten",
       "preview": "Voorbeeld"
-    }
+    },
+    "invalid_emails": "De volgende e-mailadressen zijn ongeldig: {_emails}",
+    "no_valid_emails": "Geen geldig e-mailadres verstrekt"
   },
   "products": {
     "tariff": "Tarief",
@@ -306,7 +311,8 @@
     "config": {
       "btn": "Configureer de aanbieding",
       "title": "Het aanbod configureren",
-      "success": "De configuratie van de aanbieding is succesvol geregistreerd."
+      "success": "De configuratie van de aanbieding is succesvol geregistreerd.",
+      "notfound": "Configuratie van het product niet gevonden."
     },
     "link": {
       "btn": "Bestel Link"
@@ -433,7 +439,8 @@
     "subheading": "Hier is de lijst van alle klanten van het systeem",
     "delete": {
       "error": "Het is onmogelijk om de klant te verwijderen omdat er nog facturen aan gekoppeld zijn."
-    }
+    },
+    "no_customer": "Geen klant"
   },
   "profile": {
     "show": {
@@ -471,7 +478,9 @@
       "total": "Totaal inclusief belasting",
       "by_currency": "Detail per valuta"
     },
-    "delete_balance_warning": "Het verwijderen van een tegoed heeft geen invloed op het saldo van de klant."
+    "delete_balance_warning": "Het verwijderen van een tegoed heeft geen invloed op het saldo van de klant.",
+    "amount": "bedrag",
+    "deleted_success": "Het hebben van {_number} is met succes verwijderd."
   },
   "invoices": {
     "mass": {
@@ -524,7 +533,8 @@
       "not_in_draft": "De factuur is niet in concept",
       "empty": "Er zijn geen artikelen aan deze factuur toegevoegd",
       "set_in_draft": "De factuur kan nu worden bewerkt.",
-      "invoiceserviceinfo": "Voor deze service is een bestaande factuur beschikbaar. Door dit product toe te voegen, wordt de factuur #{_id} geannuleerd."
+      "invoiceserviceinfo": "Voor deze service is een bestaande factuur beschikbaar. Door dit product toe te voegen, wordt de factuur #{_id} geannuleerd.",
+      "not_in_pending": "De factuur staat niet te wachten."
     },
     "show": {
       "notes": "Opmerkingen op de factuur",
@@ -588,7 +598,11 @@
     "paidsuccess": "De factuur is gemarkeerd als succesvol betaald",
     "payinvoicebtn": "Debiteren",
     "payinvoicetitle": "Betaal de rekening",
-    "payinvoicedescription": "Breng kosten in rekening bij een klant om de rekening te betalen."
+    "payinvoicedescription": "Breng kosten in rekening bij een klant om de rekening te betalen.",
+    "regenerated_pdf_success": "De PDF van de factuur is met succes vernieuwd.",
+    "edit_not_pending": "Alleen rekeningen in afwachting kunnen worden gewijzigd.",
+    "notify_not_pending": "Alleen facturen in afwachting kunnen worden meegedeeld.",
+    "notify_sent": "De kennisgeving is verzonden."
   },
   "admins": {
     "title": "Persoonlijk",
@@ -750,7 +764,8 @@
           "force_2fa_admin": "Forceer dubbele authenticatie voor beheerders",
           "passkeys_enabled": "Autoriseer toegangssleutels voor klanten",
           "banned_emails_help": "Gescheiden door komma's (bijv. mailinator.com, yopmail.com, exemple@example.com)",
-          "hash_driver_help": "/!\\ De oude wachtwoorden zijn niet compatibel met het nieuwe stuurprogramma. U moet gebruikerswachtwoorden opnieuw instellen."
+          "hash_driver_help": "/!\\ De oude wachtwoorden zijn niet compatibel met het nieuwe stuurprogramma. U moet gebruikerswachtwoorden opnieuw instellen.",
+          "gdpr_purge_inactive_days_help": "Aantal dagen van inactiviteit vóór de verwijdering van klantgegevens (GDPR)."
         },
         "success": "De beveiligingsinstellingen zijn succesvol opgeslagen."
       }
@@ -846,7 +861,9 @@
     "credentials_help": "Herstel uw klant-ID en klantgeheim vanuit uw clientxcms.com-ruimte.",
     "link": "Mijn account koppelen",
     "unlink": "De rekening splitsen",
-    "unlinked": "Het CLIENTXCMS-account is verwijderd. reeds geïnstalleerde extensies blijven werken."
+    "unlinked": "Het CLIENTXCMS-account is verwijderd. reeds geïnstalleerde extensies blijven werken.",
+    "invalid": "De vergunning is ongeldig.",
+    "support_active": "Actieve ondersteuning tot {_date}"
   },
   "metadata": {
     "title": "Metagegevens",
@@ -889,6 +906,11 @@
     "sources": {
       "allocated": "Toegewezen capaciteit",
       "used": "Werkelijk verbruik"
+    }
+  },
+  "staffs": {
+    "badge": {
+      "expires_at": "Verlopen van de {_date}"
     }
   }
 }

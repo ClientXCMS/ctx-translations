@@ -197,7 +197,8 @@
         "title": "Classification of services",
         "renewals_avg": "Average renewals"
       }
-    }
+    },
+    "no_staff_stats": "No statistics available"
   },
   "roles": {
     "is_default_help": "This role is the default role and cannot be deleted.",
@@ -223,7 +224,9 @@
     "show": {
       "title": "Role sheet {_name}",
       "subheading": "Here is the information related to this role created on {_date}"
-    }
+    },
+    "error_delete": "This role cannot be removed.",
+    "error_no_permissions": "It is not possible to delete a role with permissions."
   },
   "history": {
     "title": "History",
@@ -274,7 +277,9 @@
       "title": "Send an email",
       "subheading": "Send an email to a customer or group of customers",
       "preview": "Preview"
-    }
+    },
+    "invalid_emails": "The following email addresses are invalid: {_emails}",
+    "no_valid_emails": "No valid email address provided"
   },
   "products": {
     "tariff": "Tariff",
@@ -306,7 +311,8 @@
     "config": {
       "btn": "Configure the offer",
       "title": "Configuring the offer",
-      "success": "The offer configuration has been successfully registered."
+      "success": "The offer configuration has been successfully registered.",
+      "notfound": "Configuration of the unfound product."
     },
     "link": {
       "btn": "Order Link"
@@ -433,7 +439,8 @@
     "subheading": "Here is the list of all the customers of the system",
     "delete": {
       "error": "It is impossible to delete the customer because invoices are still linked to it."
-    }
+    },
+    "no_customer": "No Customer"
   },
   "profile": {
     "show": {
@@ -471,7 +478,9 @@
       "total": "Total including tax",
       "by_currency": "Detail by currency"
     },
-    "delete_balance_warning": "Deleting a credit does not modify the customer's balance."
+    "delete_balance_warning": "Deleting a credit does not modify the customer's balance.",
+    "amount": "amount",
+    "deleted_success": "The {_number} has been successfully removed."
   },
   "invoices": {
     "mass": {
@@ -524,7 +533,8 @@
       "not_in_draft": "The invoice is not in drafts",
       "empty": "No items have been added to this invoice",
       "set_in_draft": "The invoice is now editable.",
-      "invoiceserviceinfo": "An existing invoice is available for this service. By adding this product, the invoice #{_id} will be cancelled."
+      "invoiceserviceinfo": "An existing invoice is available for this service. By adding this product, the invoice #{_id} will be cancelled.",
+      "not_in_pending": "The bill is not waiting."
     },
     "show": {
       "notes": "Notes on the invoice",
@@ -588,7 +598,11 @@
     "paidsuccess": "The invoice has been marked as successfully paid",
     "payinvoicebtn": "Debit",
     "payinvoicetitle": "Pay the bill",
-    "payinvoicedescription": "Charge from a customer source to pay the bill."
+    "payinvoicedescription": "Charge from a customer source to pay the bill.",
+    "regenerated_pdf_success": "The PDF of the invoice has been successfully regenerated.",
+    "edit_not_pending": "Only pending bills can be changed.",
+    "notify_not_pending": "Only pending invoices can be notified.",
+    "notify_sent": "The notification has been sent."
   },
   "admins": {
     "title": "Staffs",
@@ -750,7 +764,8 @@
           "force_2fa_admin": "Force double authentication for administrators",
           "passkeys_enabled": "Authorize access keys for clients",
           "banned_emails_help": "Separated by commas (e.g. mailinator.com, yopmail.com, exemple@example.com)",
-          "hash_driver_help": "/!\\ The old passwords will not be compatible with the new driver. You need to reset user passwords."
+          "hash_driver_help": "/!\\ The old passwords will not be compatible with the new driver. You need to reset user passwords.",
+          "gdpr_purge_inactive_days_help": "Number of days of inactivity before customer data erasure (GDPR)."
         },
         "success": "The security settings have been saved successfully."
       }
@@ -846,7 +861,9 @@
     "credentials_help": "Recover your customer ID and customer secret from your space on clientxcms.com.",
     "link": "Link to My Account",
     "unlink": "Divide the account",
-    "unlinked": "The CLIENTXCMS account has been deleted. The already installed extensions continue to work."
+    "unlinked": "The CLIENTXCMS account has been deleted. The already installed extensions continue to work.",
+    "invalid": "The license is invalid.",
+    "support_active": "Active support up to {_date}"
   },
   "metadata": {
     "title": "Metadata",
@@ -889,6 +906,11 @@
     "sources": {
       "allocated": "Allocated capacity",
       "used": "Actual consumption"
+    }
+  },
+  "staffs": {
+    "badge": {
+      "expires_at": "Expires the {_date}"
     }
   }
 }

@@ -128,7 +128,9 @@
     "sent": "Sent",
     "converted": "Converted",
     "accepted": "Accepted",
-    "refused": "Refused"
+    "refused": "Refused",
+    "delivered": "delivered",
+    "inactive": "inactive"
   },
   "next": "Next",
   "send": "Send",
@@ -209,5 +211,13 @@
   "reopen": "Reopen",
   "roles": "Roles",
   "staffs": "Staff",
-  "unblock": "Unblock"
+  "unblock": "Unblock",
+  "basket": "The basket",
+  "from": "by Du",
+  "groupcannotdeleted": "This group cannot be removed.",
+  "id": "ID is",
+  "mass_actions": "Grouped Actions",
+  "never": "never",
+  "test": "Testing",
+  "until": "Until the"
 }

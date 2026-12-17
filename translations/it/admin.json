@@ -197,7 +197,8 @@
         "title": "Classificazione dei servizi",
         "renewals_avg": "Rinnovi medi"
       }
-    }
+    },
+    "no_staff_stats": "Nessuna statistica disponibile"
   },
   "roles": {
     "is_default_help": "Questo ruolo è quello predefinito e non può essere eliminato.",
@@ -223,7 +224,9 @@
     "show": {
       "title": "Foglio dei ruoli {_name}",
       "subheading": "Di seguito sono riportate le informazioni relative a questo ruolo creato il {_date}"
-    }
+    },
+    "error_delete": "Non è possibile eliminare questo ruolo.",
+    "error_no_permissions": "Non è possibile rimuovere un ruolo con ulteriori autorizzazioni."
   },
   "history": {
     "title": "Storico",
@@ -274,7 +277,9 @@
       "title": "Invia un'e-mail",
       "subheading": "Inviare un'email a un cliente o a un gruppo di clienti",
       "preview": "Anteprima"
-    }
+    },
+    "invalid_emails": "I seguenti indirizzi di posta elettronica sono non validi: {_emails}",
+    "no_valid_emails": "Nessun indirizzo e-mail valido fornito"
   },
   "products": {
     "tariff": "Tariffa",
@@ -306,7 +311,8 @@
     "config": {
       "btn": "Configura l'offerta",
       "title": "Configurazione dell'offerta",
-      "success": "La configurazione dell'offerta è stata registrata correttamente."
+      "success": "La configurazione dell'offerta è stata registrata correttamente.",
+      "notfound": "Configurazione del prodotto non trovato."
     },
     "link": {
       "btn": "Link per l'ordine"
@@ -433,7 +439,8 @@
     "subheading": "Ecco l'elenco di tutti i clienti del sistema",
     "delete": {
       "error": "È impossibile eliminare il cliente perché le fatture sono ancora collegate ad esso."
-    }
+    },
+    "no_customer": "Nessun cliente"
   },
   "profile": {
     "show": {
@@ -471,7 +478,9 @@
       "total": "Totale IVA inclusa",
       "by_currency": "Dettaglio per valuta"
     },
-    "delete_balance_warning": "L'eliminazione di un credito non modifica il saldo del cliente."
+    "delete_balance_warning": "L'eliminazione di un credito non modifica il saldo del cliente.",
+    "amount": "Quantità",
+    "deleted_success": "Avere {_number} è stato eliminato con successo."
   },
   "invoices": {
     "mass": {
@@ -524,7 +533,8 @@
       "not_in_draft": "La fattura non è in bozza",
       "empty": "Nessun articolo è stato aggiunto a questa fattura",
       "set_in_draft": "La fattura è ora modificabile.",
-      "invoiceserviceinfo": "Per questo servizio è disponibile una fattura esistente. Aggiungendo questo prodotto, la fattura #{_id} verrà annullata."
+      "invoiceserviceinfo": "Per questo servizio è disponibile una fattura esistente. Aggiungendo questo prodotto, la fattura #{_id} verrà annullata.",
+      "not_in_pending": "La fattura non è in attesa."
     },
     "show": {
       "notes": "Note sulla fattura",
@@ -588,7 +598,11 @@
     "paidsuccess": "La fattura è stata contrassegnata come pagata correttamente",
     "payinvoicebtn": "Addebitare",
     "payinvoicetitle": "Paga il conto",
-    "payinvoicedescription": "Addebita da una fonte del cliente per pagare la fattura."
+    "payinvoicedescription": "Addebita da una fonte del cliente per pagare la fattura.",
+    "regenerated_pdf_success": "Il PDF della fattura è stato rigenerato con successo.",
+    "edit_not_pending": "Solo le fatture in attesa possono essere modificate.",
+    "notify_not_pending": "Solo le fatture in attesa possono essere notificate.",
+    "notify_sent": "La notifica è stata inviata."
   },
   "admins": {
     "title": "Personale",
@@ -750,7 +764,8 @@
           "force_2fa_admin": "Forza la doppia autenticazione per gli amministratori",
           "passkeys_enabled": "Autorizzare le chiavi di accesso per i client",
           "banned_emails_help": "Separati da virgole (ad es. mailinator.com, yopmail.com, exemple@example.com)",
-          "hash_driver_help": "/!\\ Le vecchie password non saranno compatibili con il nuovo driver. È necessario reimpostare le password degli utenti."
+          "hash_driver_help": "/!\\ Le vecchie password non saranno compatibili con il nuovo driver. È necessario reimpostare le password degli utenti.",
+          "gdpr_purge_inactive_days_help": "Numero di giorni di inattività prima della cancellazione dei dati dei clienti (RGPD)."
         },
         "success": "Le impostazioni di sicurezza sono state salvate correttamente."
       }
@@ -846,7 +861,9 @@
     "credentials_help": "Recupera il tuo ID cliente e il segreto cliente dal tuo spazio su clientxcms.com.",
     "link": "Collegare il mio account",
     "unlink": "Dividere il conto",
-    "unlinked": "L'account CLIENTXCMS è stato disattivato. Le estensioni già installate continuano a funzionare."
+    "unlinked": "L'account CLIENTXCMS è stato disattivato. Le estensioni già installate continuano a funzionare.",
+    "invalid": "La licenza è invalida.",
+    "support_active": "Supporto attivo fino a {_date}"
   },
   "metadata": {
     "title": "Metadati",
@@ -889,6 +906,11 @@
     "sources": {
       "allocated": "Capacità assegnata",
       "used": "Consumo effettivo"
+    }
+  },
+  "staffs": {
+    "badge": {
+      "expires_at": "Scade il {_date}"
     }
   }
 }

@@ -91,6 +91,7 @@
     "updated": "The extension has been updated successfully.",
     "update_failed": "Installation or update of the extension failed.",
     "uninstalled": "The extension has been successfully uninstalled.",
-    "uninstall_must_disable_first": "The extension must be disabled before being uninstalled."
+    "uninstall_must_disable_first": "The extension must be disabled before being uninstalled.",
+    "uninstall_failed": "The dismantling failed."
   }
 }

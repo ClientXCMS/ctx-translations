@@ -285,7 +285,11 @@
         "state_preview": "Panoramica delle modifiche",
         "state_applied": "Modifiche applicate",
         "state_failed": "Fallimento",
-        "state_completed": "Finito"
+        "state_completed": "Finito",
+        "filtered_catalog_unsupported": "Il catalogo filtrato non è supportato da questo registratore.",
+        "form_errors_help": "Correggi gli errori qui sotto e prova di nuovo.",
+        "form_errors_title": "Errori del modulo",
+        "nameservers_minimum": "Sono necessari almeno due server di nomi."
       }
     },
     "servers": {
@@ -421,7 +425,9 @@
         "upgrade_types": {
           "invoice": "Generare una fattura che deve essere pagata dal cliente",
           "no_invoice": "Migliora il servizio senza fattura"
-        }
+        },
+        "new_product": "Nuovo prodotto",
+        "old_product": "Prodotto antico"
       },
       "delivery": {
         "btn": "Erogazione del servizio",
@@ -603,5 +609,9 @@
         "custom": "Costume"
       }
     }
+  },
+  "service": "Servizio",
+  "services": {
+    "not_found": "Servizio non trovato."
   }
 }

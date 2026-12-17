@@ -128,7 +128,9 @@
     "sent": "Inviato",
     "converted": "Convertito",
     "accepted": "Accettato",
-    "refused": "Rifiutato"
+    "refused": "Rifiutato",
+    "delivered": "consegnato",
+    "inactive": "inattivo"
   },
   "next": "Successivo",
   "send": "Inviare",
@@ -209,5 +211,13 @@
   "reopen": "Riapri",
   "roles": "Ruoli",
   "staffs": "Personale",
-  "unblock": "Sblocca"
+  "unblock": "Sblocca",
+  "basket": "Il carrello",
+  "from": "di",
+  "groupcannotdeleted": "Questo gruppo non può essere eliminato.",
+  "id": "ID",
+  "mass_actions": "Azioni collettive",
+  "never": "mai mai",
+  "test": "Testare",
+  "until": "Fino al"
 }

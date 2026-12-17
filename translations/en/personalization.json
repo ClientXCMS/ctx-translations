@@ -173,7 +173,8 @@
     "errors": {
       "notfound": "Section not found",
       "advanced_personalization": "Please enable the Advanced Customization module to access this section",
-      "sanitized_content": "The content contains forbidden PHP or Blade directives."
+      "sanitized_content": "The content contains forbidden PHP or Blade directives.",
+      "not_configurable": "This section is not configurable."
     },
     "subheading": "Here are the sections for the page {_name}",
     "description": "Customize the sections of the customer area",

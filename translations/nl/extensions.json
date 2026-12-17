@@ -91,6 +91,7 @@
     "updated": "De extensie is succesvol bijgewerkt.",
     "update_failed": "De installatie of update van de extensie is mislukt.",
     "uninstalled": "De extensie is succesvol verwijderd.",
-    "uninstall_must_disable_first": "De extensie moet worden uitgeschakeld voordat deze kan worden verwijderd."
+    "uninstall_must_disable_first": "De extensie moet worden uitgeschakeld voordat deze kan worden verwijderd.",
+    "uninstall_failed": "De ontmanteling is mislukt."
   }
 }

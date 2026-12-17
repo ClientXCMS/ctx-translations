@@ -260,7 +260,8 @@
           "title": "Classificazione dei servizi",
           "renewals_avg": "Rinnovi medi"
         }
-      }
+      },
+      "no_staff_stats": "Nessuna statistica disponibile"
     },
     "roles": {
       "is_default_help": "Questo ruolo è quello predefinito e non può essere eliminato.",
@@ -286,7 +287,9 @@
       "show": {
         "title": "Foglio dei ruoli {_name}",
         "subheading": "Di seguito sono riportate le informazioni relative a questo ruolo creato il {_date}"
-      }
+      },
+      "error_delete": "Non è possibile eliminare questo ruolo.",
+      "error_no_permissions": "Non è possibile rimuovere un ruolo con ulteriori autorizzazioni."
     },
     "history": {
       "title": "Storico",
@@ -337,7 +340,9 @@
         "title": "Invia un'e-mail",
         "subheading": "Inviare un'email a un cliente o a un gruppo di clienti",
         "preview": "Anteprima"
-      }
+      },
+      "invalid_emails": "I seguenti indirizzi di posta elettronica sono non validi: {_emails}",
+      "no_valid_emails": "Nessun indirizzo e-mail valido fornito"
     },
     "products": {
       "tariff": "Tariffa",
@@ -369,7 +374,8 @@
       "config": {
         "btn": "Configura l'offerta",
         "title": "Configurazione dell'offerta",
-        "success": "La configurazione dell'offerta è stata registrata correttamente."
+        "success": "La configurazione dell'offerta è stata registrata correttamente.",
+        "notfound": "Configurazione del prodotto non trovato."
       },
       "link": {
         "btn": "Link per l'ordine"
@@ -496,7 +502,8 @@
       "subheading": "Ecco l'elenco di tutti i clienti del sistema",
       "delete": {
         "error": "È impossibile eliminare il cliente perché le fatture sono ancora collegate ad esso."
-      }
+      },
+      "no_customer": "Nessun cliente"
     },
     "profile": {
       "show": {
@@ -534,7 +541,9 @@
         "total": "Totale IVA inclusa",
         "by_currency": "Dettaglio per valuta"
       },
-      "delete_balance_warning": "L'eliminazione di un credito non modifica il saldo del cliente."
+      "delete_balance_warning": "L'eliminazione di un credito non modifica il saldo del cliente.",
+      "amount": "Quantità",
+      "deleted_success": "Avere {_number} è stato eliminato con successo."
     },
     "invoices": {
       "mass": {
@@ -587,7 +596,8 @@
         "not_in_draft": "La fattura non è in bozza",
         "empty": "Nessun articolo è stato aggiunto a questa fattura",
         "set_in_draft": "La fattura è ora modificabile.",
-        "invoiceserviceinfo": "Per questo servizio è disponibile una fattura esistente. Aggiungendo questo prodotto, la fattura #{_id} verrà annullata."
+        "invoiceserviceinfo": "Per questo servizio è disponibile una fattura esistente. Aggiungendo questo prodotto, la fattura #{_id} verrà annullata.",
+        "not_in_pending": "La fattura non è in attesa."
       },
       "show": {
         "notes": "Note sulla fattura",
@@ -651,7 +661,11 @@
       "paidsuccess": "La fattura è stata contrassegnata come pagata correttamente",
       "payinvoicebtn": "Addebitare",
       "payinvoicetitle": "Paga il conto",
-      "payinvoicedescription": "Addebita da una fonte del cliente per pagare la fattura."
+      "payinvoicedescription": "Addebita da una fonte del cliente per pagare la fattura.",
+      "regenerated_pdf_success": "Il PDF della fattura è stato rigenerato con successo.",
+      "edit_not_pending": "Solo le fatture in attesa possono essere modificate.",
+      "notify_not_pending": "Solo le fatture in attesa possono essere notificate.",
+      "notify_sent": "La notifica è stata inviata."
     },
     "admins": {
       "title": "Personale",
@@ -813,7 +827,8 @@
             "force_2fa_admin": "Forza la doppia autenticazione per gli amministratori",
             "passkeys_enabled": "Autorizzare le chiavi di accesso per i client",
             "banned_emails_help": "Separati da virgole (ad es. mailinator.com, yopmail.com, exemple@example.com)",
-            "hash_driver_help": "/!\\ Le vecchie password non saranno compatibili con il nuovo driver. È necessario reimpostare le password degli utenti."
+            "hash_driver_help": "/!\\ Le vecchie password non saranno compatibili con il nuovo driver. È necessario reimpostare le password degli utenti.",
+            "gdpr_purge_inactive_days_help": "Numero di giorni di inattività prima della cancellazione dei dati dei clienti (RGPD)."
           },
           "success": "Le impostazioni di sicurezza sono state salvate correttamente."
         }
@@ -909,7 +924,9 @@
       "credentials_help": "Recupera il tuo ID cliente e il segreto cliente dal tuo spazio su clientxcms.com.",
       "link": "Collegare il mio account",
       "unlink": "Dividere il conto",
-      "unlinked": "L'account CLIENTXCMS è stato disattivato. Le estensioni già installate continuano a funzionare."
+      "unlinked": "L'account CLIENTXCMS è stato disattivato. Le estensioni già installate continuano a funzionare.",
+      "invalid": "La licenza è invalida.",
+      "support_active": "Supporto attivo fino a {_date}"
     },
     "metadata": {
       "title": "Metadati",
@@ -952,6 +969,11 @@
       "sources": {
         "allocated": "Capacità assegnata",
         "used": "Consumo effettivo"
+      }
+    },
+    "staffs": {
+      "badge": {
+        "expires_at": "Scade il {_date}"
       }
     }
   },
@@ -1104,7 +1126,9 @@
           "store_mode_tax": {
             "title": "Modalità di tassazione",
             "tax_included": "Tassa inclusa",
-            "tax_excluded": "Imposta esclusa"
+            "tax_excluded": "Imposta esclusa",
+            "excluded": "Fatto salvo tassazione (HT)",
+            "included": "Tassa inclusa (TTC)"
           },
           "store_enabled": "Negozio attivato",
           "store_redirect_url": "URL di reindirizzamento (se disattivato)"
@@ -1182,13 +1206,17 @@
         "balance_addition": "Aggiunta di saldo alla fattura",
         "balance_addition_description": "Aggiunta di {_amount} dedotto dalla fattura.",
         "title": "Credito",
-        "balance_not_enough": "Il saldo non è sufficiente per aggiungerlo alla fattura."
+        "balance_not_enough": "Il saldo non è sufficiente per aggiungerlo alla fattura.",
+        "disabled": "Il pagamento per saldo è disattivato.",
+        "exceeds_total": "L'importo del saldo utilizzato supera il totale della fattura."
       },
       "credit_notes": "Attività",
       "credit_note_number": "Numero di credito",
       "amount": "Quantità",
       "reason": "Modello",
-      "date": "Data"
+      "date": "Data",
+      "not_found": "Factura non trovata.",
+      "payment_initiated": "Pagamento iniziato."
     },
     "emails": {
       "index": "Le mie email",
@@ -1220,7 +1248,8 @@
         "not_supported": "Questo metodo di pagamento non è supportato",
         "not_found": "Questo metodo di pagamento non è stato trovato",
         "generic": "Si è verificato un errore con questo metodo di pagamento. si prega di riprovare più tardi."
-      }
+      },
+      "redirect_required": "È richiesto un reindirizzamento per completare l'aggiunta del metodo di pagamento."
     },
     "services": {
       "index": "I miei servizi",
@@ -1350,7 +1379,9 @@
         "answer": "La Sua risposta",
         "answer_placeholder": "Inserisca la Sua risposta segreta...",
         "save": "Salva la domanda",
-        "update": "Aggiorna la domanda di sicurezza"
+        "update": "Aggiorna la domanda di sicurezza",
+        "answer_help": "La risposta alla tua domanda di sicurezza.",
+        "wrong_answer": "La risposta alla questione della sicurezza è errata."
       },
       "delete": {
         "title": "Elimina il mio account",
@@ -1428,8 +1459,12 @@
         "trusted_device_revoked": "Dispositivo attendibile revocato.",
         "trusted_devices_revoke_all": "Revocare tutto",
         "trusted_devices_revoked_all": "Tutti i dispositivi attendibili sono stati revocati.",
-        "connected_accounts": "Conti collegati"
-      }
+        "connected_accounts": "Conti collegati",
+        "already_enabled": "La doppia autenticazione è già attivata.",
+        "not_enabled": "La doppia autenticazione non è attivata."
+      },
+      "changepassword": "La password è stata modificata con successo.",
+      "security_question_removed": "La questione della sicurezza è stata eliminata."
     },
     "pending_invoices": "{_count} fattura/e in attesa di pagamento. Si prega di pagarli per evitare un'interruzione del servizio.",
     "subusers": {
@@ -1480,13 +1515,32 @@
         "invitation_accepted": "L'invito è stato accettato.",
         "service_required": "Seleziona almeno un servizio o consenti tutti i servizi.",
         "service_permission_required": "Seleziona almeno un'autorizzazione di servizio.",
-        "service_access_updated": "L'accesso al servizio è stato aggiornato."
+        "service_access_updated": "L'accesso al servizio è stato aggiornato.",
+        "invitation_email_mismatch": "Questo invito è destinato a un altro indirizzo e-mail.",
+        "invitation_invalid": "Questo invito è invalido o è scaduto.",
+        "invitation_unavailable": "Questo invito non è più disponibile.",
+        "must_verify_email": "Devi verificare il tuo indirizzo e-mail per accettare questo invito."
       },
       "mail": {
         "invitation_subject": "Invito ad accedere ad un account",
         "invitation_body": "Sei stato invitato ad accedere all'account di :name. Apri questo link: :url",
         "access_subject": "Accesso all'account concesso",
         "access_body": "Ora hai accesso all'account di :name. Apri questo link: :url"
+      },
+      "confirm": {
+        "accept_button": "Accettare l’invito",
+        "decline_button": "Rifiutare",
+        "decline_confirm": "Sei sicuro di voler rifiutare questo invito?",
+        "details": "Dettagli dell’invito",
+        "expires_at": "Expire il",
+        "owner": "proprietario",
+        "permissions": "Permessi",
+        "scope": "Perimetro",
+        "scope_all_services": "Tutti i servizi",
+        "scope_none": "Nessun servizio specifico",
+        "subtitle": "{_owner} ti ha invitato a gestire i suoi servizi",
+        "title": "Invito a gestire i servizi",
+        "warning": "Accettando, potrai accedere ai servizi elencati in base alle autorizzazioni concesse."
       }
     },
     "logout": "Logout",
@@ -1514,7 +1568,8 @@
       "account_suspended": "Il Suo account è stato sospeso per il motivo {_reason}. La preghiamo di contattarci per maggiori informazioni.",
       "service_name_updated": "Il nome del servizio è stato aggiornato",
       "service_billing_updated": "Le informazioni di fatturazione sono state aggiornate",
-      "email_must_be_verified": "Il tuo indirizzo email deve essere verificato per accedere a questa pagina"
+      "email_must_be_verified": "Il tuo indirizzo email deve essere verificato per accedere a questa pagina",
+      "service_upgrade_not_allowed": "Il miglioramento di questo servizio non è consentito."
     },
     "dashboard": {
       "monthly_usage": "Consumo cumulativo di questo mese"
@@ -1527,7 +1582,8 @@
         "download": "Scarica i miei dati (ZIP)",
         "btn": "Genera esportazione dati",
         "expired": "Il collegamento per il download è scaduto o il file non esiste più.",
-        "info": "Per motivi di sicurezza, il collegamento per il download generato è temporaneo e scade dopo 24 ore."
+        "info": "Per motivi di sicurezza, il collegamento per il download generato è temporaneo e scade dopo 24 ore.",
+        "throttled": "Hai già chiesto un'esportazione di recente. si prega di riprovare più tardi."
       }
     }
   },
@@ -1890,7 +1946,8 @@
       "updated": "L'estensione è stata aggiornata con successo.",
       "update_failed": "L'installazione o l'aggiornamento dell'estensione è fallito.",
       "uninstalled": "L'estensione è stata disinstallata con successo.",
-      "uninstall_must_disable_first": "L'estensione deve essere disabilitata prima di essere disinstallata."
+      "uninstall_must_disable_first": "L'estensione deve essere disabilitata prima di essere disinstallata.",
+      "uninstall_failed": "La disinstallazione è fallita."
     }
   },
   "lang.fr.global": {
@@ -2023,7 +2080,9 @@
       "sent": "Inviato",
       "converted": "Convertito",
       "accepted": "Accettato",
-      "refused": "Rifiutato"
+      "refused": "Rifiutato",
+      "delivered": "consegnato",
+      "inactive": "inattivo"
     },
     "next": "Successivo",
     "send": "Inviare",
@@ -2104,7 +2163,15 @@
     "reopen": "Riapri",
     "roles": "Ruoli",
     "staffs": "Personale",
-    "unblock": "Sblocca"
+    "unblock": "Sblocca",
+    "basket": "Il carrello",
+    "from": "di",
+    "groupcannotdeleted": "Questo gruppo non può essere eliminato.",
+    "id": "ID",
+    "mass_actions": "Azioni collettive",
+    "never": "mai mai",
+    "test": "Testare",
+    "until": "Fino al"
   },
   "lang.fr.helpdesk": {
     "subject": "Oggetto",
@@ -2158,7 +2225,8 @@
           "added": "Il commento è stato aggiunto",
           "add_comment": "Aggiungi un commento",
           "deleted": "Il commento è stato rimosso"
-        }
+        },
+        "staff": "Membro del personale"
       },
       "create": {
         "index": "Nuovo biglietto",
@@ -2168,7 +2236,12 @@
         "send": "Invia",
         "relatednone": "Nessuno",
         "messagehelp": "Fornisci il maggior numero di dettagli possibile per aiutarci a risolvere il tuo problema."
-      }
+      },
+      "not_found": "Biglietto non trovato.",
+      "staff": "personale",
+      "ticket_closed_reply": "Impossibile rispondere a un biglietto chiuso.",
+      "ticket_created": "Il tuo biglietto è stato creato.",
+      "ticket_message_cannot_edit": "Questo messaggio non può essere modificato."
     },
     "admin": {
       "title": "Centro assistenza",
@@ -2224,6 +2297,15 @@
         "create": {
           "title": "Crea un ticket",
           "subheading": "Creare un nuovo ticket per un cliente"
+        },
+        "sla": {
+          "breached": "SLA superato",
+          "breached_by": "di {_mins} min",
+          "due_in": "Data di scadenza in {_mins} min",
+          "first_response": "Prima risposta",
+          "met": "SLA rispettato",
+          "resolution": "risoluzione",
+          "title": "SLA"
         }
       },
       "departments": {
@@ -2264,6 +2346,9 @@
       "staff_reply": "Risposta del supporto",
       "you": "Tu",
       "closed_notice": "Questo ticket è stato chiuso. Aprine uno nuovo se hai un'altra domanda."
+    },
+    "tickets": {
+      "customer_not_found": "Cliente non trovato."
     }
   },
   "lang.fr.http-statuses": {
@@ -2731,7 +2816,8 @@
       "errors": {
         "notfound": "Sezione non trovata",
         "advanced_personalization": "Abilita il modulo di personalizzazione avanzata per accedere a questa sezione",
-        "sanitized_content": "Il contenuto contiene direttive PHP o Blade vietate."
+        "sanitized_content": "Il contenuto contiene direttive PHP o Blade vietate.",
+        "not_configurable": "Questa sezione non è configurabile."
       },
       "subheading": "Ecco le sezioni per la pagina {_name}",
       "description": "Personalizza le sezioni dell'area clienti",
@@ -3125,7 +3211,11 @@
           "state_preview": "Panoramica delle modifiche",
           "state_applied": "Modifiche applicate",
           "state_failed": "Fallimento",
-          "state_completed": "Finito"
+          "state_completed": "Finito",
+          "filtered_catalog_unsupported": "Il catalogo filtrato non è supportato da questo registratore.",
+          "form_errors_help": "Correggi gli errori qui sotto e prova di nuovo.",
+          "form_errors_title": "Errori del modulo",
+          "nameservers_minimum": "Sono necessari almeno due server di nomi."
         }
       },
       "servers": {
@@ -3261,7 +3351,9 @@
           "upgrade_types": {
             "invoice": "Generare una fattura che deve essere pagata dal cliente",
             "no_invoice": "Migliora il servizio senza fattura"
-          }
+          },
+          "new_product": "Nuovo prodotto",
+          "old_product": "Prodotto antico"
         },
         "delivery": {
           "btn": "Erogazione del servizio",
@@ -3443,6 +3535,10 @@
           "custom": "Costume"
         }
       }
+    },
+    "service": "Servizio",
+    "services": {
+      "not_found": "Servizio non trovato."
     }
   },
   "lang.fr.recurring": {
@@ -3490,7 +3586,8 @@
       "removed": "Questo prodotto è stato rimosso dal carrello",
       "added": "Questo prodotto è stato aggiunto al carrello",
       "quantity_changed": "La quantità è stata modificata",
-      "already_ordered": "Hai già ordinato un servizio {_product}"
+      "already_ordered": "Hai già ordinato un servizio {_product}",
+      "validation_failed": "La convalida del carrello è fallita."
     },
     "checkout": {
       "title": "Ordine",
@@ -3507,7 +3604,10 @@
       "choose_payment_method": "Metodi di pagamento registrati",
       "payment_method_not_found": "Metodo di pagamento non trovato",
       "not_use_payment_method": "Non utilizzare un metodo di pagamento registrato",
-      "choose_payment_method_description": "Puoi scegliere un metodo di pagamento registrato per evitare di inserire le tue informazioni di pagamento ad ogni ordine."
+      "choose_payment_method_description": "Puoi scegliere un metodo di pagamento registrato per evitare di inserire le tue informazioni di pagamento ad ogni ordine.",
+      "empty": "Il tuo cestino è vuoto.",
+      "mustbeconfirmed": "Devi confermare il tuo ordine.",
+      "redirecting": "Ritorno al pagamento..."
     },
     "product": {
       "setupmessage": "Prima pagamento di {_first} {_currency} {_tax} poi {_recurring} {_currency} {_tax} da {_unit}",
@@ -3515,7 +3615,9 @@
       "freemessage": "Questo prodotto è gratuito fino all'annullamento o alla scadenza.",
       "outofstock": "Esaurito",
       "personalized": "Costume",
-      "noproduct": "Nessun prodotto trovato"
+      "noproduct": "Nessun prodotto trovato",
+      "new": "Nuovo prodotto",
+      "old": "Prodotto antico"
     },
     "config": {
       "title": "Configura la tua offerta",

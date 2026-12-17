@@ -128,7 +128,9 @@
     "sent": "Enviado",
     "converted": "Convertido",
     "accepted": "Aceite",
-    "refused": "Recusado"
+    "refused": "Recusado",
+    "delivered": "entregue",
+    "inactive": "Inactivo"
   },
   "next": "Seguinte",
   "send": "Enviar",
@@ -209,5 +211,13 @@
   "reopen": "Reabrir",
   "roles": "Funções",
   "staffs": "Equipa",
-  "unblock": "Desbloquear"
+  "unblock": "Desbloquear",
+  "basket": "Caixa",
+  "from": "do",
+  "groupcannotdeleted": "Esse grupo não pode ser removido.",
+  "id": "ID",
+  "mass_actions": "Ações Grupadas",
+  "never": "Nunca",
+  "test": "Teste",
+  "until": "Até ao"
 }

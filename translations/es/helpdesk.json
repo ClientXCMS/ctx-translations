@@ -50,7 +50,8 @@
         "added": "El comentario ha sido añadido",
         "add_comment": "Agregar un comentario",
         "deleted": "El comentario ha sido eliminado"
-      }
+      },
+      "staff": "Miembro del personal"
     },
     "create": {
       "index": "Nuevo billete",
@@ -60,7 +61,12 @@
       "send": "Enviar",
       "relatednone": "Ninguno",
       "messagehelp": "Proporcione tantos detalles como sea posible para ayudarnos a resolver su problema."
-    }
+    },
+    "not_found": "Billete no encontrado.",
+    "staff": "personal",
+    "ticket_closed_reply": "No se puede responder a un billete cerrado.",
+    "ticket_created": "Su boleto ha sido creado.",
+    "ticket_message_cannot_edit": "Este mensaje no puede ser modificado."
   },
   "admin": {
     "title": "Centro de ayuda",
@@ -116,6 +122,15 @@
       "create": {
         "title": "Crear un ticket",
         "subheading": "Crear un nuevo ticket para un cliente"
+      },
+      "sla": {
+        "breached": "SLA superado",
+        "breached_by": "de {_mins} min",
+        "due_in": "Fecha de vencimiento en {_mins} min",
+        "first_response": "Primera respuesta",
+        "met": "SLA respetado",
+        "resolution": "Resolución",
+        "title": "SLA"
       }
     },
     "departments": {
@@ -156,5 +171,8 @@
     "staff_reply": "Respuesta del soporte",
     "you": "Usted",
     "closed_notice": "Este ticket ha sido cerrado. Abra uno nuevo si tiene otra pregunta."
+  },
+  "tickets": {
+    "customer_not_found": "Cliente no encontrado."
   }
 }

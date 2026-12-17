@@ -91,6 +91,7 @@
     "updated": "Die Erweiterung wurde erfolgreich aktualisiert.",
     "update_failed": "Die Installation oder das Update der Erweiterung ist gescheitert.",
     "uninstalled": "Die Erweiterung wurde erfolgreich deinstalliert.",
-    "uninstall_must_disable_first": "Die Erweiterung muss vor der Deinstallation deaktiviert werden."
+    "uninstall_must_disable_first": "Die Erweiterung muss vor der Deinstallation deaktiviert werden.",
+    "uninstall_failed": "Die Demontage ist gescheitert."
   }
 }
