@@ -673,6 +673,8 @@
     "settings.core.security.fields.password_security_level_help": "6c97230ba888b81afc66f29861aaf030df5f7185a1dfeaeec8ddaf8b643ad17b",
     "settings.core.security.fields.password_timeout": "22ac318ad3aee34e63a0eab1a2678263363a7ee213e96a8013c313d6914a0985",
     "settings.core.security.fields.password_timeout_help": "c8883a95f43b47651b3508fb76bd60f6dad52dceeb62d9c707236133753101aa",
+    "settings.core.security.fields.register_toslink": "a6def4ef798d66e8b6714a71d4c6e34908ca082a33e6ad6965732f16f7f4b403",
+    "settings.core.security.fields.register_toslink_help": "3d647297a05205d59308e07d5fd7bec314c493361357e2181c1c575e64700cfb",
     "settings.core.security.password_levels.compatibility": "0b7b6f47fd711fff3d0e7a54a85810a531b5b96c8d4b7900b3bf0031190eb0c0",
     "settings.core.security.password_levels.reinforced": "1c85fda5f559c0ed8d0a055de84af6b21dfa48f807c4e395215f7614b12dc0ec",
     "settings.core.security.password_levels.standard": "5c691702050355bdb7a19b34c6f2d62ba1e39e3a5a3c22b86b4719fc6e7794b0",

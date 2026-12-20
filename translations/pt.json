@@ -817,6 +817,8 @@
             "password_security_level": "Nível de segurança das senhas",
             "password_security_level_help": "Esta política aplica-se às contas CLIENTXCMS e às senhas das máquinas virtuais.",
             "gdpr_purge_inactive_days": "Número de dias antes de excluir clientes inativos",
+            "register_toslink": "Link das Condições Gerais de Utilização para inscrição",
+            "register_toslink_help": "Se informado, uma caixa de seleção obrigatória com este link será exibida no formulário de inscrição.",
             "allow_registration": "Permitir registro",
             "auto_confirm_registration": "Confirmação automática de registro",
             "allow_reset_password": "Permitir redefinição de senha",

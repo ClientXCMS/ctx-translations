@@ -817,6 +817,8 @@
             "password_security_level": "Beveiligingsniveau van wachtwoorden",
             "password_security_level_help": "Dit beleid is van toepassing op CLIENTXCMS-accounts en wachtwoorden voor virtuele machines.",
             "gdpr_purge_inactive_days": "Aantal dagen voordat inactieve klanten worden verwijderd",
+            "register_toslink": "Link van de algemene gebruiksvoorwaarden bij inschrijving",
+            "register_toslink_help": "Indien geïntroduceerd, wordt een verplicht selectievakje met deze link weergegeven op het inschrijvingsformulier.",
             "allow_registration": "Registratie toestaan",
             "auto_confirm_registration": "Automatische bevestiging van registratie",
             "allow_reset_password": "Wachtwoord opnieuw instellen toestaan",
