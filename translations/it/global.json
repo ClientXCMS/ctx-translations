@@ -8,6 +8,7 @@
   "locale": "Lingua",
   "group": "Gruppo",
   "username": "Nome utente",
+  "unexpected_error": "Si è verificato un errore inaspettato. Il dettaglio è stato registrato nel log dell'applicazione.",
   "create": "Creare",
   "password_confirmation": "Conferma della password",
   "address": "Indirizzo",

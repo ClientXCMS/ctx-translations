@@ -308,6 +308,7 @@
             "port": "Port",
             "type": "Type de serveur",
             "credentials_required": "Pour changer l'adresse ou le nom d'hôte de ce serveur, saisissez à nouveau l'identifiant et le mot de passe : ceux enregistrés ne sont jamais envoyés vers une autre destination.",
+            "target_not_allowed": "Cette adresse ne peut pas être testée : les adresses de la machine elle-même, lien-local et réservées sont refusées. Une adresse de réseau privé reste acceptée.",
             "show": {
                 "title": "Fiche serveur {_name}",
                 "subheading": "Voici les informations liées à ce serveur créé le {_date}"
@@ -389,16 +390,20 @@
                 "choose": "Choisissez un hébergement déjà existant",
                 "import": "Importer un service",
                 "new": "Créer un nouveau service",
-                "created": "Le service a été créé avec succès"
+                "tabs_label": "Mode de création du service",
+                "created": "Le service a été créé avec succès",
+                "created_pending": "Le service a été créé. Il reste en attente jusqu'à sa livraison par un membre de l'équipe autorisé à livrer les services."
             },
             "show": {
                 "customerbtn": "Fiche client",
+                "tabs_label": "Sections du service",
                 "type": "Type de service",
                 "notes": "Notes sur le service",
                 "description_help": "Vous pouvez ajouter une description pour ce service. Elle sera visible par le client sur son espace.",
                 "notes_help": "Vous pouvez ajouter une note pour ce service. Elle ne sera pas visible par le client.",
                 "title": "Fiche service {_name}",
                 "max_renewals": "Renouvellements maximum",
+                "activate_requires_delivery": "Seul un membre de l'équipe autorisé à livrer les services peut passer un service à l'état actif.",
                 "subheading": "Voici les informations liées au service de {_owner} créé le {_date}",
                 "panel": {
                     "title": "Panel de gestion"
@@ -437,7 +442,8 @@
                 "success": "La livraison du service a été mise en file d'attente avec succès",
                 "in_queue": "La livraison du service est déjà en file d'attente",
                 "reinstall": "Le service va être livré à nouveau",
-                "not_pending": "Le service n'est pas en attente de livraison"
+                "not_pending": "Le service n'est pas en attente de livraison",
+                "not_delivered": "Le service n'a pas encore été livré : il ne peut pas être réactivé."
             },
             "suspend": {
                 "btn": "Suspendre",

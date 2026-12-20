@@ -308,6 +308,7 @@
       "port": "Port",
       "type": "Server-Typ",
       "credentials_required": "Um die Adresse oder den Hostname dieses Servers zu ändern, geben Sie die Kennung und das Passwort erneut ein: Die gespeicherten Daten werden niemals an einen anderen Zielort gesendet.",
+      "target_not_allowed": "Diese Adresse kann nicht getestet werden: Die Adresse des Geräts selbst, die lokale Verbindung und die reservierte Adresse werden abgelehnt.",
       "show": {
         "title": "Server-Blatt {_name}",
         "subheading": "Hier sind die Informationen zu diesem Server, der am {_date} erstellt wurde:"
@@ -389,16 +390,20 @@
         "choose": "Auswählen eines vorhandenen Servers",
         "import": "<u> ODER </u>&nbsp; Importieren eines Diensts",
         "new": "Erstellen eines neuen Diensts",
-        "created": "Der Dienst wurde erfolgreich erstellt"
+        "tabs_label": "Art der Erstellung des Dienstes",
+        "created": "Der Dienst wurde erfolgreich erstellt",
+        "created_pending": "Der Service wurde erstellt. Es bleibt warten, bis es von einem Mitglied des Teams, das berechtigt ist, die Dienste zu liefern, geliefert wird."
       },
       "show": {
         "customerbtn": "Kundendatei",
+        "tabs_label": "Sektionen des Dienstes",
         "type": "Art der Dienstleistung",
         "notes": "Servicehinweise",
         "description_help": "Sie können eine Beschreibung für diesen Dienst hinzufügen. Sie wird für den Kunden in seinem Bereich sichtbar sein.",
         "notes_help": "Sie können eine Nachricht für diesen Service hinzufügen. Sie wird für den Kunden nicht sichtbar sein.",
         "title": "Serviceblatt {_name}",
         "max_renewals": "Maximale Verlängerungen",
+        "activate_requires_delivery": "Nur ein Mitglied des Teams, das zur Bereitstellung der Dienste berechtigt ist, kann einen Dienst in den aktiven Zustand bringen.",
         "subheading": "Hier sind die Informationen zum {_owner}-Dienst, der auf {_date} erstellt wurde:",
         "panel": {
           "title": "Management-Panel"
@@ -437,7 +442,8 @@
         "success": "Der Service wurde erfolgreich erbracht",
         "in_queue": "Die Servicelieferung befindet sich bereits in der Warteschlange",
         "reinstall": "Der Service wird erneut erbracht",
-        "not_pending": "Der Service wartet nicht auf die Lieferung"
+        "not_pending": "Der Service wartet nicht auf die Lieferung",
+        "not_delivered": "Der Service wurde noch nicht geliefert: Er kann nicht wieder aktiviert werden."
       },
       "suspend": {
         "btn": "Hängen",

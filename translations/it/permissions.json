@@ -15,6 +15,7 @@
   "send_email_messages": "Inviare e-mail",
   "dashboard_last_login": "Ultimo accesso all'area clienti",
   "show_logs": "Visualizza la cronologia",
+  "manage_queues": "Riavviare, rilasciare e rimuovere le attività in fila",
   "show_customers": "Visualizza i clienti",
   "manage_customers": "Gestisci i clienti",
   "manage_staff": "Gestire il personale",

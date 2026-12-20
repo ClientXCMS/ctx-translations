@@ -215,6 +215,8 @@
         "error_grant": "Vous ne pouvez accorder que des permissions que vous possédez vous-même",
         "error_own_role": "Vous ne pouvez pas modifier votre propre rôle ni un rôle administrateur",
         "error_higher_account": "Vous ne pouvez pas modifier ni supprimer un compte dont le rôle est supérieur au vôtre",
+        "error_delete": "Impossible de supprimer ce rôle.",
+        "error_delete_staffs": "Ce rôle compte des membres du personnel et vous ne pouvez pas leur attribuer le rôle par défaut : changez d’abord leur rôle",
         "admin_help": "Les rôles administrateurs ont accès à toutes les fonctionnalités du système",
         "subheading": "Voici la liste de tous les rôles du système",
         "create": {
@@ -225,13 +227,13 @@
             "title": "Fiche rôle {_name}",
             "subheading": "Voici les informations liées à ce rôle créé le {_date}"
         },
-        "error_delete": "Impossible de supprimer ce rôle.",
         "error_no_permissions": "Impossible de supprimer un rôle ayant encore des permissions."
     },
     "history": {
         "title": "Historique",
         "subheading": "Voici l'historique des messages d'erreur du système",
         "file": "Fichier  {_file}",
+        "files": "Fichiers journaux",
         "description": "Consultez les logs système afin de diagnostiquer d’éventuelles erreurs, analyser les événements récents et suivre en détail les actions critiques effectuées sur l’instance..",
         "bigfile": "Ce fichier est trop volumineux pour être affiché (max {_size})"
     },
@@ -507,6 +509,8 @@
         "invoice_number": "Numéro de facture",
         "deliveredsuccess": "Le produit a été livré avec succès",
         "deliveryqueued": "La livraison du produit a été mise en file d'attente avec succès",
+        "not_deliverable": "Seul un article d'une facture payée, ni livré, ni annulé, ni remboursé, peut être livré",
+        "not_delivered": "L'article n'a pas été livré : son type n'est pris en charge par aucune extension, ou une autre livraison est déjà en cours",
         "notified": "Le client a été notifié",
         "regenerate_pdf": "Régénérer le PDF",
         "notify": "Notifier le client",
@@ -757,7 +761,8 @@
                     "register_toslink": "Lien des conditions générales d'utilisation à l'inscription",
                     "register_toslink_help": "Si renseigné, une case à cocher obligatoire avec ce lien s'affiche sur le formulaire d'inscription.",
                     "allow_registration": "Autoriser l'inscription",
-                    "auto_confirm_registration": "Confirmation automatique de l'inscription",
+                    "allow_api_registration": "Autoriser l'inscription par l'API client",
+                    "allow_api_registration_help": "Sans effet tant que l'API client est désactivée dans les réglages de l'API.",
                     "allow_reset_password": "Autoriser la réinitialisation du mot de passe",
                     "allow_plus_in_email": "Autoriser le signe \"+\" dans les emails",
                     "force_login_client": "Forcer la connexion pour accéder à l'espace client",
@@ -823,6 +828,8 @@
         "empty": "Aucune tâche dans cet état.",
         "unknown_job": "Tâche inconnue",
         "confirm_action": "Confirmez-vous cette action ? Une relance forcée peut provoquer une double exécution.",
+        "select_all": "Sélectionner toutes les tâches affichées",
+        "select_job": "Sélectionner la tâche {_id}",
         "statuses": {
             "waiting": "En attente",
             "delayed": "Différées",
@@ -872,14 +879,17 @@
         "add": "Ajouter une métadonnée",
         "editwarning": "Attention, modifier ou supprimer une métadonnée peut avoir des conséquences sur le système. Veuillez être sûr de ce que vous faites.",
         "updated": "Les métadonnées ont été mises à jour avec succès.",
-        "model_not_found": "L'élément est introuvable."
+        "model_not_found": "L'élément est introuvable.",
+        "invalid_key": "Une nouvelle clé ne peut contenir que des lettres minuscules sans accent, des chiffres et le caractère _."
     },
     "flash": {
         "created": "Élément créé avec succès.",
         "deleted": "Élément supprimé avec succès.",
         "updated": "Les informations ont été mises à jour avec succès.",
         "updated_elements": "Les {_counts} éléments ont été mis à jour avec succès.",
-        "no_items_selected": "Aucun élément sélectionné"
+        "no_items_selected": "Aucun élément sélectionné",
+        "mass_action_failed": "Élément n° {_id} non modifié : {_message}",
+        "mass_action_unknown_reason": "motif non communiqué"
     },
     "create": "Créer",
     "blanktochange": "Laissez vide pour ne pas changer",

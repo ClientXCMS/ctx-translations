@@ -15,6 +15,7 @@
   "send_email_messages": "E-Mails senden",
   "dashboard_last_login": "Letzter Login in den Kundenbereich",
   "show_logs": "Verlauf anzeigen",
+  "manage_queues": "Neustart, Freigabe und Löschen von Aufgaben aus der Warteschlange",
   "show_customers": "Kunden anzeigen",
   "manage_customers": "Verwalten von Kunden",
   "manage_staff": "Verwalten von Mitarbeitern",

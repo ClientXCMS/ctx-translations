@@ -215,6 +215,8 @@
     "error_grant": "You can only grant permissions that you own.",
     "error_own_role": "You cannot change your own role or an administrator role.",
     "error_higher_account": "You cannot change or delete an account with a role that is superior to yours.",
+    "error_delete": "This role cannot be removed.",
+    "error_delete_staffs": "This role includes staff members and you can’t assign them the default role: change their role first",
     "admin_help": "Administrator roles have access to all system features",
     "subheading": "Here is the list of all the roles in the system",
     "create": {
@@ -225,13 +227,13 @@
       "title": "Role sheet {_name}",
       "subheading": "Here is the information related to this role created on {_date}"
     },
-    "error_delete": "This role cannot be removed.",
     "error_no_permissions": "It is not possible to delete a role with permissions."
   },
   "history": {
     "title": "History",
     "subheading": "Here is the history of the system error messages",
     "file": "File {_file}",
+    "files": "Archive of journals",
     "description": "Retrieve system log messages for system debugging.",
     "bigfile": "This file is too large to display (max {_size})"
   },
@@ -507,6 +509,8 @@
     "invoice_number": "Invoice number",
     "deliveredsuccess": "The product was successfully delivered",
     "deliveryqueued": "Product delivery has been queued successfully",
+    "not_deliverable": "Only an item of a paid invoice, not delivered, not cancelled or refunded, can be delivered.",
+    "not_delivered": "The item has not been delivered: its type is not supported by any extension, or another delivery is already underway",
     "notified": "The customer has been notified",
     "regenerate_pdf": "Regenerate PDF",
     "notify": "Notify the customer",
@@ -757,7 +761,8 @@
           "register_toslink": "Link to the general conditions of use for registration",
           "register_toslink_help": "If informed, a mandatory check box with this link will appear on the registration form.",
           "allow_registration": "Allow registration",
-          "auto_confirm_registration": "Automatic confirmation of registration",
+          "allow_api_registration": "Enable registration by client API",
+          "allow_api_registration_help": "No effect as long as the client API is disabled in the API settings.",
           "allow_reset_password": "Allow password reset",
           "allow_plus_in_email": "Allow the \"+\" sign in emails",
           "force_login_client": "Force the connection to access the customer area",
@@ -823,6 +828,8 @@
     "empty": "No stains in this condition.",
     "unknown_job": "Unknown task",
     "confirm_action": "Do you confirm this action? A forced restart can cause a double execution.",
+    "select_all": "Select all tasks displayed",
+    "select_job": "Select the task {_id}",
     "statuses": {
       "waiting": "On hold",
       "delayed": "Deferred",
@@ -872,14 +879,17 @@
     "add": "Add metadata",
     "editwarning": "Be careful, modifying or deleting metadata can have consequences on the system. Please be sure of what you are doing.",
     "updated": "Metadatas was successfully updated.",
-    "model_not_found": "The element is not found."
+    "model_not_found": "The element is not found.",
+    "invalid_key": "A new key can only contain tiny letters without accent, numbers and the _ character."
   },
   "flash": {
     "created": "Successfully created item.",
     "deleted": "Item deleted successfully.",
     "updated": "The information has been successfully updated.",
     "updated_elements": "The {_counts} items have been updated successfully.",
-    "no_items_selected": "No items selected"
+    "no_items_selected": "No items selected",
+    "mass_action_failed": "Element No. {_id} unchanged: {_message}",
+    "mass_action_unknown_reason": "Motive not disclosed"
   },
   "create": "Create",
   "blanktochange": "Leave blank so you don't change",

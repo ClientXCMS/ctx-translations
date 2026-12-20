@@ -1,5 +1,6 @@
 {
   "not_found": "Coupon niet gevonden",
+  "invalid_or_not_applicable": "Deze kortingscode is niet geldig of geldt niet voor uw winkelwagen. Controleer de code en de gebruiksvoorwaarden.",
   "coupon_not_started": "De kortingsbon is nog niet ingegaan",
   "coupon_expired": "Kortingsbon is verlopen",
   "coupon_not_applicable": "Deze coupon is niet van toepassing op uw winkelwagentje",

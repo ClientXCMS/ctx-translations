@@ -278,6 +278,8 @@
       "error_grant": "Vous ne pouvez accorder que des permissions que vous possédez vous-même",
       "error_own_role": "Vous ne pouvez pas modifier votre propre rôle ni un rôle administrateur",
       "error_higher_account": "Vous ne pouvez pas modifier ni supprimer un compte dont le rôle est supérieur au vôtre",
+      "error_delete": "Impossible de supprimer ce rôle.",
+      "error_delete_staffs": "Ce rôle compte des membres du personnel et vous ne pouvez pas leur attribuer le rôle par défaut : changez d’abord leur rôle",
       "admin_help": "Les rôles administrateurs ont accès à toutes les fonctionnalités du système",
       "subheading": "Voici la liste de tous les rôles du système",
       "create": {
@@ -288,13 +290,13 @@
         "title": "Fiche rôle {_name}",
         "subheading": "Voici les informations liées à ce rôle créé le {_date}"
       },
-      "error_delete": "Impossible de supprimer ce rôle.",
       "error_no_permissions": "Impossible de supprimer un rôle ayant encore des permissions."
     },
     "history": {
       "title": "Historique",
       "subheading": "Voici l'historique des messages d'erreur du système",
       "file": "Fichier  {_file}",
+      "files": "Fichiers journaux",
       "description": "Consultez les logs système afin de diagnostiquer d’éventuelles erreurs, analyser les événements récents et suivre en détail les actions critiques effectuées sur l’instance..",
       "bigfile": "Ce fichier est trop volumineux pour être affiché (max {_size})"
     },
@@ -570,6 +572,8 @@
       "invoice_number": "Numéro de facture",
       "deliveredsuccess": "Le produit a été livré avec succès",
       "deliveryqueued": "La livraison du produit a été mise en file d'attente avec succès",
+      "not_deliverable": "Seul un article d'une facture payée, ni livré, ni annulé, ni remboursé, peut être livré",
+      "not_delivered": "L'article n'a pas été livré : son type n'est pris en charge par aucune extension, ou une autre livraison est déjà en cours",
       "notified": "Le client a été notifié",
       "regenerate_pdf": "Régénérer le PDF",
       "notify": "Notifier le client",
@@ -820,7 +824,8 @@
             "register_toslink": "Lien des conditions générales d'utilisation à l'inscription",
             "register_toslink_help": "Si renseigné, une case à cocher obligatoire avec ce lien s'affiche sur le formulaire d'inscription.",
             "allow_registration": "Autoriser l'inscription",
-            "auto_confirm_registration": "Confirmation automatique de l'inscription",
+            "allow_api_registration": "Autoriser l'inscription par l'API client",
+            "allow_api_registration_help": "Sans effet tant que l'API client est désactivée dans les réglages de l'API.",
             "allow_reset_password": "Autoriser la réinitialisation du mot de passe",
             "allow_plus_in_email": "Autoriser le signe \"+\" dans les emails",
             "force_login_client": "Forcer la connexion pour accéder à l'espace client",
@@ -886,6 +891,8 @@
       "empty": "Aucune tâche dans cet état.",
       "unknown_job": "Tâche inconnue",
       "confirm_action": "Confirmez-vous cette action ? Une relance forcée peut provoquer une double exécution.",
+      "select_all": "Sélectionner toutes les tâches affichées",
+      "select_job": "Sélectionner la tâche {_id}",
       "statuses": {
         "waiting": "En attente",
         "delayed": "Différées",
@@ -935,14 +942,17 @@
       "add": "Ajouter une métadonnée",
       "editwarning": "Attention, modifier ou supprimer une métadonnée peut avoir des conséquences sur le système. Veuillez être sûr de ce que vous faites.",
       "updated": "Les métadonnées ont été mises à jour avec succès.",
-      "model_not_found": "L'élément est introuvable."
+      "model_not_found": "L'élément est introuvable.",
+      "invalid_key": "Une nouvelle clé ne peut contenir que des lettres minuscules sans accent, des chiffres et le caractère _."
     },
     "flash": {
       "created": "Élément créé avec succès.",
       "deleted": "Élément supprimé avec succès.",
       "updated": "Les informations ont été mises à jour avec succès.",
       "updated_elements": "Les {_counts} éléments ont été mis à jour avec succès.",
-      "no_items_selected": "Aucun élément sélectionné"
+      "no_items_selected": "Aucun élément sélectionné",
+      "mass_action_failed": "Élément n° {_id} non modifié : {_message}",
+      "mass_action_unknown_reason": "motif non communiqué"
     },
     "create": "Créer",
     "blanktochange": "Laissez vide pour ne pas changer",
@@ -1032,7 +1042,16 @@
       "success_need_validation": "Vous devez le valider en cliquant sur le lien que vous avez reçu par email.",
       "success_validation_done": "Votre compte a bien été validé.",
       "error_banned_email": "Votre adresse email est bannie. Veuillez contacter le support.",
-      "error_registration_disabled": "L'inscription est désactivée pour le moment."
+      "error_registration_disabled": "L'inscription est désactivée pour le moment.",
+      "error_api_registration_disabled": "L'inscription par l'API est désactivée : créez votre compte depuis le site.",
+      "success_check_email": "Si cette adresse peut être utilisée, un lien de confirmation vient d'y être envoyé. Cliquez dessus pour créer votre compte.",
+      "confirm_title": "Confirmer la création de votre compte",
+      "confirm_description": "Votre adresse est vérifiée par ce lien. Cliquez sur le bouton pour créer votre compte, puis connectez-vous avec le mot de passe choisi à l'inscription.",
+      "confirm_btn": "Créer mon compte",
+      "confirm_invalid": "Ce lien de confirmation n'est pas valide ou a expiré. Recommencez votre inscription.",
+      "confirm_done": "Votre adresse est confirmée et votre compte est créé. Vous pouvez vous connecter.",
+      "confirm_already": "Cette inscription est déjà confirmée. Vous pouvez vous connecter.",
+      "confirm_email_taken": "Un compte existe déjà avec cette adresse. Connectez-vous, ou utilisez « Mot de passe oublié » sur la page de connexion."
     },
     "forgot": {
       "btn": "Envoyer le lien de réinitialisation",
@@ -1210,7 +1229,8 @@
         "title": "Crédit",
         "balance_not_enough": "Le solde n'est pas suffisant pour l'ajouter à la facture.",
         "disabled": "Le paiement par solde est désactivé.",
-        "exceeds_total": "Le montant du solde utilisé dépasse le total de la facture."
+        "exceeds_total": "Le montant du solde utilisé dépasse le total de la facture.",
+        "currency_mismatch": "Le solde ne peut régler qu'une facture dans la devise de la boutique."
       },
       "credit_notes": "Avoirs",
       "credit_note_number": "Numéro d'avoir",
@@ -1567,7 +1587,10 @@
       "spam": "Spam détecté",
       "invoice_payment_failed": "Le paiement de votre facture a échoué",
       "account_blocked": "Votre compte a été bloqué pour la raison {_reason}. Veuillez nous contacter pour plus d'informations.",
+      "account_blocked_without_reason": "Votre compte a été bloqué. Veuillez nous contacter pour plus d'informations.",
       "account_suspended": "Votre compte a été suspendu pour la raison {_reason}. Veuillez nous contacter pour plus d'informations.",
+      "account_suspended_without_reason": "Votre compte a été suspendu. Veuillez nous contacter pour plus d'informations.",
+      "reason_not_specified": "non précisée",
       "service_name_updated": "Le nom du service a été mis à jour",
       "service_billing_updated": "Les informations de facturation ont été mises à jour",
       "email_must_be_verified": "Votre adresse email doit être vérifiée pour accéder à cette page",
@@ -1591,6 +1614,7 @@
   },
   "lang.fr.coupon": {
     "not_found": "Coupon introuvable",
+    "invalid_or_not_applicable": "Ce code de réduction est invalide ou ne s'applique pas à votre panier. Vérifiez le code et ses conditions d'utilisation.",
     "coupon_not_started": "Le coupon n'a pas encore commencé",
     "coupon_expired": "Le coupon a expiré",
     "coupon_not_applicable": "Ce coupon n'est pas applicable à votre panier",
@@ -1962,6 +1986,7 @@
     "locale": "Langue",
     "group": "Groupe",
     "username": "Nom d'utilisateur",
+    "unexpected_error": "Une erreur inattendue est survenue. Le détail a été enregistré dans le journal de l'application.",
     "create": "Créer",
     "password_confirmation": "Confirmation du mot de passe",
     "address": "Adresse",
@@ -2193,7 +2218,9 @@
       "ticket_closed_by": "Fermé par {_name}",
       "ticket_auto_close": "Le ticket a été fermé automatiquement après {_days} jours",
       "ticket_closed": "Le ticket a été fermé",
+      "ticket_already_closed": "Ce ticket est déjà fermé.",
       "ticket_reopened": "Le ticket a été rouvert",
+      "ticket_not_closed": "Ce ticket est déjà ouvert : il n'y a rien à rouvrir.",
       "ticket_replied": "Votre réponse a été envoyée",
       "message_updated": "Le message a été mis à jour",
       "ticket_message_deleted": "Le message vient d\\être supprimé",
@@ -2588,6 +2615,7 @@
     "send_email_messages": "Envoyer des emails",
     "dashboard_last_login": "Dernière connexion à l'espace client",
     "show_logs": "Voir l'historique des actions",
+    "manage_queues": "Relancer, libérer et supprimer les tâches des files d'attente",
     "show_customers": "Voir les clients",
     "manage_customers": "Gérer les clients",
     "manage_staff": "Gérer le personnel",
@@ -2790,6 +2818,8 @@
         "twitter_handle_help": "@nomdutilisateur"
       },
       "social_section": "Réseaux sociaux / Open Graph",
+      "scripts_reserved": "Les scripts ajoutés aux pages du site sont réservés aux rôles administrateurs.",
+      "scripts_refused": "La page n'a pas été enregistrée : elle contenait des scripts, réservés aux rôles administrateurs. Enregistrez-la de nouveau.",
       "success": "Les paramètres SEO ont été enregistrés avec succès."
     },
     "primary": {
@@ -3236,6 +3266,7 @@
         "port": "Port",
         "type": "Type de serveur",
         "credentials_required": "Pour changer l'adresse ou le nom d'hôte de ce serveur, saisissez à nouveau l'identifiant et le mot de passe : ceux enregistrés ne sont jamais envoyés vers une autre destination.",
+        "target_not_allowed": "Cette adresse ne peut pas être testée : les adresses de la machine elle-même, lien-local et réservées sont refusées. Une adresse de réseau privé reste acceptée.",
         "show": {
           "title": "Fiche serveur {_name}",
           "subheading": "Voici les informations liées à ce serveur créé le {_date}"
@@ -3317,16 +3348,20 @@
           "choose": "Choisissez un hébergement déjà existant",
           "import": "Importer un service",
           "new": "Créer un nouveau service",
-          "created": "Le service a été créé avec succès"
+          "tabs_label": "Mode de création du service",
+          "created": "Le service a été créé avec succès",
+          "created_pending": "Le service a été créé. Il reste en attente jusqu'à sa livraison par un membre de l'équipe autorisé à livrer les services."
         },
         "show": {
           "customerbtn": "Fiche client",
+          "tabs_label": "Sections du service",
           "type": "Type de service",
           "notes": "Notes sur le service",
           "description_help": "Vous pouvez ajouter une description pour ce service. Elle sera visible par le client sur son espace.",
           "notes_help": "Vous pouvez ajouter une note pour ce service. Elle ne sera pas visible par le client.",
           "title": "Fiche service {_name}",
           "max_renewals": "Renouvellements maximum",
+          "activate_requires_delivery": "Seul un membre de l'équipe autorisé à livrer les services peut passer un service à l'état actif.",
           "subheading": "Voici les informations liées au service de {_owner} créé le {_date}",
           "panel": {
             "title": "Panel de gestion"
@@ -3365,7 +3400,8 @@
           "success": "La livraison du service a été mise en file d'attente avec succès",
           "in_queue": "La livraison du service est déjà en file d'attente",
           "reinstall": "Le service va être livré à nouveau",
-          "not_pending": "Le service n'est pas en attente de livraison"
+          "not_pending": "Le service n'est pas en attente de livraison",
+          "not_delivered": "Le service n'a pas encore été livré : il ne peut pas être réactivé."
         },
         "suspend": {
           "btn": "Suspendre",

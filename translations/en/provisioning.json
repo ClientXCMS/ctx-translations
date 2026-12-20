@@ -308,6 +308,7 @@
       "port": "Port",
       "type": "Server Type",
       "credentials_required": "To change the address or host name of that server, enter the ID and password again: those saved are never sent to another destination.",
+      "target_not_allowed": "This address cannot be tested: the machine itself, local link and reserved addresses are rejected.",
       "show": {
         "title": "Server Sheet {_name}",
         "subheading": "Here is the information related to this server created on {_date}"
@@ -389,16 +390,20 @@
         "choose": "Choose an existing server",
         "import": "Import a service",
         "new": "Create a new service",
-        "created": "The service has been successfully created"
+        "tabs_label": "Form of Creation of the Service",
+        "created": "The service has been successfully created",
+        "created_pending": "The service has been created. It remains in waiting until it is delivered by a member of the team authorized to deliver the services."
       },
       "show": {
         "customerbtn": "Customer file",
+        "tabs_label": "Sections of Service",
         "type": "Type of service",
         "notes": "Service Notes",
         "description_help": "You can add a description for this service. It will be visible to the client in their space.",
         "notes_help": "You can add a note for this service. It will not be visible to the client.",
         "title": "Service sheet {_name}",
         "max_renewals": "Maximum renewals",
+        "activate_requires_delivery": "Only a member of the team authorized to deliver the services can pass a service to the active state.",
         "subheading": "Here is the information related to the {_owner} service created on {_date}",
         "panel": {
           "title": "Management Panel"
@@ -437,7 +442,8 @@
         "success": "The service was successfully delivered",
         "in_queue": "Service delivery is already in the queue",
         "reinstall": "The service will be delivered again",
-        "not_pending": "The service is not waiting for delivery"
+        "not_pending": "The service is not waiting for delivery",
+        "not_delivered": "The service has not yet been delivered: it cannot be reactivated."
       },
       "suspend": {
         "btn": "Suspend",

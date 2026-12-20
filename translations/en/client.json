@@ -50,7 +50,8 @@
       "title": "Credit",
       "balance_not_enough": "The balance is not enough to add it to the invoice.",
       "disabled": "Payment by balance is deactivated.",
-      "exceeds_total": "The amount of the balance used exceeds the total invoice."
+      "exceeds_total": "The amount of the balance used exceeds the total invoice.",
+      "currency_mismatch": "The balance can only pay one invoice in the currency of the store."
     },
     "credit_notes": "Assets",
     "credit_note_number": "Credit number",
@@ -406,7 +407,10 @@
     "spam": "Spam detected",
     "invoice_payment_failed": "The payment of your invoice has failed.",
     "account_blocked": "Your account has been blocked for the following reason: {_reason}",
+    "account_blocked_without_reason": "Your account has been blocked, please contact us for more information.",
     "account_suspended": "Your account has been suspended for the following reason: {_reason}",
+    "account_suspended_without_reason": "Your account has been suspended, please contact us for more information.",
+    "reason_not_specified": "Not specified",
     "service_name_updated": "The name of the service has been updated",
     "service_billing_updated": "Billing information has been updated",
     "email_must_be_verified": "Your email address must be verified to access this page",

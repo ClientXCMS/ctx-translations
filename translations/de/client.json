@@ -50,7 +50,8 @@
       "title": "Kredit",
       "balance_not_enough": "Der Saldo reicht nicht aus, um ihn zur Rechnung hinzuzufügen.",
       "disabled": "Die Zahlung per Saldo ist deaktiviert.",
-      "exceeds_total": "Der verwendete Restbetrag übersteigt den Gesamtbetrag der Rechnung."
+      "exceeds_total": "Der verwendete Restbetrag übersteigt den Gesamtbetrag der Rechnung.",
+      "currency_mismatch": "Der Restbetrag kann nur eine Rechnung in der Währung des Shops bezahlen."
     },
     "credit_notes": "Vermögenswerte",
     "credit_note_number": "Kreditnummer",
@@ -407,7 +408,10 @@
     "spam": "Spam erkannt",
     "invoice_payment_failed": "Die Zahlung Ihrer Rechnung ist fehlgeschlagen",
     "account_blocked": "Ihr Konto wurde aus folgendem Grund gesperrt: {_reason}. Bitte kontaktieren Sie uns für weitere Informationen.",
+    "account_blocked_without_reason": "Ihr Konto wurde gesperrt. Bitte kontaktieren Sie uns für weitere Informationen.",
     "account_suspended": "Ihr Konto wurde aus folgendem Grund suspendiert: {_reason}. Bitte kontaktieren Sie uns für weitere Informationen.",
+    "account_suspended_without_reason": "Ihr Konto wurde ausgesetzt. Bitte kontaktieren Sie uns für weitere Informationen.",
+    "reason_not_specified": "nicht präzisiert",
     "service_name_updated": "Der Name des Dienstes wurde aktualisiert",
     "service_billing_updated": "Die Rechnungsinformationen wurden aktualisiert",
     "email_must_be_verified": "Ihre E-Mail-Adresse muss verifiziert sein, um auf diese Seite zugreifen zu können",

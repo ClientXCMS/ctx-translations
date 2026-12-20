@@ -145,6 +145,8 @@
       "twitter_handle_help": "@nomeutente"
     },
     "social_section": "Social media / Open Graph",
+    "scripts_reserved": "Gli script aggiunti alle pagine del sito sono riservati ai ruoli di amministratore.",
+    "scripts_refused": "La pagina non è stata salvata: conteneva script, riservati ai ruoli di amministratore.",
     "success": "Le impostazioni SEO sono state salvate con successo."
   },
   "primary": {

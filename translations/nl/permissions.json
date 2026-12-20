@@ -15,6 +15,7 @@
   "send_email_messages": "E-mails verzenden",
   "dashboard_last_login": "Laatste login op het klantengedeelte",
   "show_logs": "Actiegeschiedenis bekijken",
+  "manage_queues": "Opnieuw opstarten, loslaten en verwijderen van taken uit de wachtrij",
   "show_customers": "Bekijk klanten",
   "manage_customers": "Klanten beheren",
   "manage_staff": "Beheer personeel",

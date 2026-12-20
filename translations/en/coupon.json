@@ -1,5 +1,6 @@
 {
   "not_found": "Coupon not found",
+  "invalid_or_not_applicable": "This discount code is invalid or does not apply to your cart. Check the code and its terms of use.",
   "coupon_not_started": "The coupon has not started yet",
   "coupon_expired": "Coupon has expired",
   "coupon_not_applicable": "This coupon is not applicable to your cart.",

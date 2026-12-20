@@ -15,6 +15,7 @@
   "send_email_messages": "Send emails",
   "dashboard_last_login": "Last login to the customer area",
   "show_logs": "View History",
+  "manage_queues": "Restart, release and remove tasks from rows",
   "show_customers": "View customers",
   "manage_customers": "Manage customers",
   "manage_staff": "Manage staff",

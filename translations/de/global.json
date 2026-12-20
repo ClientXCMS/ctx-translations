@@ -8,6 +8,7 @@
   "locale": "Zunge",
   "group": "Gruppe",
   "username": "Nutzername",
+  "unexpected_error": "Ein unerwarteter Fehler ist aufgetreten. Die Details wurden im Applikations-Logger gespeichert.",
   "create": "Erstellen",
   "password_confirmation": "Bestätigung des Passworts",
   "address": "Adresse",

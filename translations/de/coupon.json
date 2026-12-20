@@ -1,5 +1,6 @@
 {
   "not_found": "Gutschein nicht gefunden",
+  "invalid_or_not_applicable": "Dieser Rabattcode ist ungültig oder gilt nicht für Ihren Warenkorb. Bitte überprüfen Sie den Code und seine Nutzungsbedingungen.",
   "coupon_not_started": "Der Gutschein hat noch nicht begonnen",
   "coupon_expired": "Gutschein ist abgelaufen",
   "coupon_not_applicable": "Dieser Gutschein ist nicht auf Ihren Warenkorb anwendbar.",

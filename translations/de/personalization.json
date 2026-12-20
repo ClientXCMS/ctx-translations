@@ -145,6 +145,8 @@
       "twitter_handle_help": "@Benutzername"
     },
     "social_section": "Soziale Medien / Open Graph",
+    "scripts_reserved": "Skripte, die auf den Seiten der Website hinzugefügt werden, sind nur für Administratorrollen reserviert.",
+    "scripts_refused": "Die Seite wurde nicht gespeichert: Sie enthielt Skripte für Administratorrollen.",
     "success": "Die SEO-Einstellungen wurden erfolgreich gespeichert."
   },
   "primary": {

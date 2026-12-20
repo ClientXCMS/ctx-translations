@@ -15,6 +15,7 @@
   "send_email_messages": "Enviar correos electrónicos",
   "dashboard_last_login": "Último inicio de sesión en el área de clientes",
   "show_logs": "Ver historial",
+  "manage_queues": "Reiniciar, liberar y eliminar las tareas de la cola",
   "show_customers": "Ver clientes",
   "manage_customers": "Gestionar clientes",
   "manage_staff": "Gestionar el personal",

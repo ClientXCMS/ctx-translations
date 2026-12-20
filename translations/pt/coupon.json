@@ -1,5 +1,6 @@
 {
   "not_found": "Cupom não encontrado",
+  "invalid_or_not_applicable": "Este código de desconto é inválido ou não se aplica ao seu carrinho de compras. Verifique o código e suas condições de uso.",
   "coupon_not_started": "O cupom ainda não começou",
   "coupon_expired": "O cupom expirou",
   "coupon_not_applicable": "Este cupom não é aplicável ao seu carrinho",

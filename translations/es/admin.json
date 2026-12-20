@@ -215,6 +215,8 @@
     "error_grant": "Sólo puede otorgar permisos que usted mismo posee.",
     "error_own_role": "No puede cambiar su propio rol ni un rol de administrador",
     "error_higher_account": "No puede modificar ni eliminar una cuenta cuyo papel sea superior al suyo.",
+    "error_delete": "No se puede eliminar este papel.",
+    "error_delete_staffs": "Este rol incluye a los miembros del personal y no se les puede asignar el rol predeterminado: cambie primero su papel",
     "admin_help": "Los roles de administrador tienen acceso a todas las funciones del sistema",
     "subheading": "Aquí está la lista de todos los roles en el sistema",
     "create": {
@@ -225,13 +227,13 @@
       "title": "Hoja de roles {_name}",
       "subheading": "Esta es la información relacionada con este rol creado en {_date}"
     },
-    "error_delete": "No se puede eliminar este papel.",
     "error_no_permissions": "No se puede eliminar un papel que todavía tenga permisos."
   },
   "history": {
     "title": "Histórico",
     "subheading": "Aquí está el historial de los mensajes de error del sistema",
     "file": "Archivo {_file}",
+    "files": "Archivos Diarios",
     "description": "Recupere los mensajes de registro del sistema para la depuración del sistema.",
     "bigfile": "Este archivo es demasiado grande para mostrarlo (máx. {_size})"
   },
@@ -507,6 +509,8 @@
     "invoice_number": "Número de factura",
     "deliveredsuccess": "El producto se entregó con éxito",
     "deliveryqueued": "La entrega del producto se ha puesto en cola correctamente",
+    "not_deliverable": "Sólo un artículo de una factura pagada, ni entregado, ni cancelado, ni reembolsado, puede ser entregado",
+    "not_delivered": "El artículo no ha sido entregado: su tipo no está respaldado por ninguna extensión, o otro envío ya está en curso",
     "notified": "El cliente ha sido notificado",
     "regenerate_pdf": "Regenerar PDF",
     "notify": "Notificar al cliente",
@@ -757,7 +761,8 @@
           "register_toslink": "Enlace de las condiciones generales de uso a la inscripción",
           "register_toslink_help": "Si está informado, una casilla de verificación obligatoria con este enlace se muestra en el formulario de inscripción.",
           "allow_registration": "Permitir el registro",
-          "auto_confirm_registration": "Confirmación automática de la inscripción",
+          "allow_api_registration": "Autorizar la inscripción a través de la API del cliente",
+          "allow_api_registration_help": "Sin efecto mientras la API del cliente esté deshabilitada en la configuración de la API.",
           "allow_reset_password": "Permitir el restablecimiento de contraseña",
           "allow_plus_in_email": "Permitir el signo \"+\" en los correos electrónicos",
           "force_login_client": "Forzar la conexión para acceder al área de clientes",
@@ -823,6 +828,8 @@
     "empty": "No hay manchas en este estado.",
     "unknown_job": "Tarea desconocida",
     "confirm_action": "¿Confirmas esta acción? Un reinicio forzado puede provocar una doble ejecución.",
+    "select_all": "Seleccione todas las tareas mostradas",
+    "select_job": "Seleccione la tarea {_id}",
     "statuses": {
       "waiting": "En espera",
       "delayed": "Diferido",
@@ -872,14 +879,17 @@
     "add": "Adición de metadatos",
     "editwarning": "Tenga cuidado, modificar o eliminar metadatos puede tener consecuencias en el sistema. Por favor, asegúrese de lo que está haciendo.",
     "updated": "Los metadatos se han actualizado correctamente.",
-    "model_not_found": "El elemento no se encuentra."
+    "model_not_found": "El elemento no se encuentra.",
+    "invalid_key": "Una nueva clave sólo puede contener letras minúsculas sin acento, números y el _."
   },
   "flash": {
     "created": "Elemento creado con éxito.",
     "deleted": "El elemento se ha eliminado correctamente.",
     "updated": "La información se ha actualizado con éxito.",
     "updated_elements": "Los elementos {_counts} se han actualizado correctamente.",
-    "no_items_selected": "No hay artículos seleccionados"
+    "no_items_selected": "No hay artículos seleccionados",
+    "mass_action_failed": "Elemento no {_id} no modificado: {_message}",
+    "mass_action_unknown_reason": "Motivo no comunicado"
   },
   "create": "Crear",
   "blanktochange": "Déjalo en blanco para que no cambies",

@@ -308,6 +308,7 @@
       "port": "Porta",
       "type": "Tipo de servidor",
       "credentials_required": "Para alterar o endereço ou o nome do host deste servidor, insira novamente o ID e a senha: os registados nunca serão enviados para outro destino.",
+      "target_not_allowed": "Este endereço não pode ser testado: os endereços da própria máquina, ligação local e reservados são rejeitados.",
       "show": {
         "title": "Planilha do servidor {_name}",
         "subheading": "Aqui estão as informações relacionadas a este servidor criado em {_date}"
@@ -389,16 +390,20 @@
         "choose": "Escolha um servidor existente",
         "import": "<u> OU </u>&nbsp; Importar um serviço",
         "new": "Criar um novo serviço",
-        "created": "O serviço foi criado com sucesso"
+        "tabs_label": "Modo de criação do serviço",
+        "created": "O serviço foi criado com sucesso",
+        "created_pending": "O serviço foi criado. Ele permanece em espera até ser entregue por um membro da equipe autorizado a fornecer os serviços."
       },
       "show": {
         "customerbtn": "Arquivo do cliente",
+        "tabs_label": "Secções do Serviço",
         "type": "Tipo de serviço",
         "notes": "Notas de serviço",
         "description_help": "Você pode adicionar uma descrição para este serviço. Ela será visível para o cliente em seu espaço.",
         "notes_help": "Você pode adicionar uma nota para este serviço. Ela não será visível para o cliente.",
         "title": "Folha de serviço {_name}",
         "max_renewals": "Renovações máximas",
+        "activate_requires_delivery": "Apenas um membro da equipe autorizado a fornecer os serviços pode transferir um serviço para o estado ativo.",
         "subheading": "Aqui estão as informações relacionadas ao serviço {_owner} criado em {_date}",
         "panel": {
           "title": "Painel de Gestão"
@@ -437,7 +442,8 @@
         "success": "O serviço foi entregue com sucesso",
         "in_queue": "A entrega do serviço já está na fila de espera",
         "reinstall": "O serviço será entregue novamente",
-        "not_pending": "O serviço não está aguardando entrega"
+        "not_pending": "O serviço não está aguardando entrega",
+        "not_delivered": "O serviço ainda não foi entregue: não pode ser reativado."
       },
       "suspend": {
         "btn": "Pendurar",

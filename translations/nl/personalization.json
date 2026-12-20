@@ -145,6 +145,8 @@
       "twitter_handle_help": "@gebruikersnaam"
     },
     "social_section": "Sociale media / Open Graph",
+    "scripts_reserved": "Scripts die worden toegevoegd aan de pagina's van de site zijn gereserveerd voor beheerdersrollen.",
+    "scripts_refused": "De pagina werd niet opgeslagen: ze bevatte scripts voor beheerdersrollen.",
     "success": "De SEO-instellingen zijn succesvol opgeslagen."
   },
   "primary": {

@@ -50,7 +50,8 @@
       "title": "Krediet",
       "balance_not_enough": "Het saldo is niet voldoende om het aan de factuur toe te voegen.",
       "disabled": "Betaling per saldo is uitgeschakeld.",
-      "exceeds_total": "Het gebruikte saldo overschrijdt het totaal van de factuur."
+      "exceeds_total": "Het gebruikte saldo overschrijdt het totaal van de factuur.",
+      "currency_mismatch": "Het saldo kan slechts één factuur in de valuta van de winkel betalen."
     },
     "credit_notes": "Activa",
     "credit_note_number": "Kredietnummer",
@@ -407,7 +408,10 @@
     "spam": "Spam gedetecteerd",
     "invoice_payment_failed": "De betaling van uw factuur is mislukt",
     "account_blocked": "Uw account is geblokkeerd om de volgende reden: {_reason}. Neem contact met ons op voor meer informatie.",
+    "account_blocked_without_reason": "Uw account is geblokkeerd. Neem contact met ons op voor meer informatie.",
     "account_suspended": "Uw account is opgeschort om de volgende reden: {_reason}. Neem contact met ons op voor meer informatie.",
+    "account_suspended_without_reason": "Uw account is opgeschort. Neem contact met ons op voor meer informatie.",
+    "reason_not_specified": "Niet gespecificeerd",
     "service_name_updated": "De naam van de dienst is bijgewerkt",
     "service_billing_updated": "Factuurgegevens zijn bijgewerkt",
     "email_must_be_verified": "Uw e-mailadres moet worden geverifieerd om toegang te krijgen tot deze pagina",

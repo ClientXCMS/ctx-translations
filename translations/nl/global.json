@@ -8,6 +8,7 @@
   "locale": "Tong",
   "group": "Groep",
   "username": "Gebruikersnaam",
+  "unexpected_error": "Er is een onverwachte fout opgetreden. De details zijn opgeslagen in het logboek van de applicatie.",
   "create": "Creëren",
   "password_confirmation": "Bevestiging van het wachtwoord",
   "address": "Adres",

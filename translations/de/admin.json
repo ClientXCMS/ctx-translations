@@ -215,6 +215,8 @@
     "error_grant": "Sie können nur Berechtigungen gewähren, die Sie selbst besitzen",
     "error_own_role": "Sie können weder Ihre eigene Rolle noch eine Administratorrolle ändern",
     "error_higher_account": "Sie können kein Konto ändern oder löschen, dessen Rolle höher ist als Ihre eigene.",
+    "error_delete": "Diese Rolle kann nicht entfernt werden.",
+    "error_delete_staffs": "Diese Rolle umfasst Mitarbeiter, und Sie können ihnen die Standardrolle nicht zuweisen: Ändern Sie zuerst ihre Rolle",
     "admin_help": "Administratorrollen haben Zugriff auf alle Systemfunktionen",
     "subheading": "Hier ist die Liste aller Rollen im System",
     "create": {
@@ -225,13 +227,13 @@
       "title": "Rollenblatt {_name}",
       "subheading": "Hier sind die Informationen zu dieser Rolle, die am {_date} erstellt wurde."
     },
-    "error_delete": "Diese Rolle kann nicht entfernt werden.",
     "error_no_permissions": "Es ist nicht möglich, eine Rolle zu löschen, die noch Berechtigungen hat."
   },
   "history": {
     "title": "Historisch",
     "subheading": "Hier ist die Historie der Systemfehlermeldungen",
     "file": "Datei {_file}",
+    "files": "Tagebuchdateien",
     "description": "Abrufen von Systemprotokollmeldungen für das Systemdebuggen.",
     "bigfile": "Diese Datei ist zu groß, um angezeigt zu werden (max. {_size})"
   },
@@ -507,6 +509,8 @@
     "invoice_number": "Rechnungsnummer",
     "deliveredsuccess": "Das Produkt wurde erfolgreich ausgeliefert",
     "deliveryqueued": "Die Produktlieferung wurde erfolgreich in die Warteschlange gestellt",
+    "not_deliverable": "Nur ein Artikel einer bezahlten Rechnung, nicht geliefert, nicht storniert oder zurückerstattet, kann geliefert werden",
+    "not_delivered": "Der Artikel wurde nicht geliefert: Sein Typ wird durch keine Erweiterungen unterstützt, oder eine andere Lieferung ist bereits im Gange",
     "notified": "Der Kunde wurde benachrichtigt",
     "regenerate_pdf": "PDF regenerieren",
     "notify": "Benachrichtigen Sie den Kunden",
@@ -757,7 +761,8 @@
           "register_toslink": "Link zu den Allgemeinen Nutzungsbedingungen zur Registrierung",
           "register_toslink_help": "Wenn eingegeben, wird ein obligatorisches Kontrollkästchen mit diesem Link im Registrierungsformular angezeigt.",
           "allow_registration": "Registrierung zulassen",
-          "auto_confirm_registration": "Automatische Bestätigung der Anmeldung",
+          "allow_api_registration": "Registrierung über die Client-API zulassen",
+          "allow_api_registration_help": "Keine Wirkung, solange die Client-API in den API-Einstellungen deaktiviert ist.",
           "allow_reset_password": "Zurücksetzen des Kennworts zulassen",
           "allow_plus_in_email": "Das Zeichen \"+\" in E-Mails erlauben",
           "force_login_client": "Erzwingen Sie die Verbindung, um auf den Kundenbereich zuzugreifen",
@@ -823,6 +828,8 @@
     "empty": "In diesem Zustand keine Flecken.",
     "unknown_job": "Unbekannte Aufgabe",
     "confirm_action": "Bestätigen Sie diese Aktion? Ein erzwungener Neustart kann zu einer doppelten Ausführung führen.",
+    "select_all": "Alle angezeigten Aufgaben auswählen",
+    "select_job": "Auswählen der Aufgabe {_id}",
     "statuses": {
       "waiting": "In der Warteschleife",
       "delayed": "Aufgeschoben",
@@ -872,14 +879,17 @@
     "add": "Hinzufügen von Metadaten",
     "editwarning": "Seien Sie vorsichtig, das Ändern oder Löschen von Metadaten kann Folgen für das System haben. Bitte seien Sie sich sicher, was Sie tun.",
     "updated": "Die Metadaten wurden erfolgreich aktualisiert.",
-    "model_not_found": "Das Element ist nicht zu finden."
+    "model_not_found": "Das Element ist nicht zu finden.",
+    "invalid_key": "Ein neuer Schlüssel kann nur kleine Buchstaben ohne Akzent, Zahlen und das Zeichen _ enthalten."
   },
   "flash": {
     "created": "Element erfolgreich erstellt.",
     "deleted": "Element erfolgreich gelöscht.",
     "updated": "Die Informationen wurden erfolgreich aktualisiert.",
     "updated_elements": "Die {_counts}-Elemente wurden erfolgreich aktualisiert.",
-    "no_items_selected": "Keine Artikel ausgewählt"
+    "no_items_selected": "Keine Artikel ausgewählt",
+    "mass_action_failed": "Element Nr. {_id} unverändert: {_message}",
+    "mass_action_unknown_reason": "Unbekannter Grund"
   },
   "create": "Schaffen",
   "blanktochange": "Lassen Sie das Feld leer, damit Sie sich nicht ändern",

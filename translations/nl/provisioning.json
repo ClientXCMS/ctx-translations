@@ -308,6 +308,7 @@
       "port": "Poort",
       "type": "Server Type",
       "credentials_required": "Als u het adres of de hostnaam van deze server wilt wijzigen, voert u de ID en het wachtwoord opnieuw in: de opgeslagen gegevens worden nooit naar een andere bestemming gestuurd.",
+      "target_not_allowed": "Dit adres kan niet worden getest: het adres van de machine zelf, de lokale link en de gereserveerde adressen worden geweigerd.",
       "show": {
         "title": "Server Blad {_name}",
         "subheading": "Hier is de informatie met betrekking tot deze server gemaakt op {_date}"
@@ -389,16 +390,20 @@
         "choose": "Kies een bestaande accommodatie",
         "import": "<u> OF </u>&nbsp; Importeer een service",
         "new": "Maak een nieuwe service",
-        "created": "De service is succesvol gemaakt"
+        "tabs_label": "Manieren om de service te creëren",
+        "created": "De service is succesvol gemaakt",
+        "created_pending": "De service is gecreëerd. Het blijft wachten tot het wordt geleverd door een lid van het team dat gemachtigd is om de diensten te leveren."
       },
       "show": {
         "customerbtn": "Klantenbestand",
+        "tabs_label": "Secties van de service",
         "type": "Soort dienst",
         "notes": "Service opmerkingen",
         "description_help": "U kunt een beschrijving voor deze service toevoegen. Deze zal zichtbaar zijn voor de klant in zijn ruimte.",
         "notes_help": "U kunt een opmerking toevoegen voor deze service. Deze zal niet zichtbaar zijn voor de klant.",
         "title": "Onderhoudsfiche {_name}",
         "max_renewals": "Maximale verlengingen",
+        "activate_requires_delivery": "Alleen een lid van het team dat bevoegd is om de diensten te leveren, kan een dienst in de actieve toestand plaatsen.",
         "subheading": "Hier is de informatie met betrekking tot de {_owner}-service die op {_date} is gemaakt",
         "panel": {
           "title": "Beheer Paneel"
@@ -437,7 +442,8 @@
         "success": "De service is succesvol opgeleverd",
         "in_queue": "De levering van de service staat al in de wachtrij",
         "reinstall": "De service wordt opnieuw geleverd",
-        "not_pending": "De service wacht niet op levering"
+        "not_pending": "De service wacht niet op levering",
+        "not_delivered": "De service is nog niet geleverd: deze kan niet opnieuw worden geactiveerd."
       },
       "suspend": {
         "btn": "Hangen",

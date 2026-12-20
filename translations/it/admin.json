@@ -215,6 +215,8 @@
     "error_grant": "Puoi concedere solo i permessi che possiedi tu stesso",
     "error_own_role": "Non è possibile modificare il proprio ruolo o un ruolo di amministratore",
     "error_higher_account": "Non puoi modificare o rimuovere un account che ha un ruolo superiore al tuo.",
+    "error_delete": "Non è possibile eliminare questo ruolo.",
+    "error_delete_staffs": "Questo ruolo include i membri del personale e non è possibile assegnare loro il ruolo predefinito: prima cambiare il loro ruolo",
     "admin_help": "I ruoli di amministratore hanno accesso a tutte le funzioni del sistema",
     "subheading": "Ecco l'elenco di tutti i ruoli nel sistema",
     "create": {
@@ -225,13 +227,13 @@
       "title": "Foglio dei ruoli {_name}",
       "subheading": "Di seguito sono riportate le informazioni relative a questo ruolo creato il {_date}"
     },
-    "error_delete": "Non è possibile eliminare questo ruolo.",
     "error_no_permissions": "Non è possibile rimuovere un ruolo con ulteriori autorizzazioni."
   },
   "history": {
     "title": "Storico",
     "subheading": "Di seguito è riportata la cronologia dei messaggi di errore di sistema",
     "file": "File {_file}",
+    "files": "Archivio giornaliero",
     "description": "Recupera i messaggi del registro di sistema per il debug del sistema.",
     "bigfile": "Questo file è troppo grande per essere visualizzato (max {_size})"
   },
@@ -507,6 +509,8 @@
     "invoice_number": "Numero fattura",
     "deliveredsuccess": "Il prodotto è stato consegnato con successo",
     "deliveryqueued": "La consegna del prodotto è stata messa in coda con successo",
+    "not_deliverable": "Solo un articolo di una fattura pagata, non consegnato, annullato o rimborsato, può essere consegnato",
+    "not_delivered": "L'articolo non è stato consegnato: il suo tipo non è supportato da alcuna estensione, o un'altra consegna è già in corso",
     "notified": "Il cliente è stato avvisato",
     "regenerate_pdf": "Rigenera PDF",
     "notify": "Avvisare il cliente",
@@ -757,7 +761,8 @@
           "register_toslink": "Link alle condizioni generali di utilizzo per l'iscrizione",
           "register_toslink_help": "Se inserito, una casella di controllo obbligatoria con questo link viene visualizzata sul modulo di registrazione.",
           "allow_registration": "Consenti registrazione",
-          "auto_confirm_registration": "Conferma automatica della registrazione",
+          "allow_api_registration": "Permettere la registrazione tramite l'API client",
+          "allow_api_registration_help": "Senza effetto finché l'API client è disattivata nelle impostazioni dell'API.",
           "allow_reset_password": "Consenti reimpostazione password",
           "allow_plus_in_email": "Consentire il segno \"+\" nelle email",
           "force_login_client": "Forzare la connessione per accedere all'area clienti",
@@ -823,6 +828,8 @@
     "empty": "Nessuna macchia in queste condizioni.",
     "unknown_job": "Compito sconosciuto",
     "confirm_action": "Confermi questa azione? Un riavvio forzato può causare una doppia esecuzione.",
+    "select_all": "Selezionare tutti i compiti visualizzati",
+    "select_job": "Selezionare l'attività {_id}",
     "statuses": {
       "waiting": "In attesa",
       "delayed": "Differito",
@@ -872,14 +879,17 @@
     "add": "Aggiungere metadati",
     "editwarning": "Attenzione, la modifica o l'eliminazione dei metadati può avere conseguenze sul sistema. Per favore, sii sicuro di quello che stai facendo.",
     "updated": "I metadati sono stati aggiornati correttamente.",
-    "model_not_found": "L’elemento non è trovato."
+    "model_not_found": "L’elemento non è trovato.",
+    "invalid_key": "Una nuova chiave può contenere solo lettere minuscole senza accento, numeri e _."
   },
   "flash": {
     "created": "Elemento creato correttamente.",
     "deleted": "Elemento eliminato correttamente.",
     "updated": "Le informazioni sono state aggiornate con successo.",
     "updated_elements": "Gli elementi {_counts} sono stati aggiornati correttamente.",
-    "no_items_selected": "Nessun elemento selezionato"
+    "no_items_selected": "Nessun elemento selezionato",
+    "mass_action_failed": "Elemento n. {_id} non modificato: {_message}",
+    "mass_action_unknown_reason": "Motivo non comunicato"
   },
   "create": "Creare",
   "blanktochange": "Lascia vuoto in modo da non modificare",

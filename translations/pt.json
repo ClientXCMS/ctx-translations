@@ -278,6 +278,8 @@
       "error_grant": "Você só pode conceder permissões que você mesmo possui.",
       "error_own_role": "Você não pode alterar seu próprio papel ou um papel de administrador",
       "error_higher_account": "Você não pode alterar ou excluir uma conta cujo papel é superior ao seu.",
+      "error_delete": "Não é possível remover esse papel.",
+      "error_delete_staffs": "Este papel tem membros do pessoal e você não pode atribuir o papel padrão a eles: primeiro mude o papel deles",
       "admin_help": "As funções de administrador têm acesso a todos os recursos do sistema",
       "subheading": "Aqui está a lista de todas as funções no sistema",
       "create": {
@@ -288,13 +290,13 @@
         "title": "Planilha de funções {_name}",
         "subheading": "Aqui estão as informações relacionadas a essa função criada em {_date}"
       },
-      "error_delete": "Não é possível remover esse papel.",
       "error_no_permissions": "Não é possível remover um papel que ainda tenha permissões."
     },
     "history": {
       "title": "Histórico",
       "subheading": "Aqui está o histórico das mensagens de erro do sistema",
       "file": "Arquivo {_file}",
+      "files": "Arquivos Diários",
       "description": "Recupere mensagens de log do sistema para depuração do sistema.",
       "bigfile": "Este arquivo é muito grande para ser exibido (máx. {_size})"
     },
@@ -570,6 +572,8 @@
       "invoice_number": "Número da fatura",
       "deliveredsuccess": "O produto foi entregue com sucesso",
       "deliveryqueued": "A entrega do produto foi colocada na fila de espera com sucesso",
+      "not_deliverable": "Apenas um item de uma fatura paga, não entregue, cancelado ou reembolsado, pode ser entregue",
+      "not_delivered": "O item não foi entregue: seu tipo não é suportado por qualquer extensão, ou outra entrega já está em andamento",
       "notified": "O cliente foi notificado",
       "regenerate_pdf": "Regenerar PDF",
       "notify": "Notifique o cliente",
@@ -820,7 +824,8 @@
             "register_toslink": "Link das Condições Gerais de Utilização para inscrição",
             "register_toslink_help": "Se informado, uma caixa de seleção obrigatória com este link será exibida no formulário de inscrição.",
             "allow_registration": "Permitir registro",
-            "auto_confirm_registration": "Confirmação automática de registro",
+            "allow_api_registration": "Permitir o registo pela API do cliente",
+            "allow_api_registration_help": "Sem efeito enquanto a API cliente estiver desativada nas configurações da API.",
             "allow_reset_password": "Permitir redefinição de senha",
             "allow_plus_in_email": "Permitir o sinal \"+\" nos emails",
             "force_login_client": "Forçar a conexão para acessar a área do cliente",
@@ -886,6 +891,8 @@
       "empty": "Sem manchas nesta condição.",
       "unknown_job": "Tarefa desconhecida",
       "confirm_action": "Você confirma esta ação? Uma reinicialização forçada pode causar uma execução dupla.",
+      "select_all": "Selecione todas as tarefas apresentadas",
+      "select_job": "Selecionar a tarefa {_id}",
       "statuses": {
         "waiting": "Em espera",
         "delayed": "Adiado",
@@ -935,14 +942,17 @@
       "add": "Adicionar metadados",
       "editwarning": "Tenha cuidado, modificar ou excluir metadados pode ter consequências no sistema. Por favor, tenha certeza do que você está fazendo.",
       "updated": "Os metadados foram atualizados com êxito.",
-      "model_not_found": "O elemento não é encontrado."
+      "model_not_found": "O elemento não é encontrado.",
+      "invalid_key": "Uma nova chave pode conter apenas letras minúsculas sem acento, números e _."
     },
     "flash": {
       "created": "Item criado com sucesso.",
       "deleted": "Item excluído com sucesso.",
       "updated": "As informações foram atualizadas com sucesso.",
       "updated_elements": "Os itens {_counts} foram atualizados com êxito.",
-      "no_items_selected": "Nenhum item selecionado"
+      "no_items_selected": "Nenhum item selecionado",
+      "mass_action_failed": "Elemento no {_id} não modificado: {_message}",
+      "mass_action_unknown_reason": "Motivo não comunicado"
     },
     "create": "Criar",
     "blanktochange": "Deixe em branco para não mudar",
@@ -1032,7 +1042,16 @@
       "success_need_validation": "Você deve validá-lo clicando no link que recebeu por e-mail.",
       "success_validation_done": "Sua conta foi verificada com sucesso.",
       "error_banned_email": "O seu endereço de e-mail está banido. Entre em contato com o suporte.",
-      "error_registration_disabled": "O registro está desativado no momento."
+      "error_registration_disabled": "O registro está desativado no momento.",
+      "error_api_registration_disabled": "O registo pela API está desativado: crie sua conta no site.",
+      "success_check_email": "Se este endereço pode ser usado, um link de confirmação foi enviado para ele. Clique nele para criar sua conta.",
+      "confirm_title": "Confirmando a criação da sua conta",
+      "confirm_description": "Seu endereço é verificado por este link. Clique no botão para criar sua conta e, em seguida, faça login com a senha escolhida no registro.",
+      "confirm_btn": "Criar minha conta",
+      "confirm_invalid": "Este link de confirmação não é válido ou expirou.",
+      "confirm_done": "Seu endereço é confirmado e sua conta é criada.",
+      "confirm_already": "Esta inscrição já está confirmada. Você pode fazer login.",
+      "confirm_email_taken": "Uma conta já existe com esse endereço. Inicie sessão ou use a opção “Esqueceu a senha” na página de login."
     },
     "forgot": {
       "btn": "Envie o link de redefinição",
@@ -1210,7 +1229,8 @@
         "title": "Crédito",
         "balance_not_enough": "O saldo não é suficiente para adicioná-lo à fatura.",
         "disabled": "O pagamento por saldo é desativado.",
-        "exceeds_total": "O montante do saldo utilizado excede o total da fatura."
+        "exceeds_total": "O montante do saldo utilizado excede o total da fatura.",
+        "currency_mismatch": "O saldo só pode pagar uma fatura na moeda da loja."
       },
       "credit_notes": "Ativos",
       "credit_note_number": "Número de crédito",
@@ -1567,7 +1587,10 @@
       "spam": "Spam detectado",
       "invoice_payment_failed": "O pagamento da sua fatura falhou",
       "account_blocked": "A sua conta foi bloqueada pela razão {_reason}. Por favor, contacte-nos para mais informações.",
+      "account_blocked_without_reason": "Sua conta foi bloqueada, entre em contato conosco para mais informações.",
       "account_suspended": "A sua conta foi suspensa pela razão {_reason}. Por favor, contacte-nos para mais informações.",
+      "account_suspended_without_reason": "Sua conta foi suspensa, por favor, entre em contato conosco para mais informações.",
+      "reason_not_specified": "Não especificado",
       "service_name_updated": "O nome do serviço foi atualizado",
       "service_billing_updated": "As informações de cobrança foram atualizadas",
       "email_must_be_verified": "Seu endereço de e-mail deve ser verificado para acessar esta página",
@@ -1591,6 +1614,7 @@
   },
   "lang.fr.coupon": {
     "not_found": "Cupom não encontrado",
+    "invalid_or_not_applicable": "Este código de desconto é inválido ou não se aplica ao seu carrinho de compras. Verifique o código e suas condições de uso.",
     "coupon_not_started": "O cupom ainda não começou",
     "coupon_expired": "O cupom expirou",
     "coupon_not_applicable": "Este cupom não é aplicável ao seu carrinho",
@@ -1962,6 +1986,7 @@
     "locale": "Língua",
     "group": "Grupo",
     "username": "Nome de usuário",
+    "unexpected_error": "Um erro inesperado ocorreu. O detalhe foi registrado no log do aplicativo.",
     "create": "Criar",
     "password_confirmation": "Confirmação de senha",
     "address": "Endereço",
@@ -2193,7 +2218,9 @@
       "ticket_closed_by": "Fechado por {_name}",
       "ticket_auto_close": "O ticket foi fechado automaticamente após {_days} dias",
       "ticket_closed": "O ticket foi encerrado",
+      "ticket_already_closed": "O bilhete já está fechado.",
       "ticket_reopened": "O bilhete foi reaberto",
+      "ticket_not_closed": "Este bilhete já está aberto: não há nada a reabrir.",
       "ticket_replied": "Sua resposta foi enviada",
       "message_updated": "A mensagem foi atualizada",
       "ticket_message_deleted": "A mensagem acabou de ser eliminada",
@@ -2588,6 +2615,7 @@
     "send_email_messages": "Enviar e-mails",
     "dashboard_last_login": "Último login na área do cliente",
     "show_logs": "Ver histórico",
+    "manage_queues": "Reiniciar, liberar e remover tarefas da fila",
     "show_customers": "Ver clientes",
     "manage_customers": "Gerenciar clientes",
     "manage_staff": "Gerenciar equipe",
@@ -2790,6 +2818,8 @@
         "twitter_handle_help": "@nomedeusuario"
       },
       "social_section": "Redes sociais / Open Graph",
+      "scripts_reserved": "Os scripts adicionados às páginas do site são reservados para funções de administrador.",
+      "scripts_refused": "A página não foi guardada: continha scripts, reservados para funções de administrador.",
       "success": "As configurações de SEO foram salvas com sucesso."
     },
     "primary": {
@@ -3236,6 +3266,7 @@
         "port": "Porta",
         "type": "Tipo de servidor",
         "credentials_required": "Para alterar o endereço ou o nome do host deste servidor, insira novamente o ID e a senha: os registados nunca serão enviados para outro destino.",
+        "target_not_allowed": "Este endereço não pode ser testado: os endereços da própria máquina, ligação local e reservados são rejeitados.",
         "show": {
           "title": "Planilha do servidor {_name}",
           "subheading": "Aqui estão as informações relacionadas a este servidor criado em {_date}"
@@ -3317,16 +3348,20 @@
           "choose": "Escolha um servidor existente",
           "import": "<u> OU </u>&nbsp; Importar um serviço",
           "new": "Criar um novo serviço",
-          "created": "O serviço foi criado com sucesso"
+          "tabs_label": "Modo de criação do serviço",
+          "created": "O serviço foi criado com sucesso",
+          "created_pending": "O serviço foi criado. Ele permanece em espera até ser entregue por um membro da equipe autorizado a fornecer os serviços."
         },
         "show": {
           "customerbtn": "Arquivo do cliente",
+          "tabs_label": "Secções do Serviço",
           "type": "Tipo de serviço",
           "notes": "Notas de serviço",
           "description_help": "Você pode adicionar uma descrição para este serviço. Ela será visível para o cliente em seu espaço.",
           "notes_help": "Você pode adicionar uma nota para este serviço. Ela não será visível para o cliente.",
           "title": "Folha de serviço {_name}",
           "max_renewals": "Renovações máximas",
+          "activate_requires_delivery": "Apenas um membro da equipe autorizado a fornecer os serviços pode transferir um serviço para o estado ativo.",
           "subheading": "Aqui estão as informações relacionadas ao serviço {_owner} criado em {_date}",
           "panel": {
             "title": "Painel de Gestão"
@@ -3365,7 +3400,8 @@
           "success": "O serviço foi entregue com sucesso",
           "in_queue": "A entrega do serviço já está na fila de espera",
           "reinstall": "O serviço será entregue novamente",
-          "not_pending": "O serviço não está aguardando entrega"
+          "not_pending": "O serviço não está aguardando entrega",
+          "not_delivered": "O serviço ainda não foi entregue: não pode ser reativado."
         },
         "suspend": {
           "btn": "Pendurar",

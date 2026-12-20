@@ -8,6 +8,7 @@
   "locale": "Language",
   "group": "Group",
   "username": "Username",
+  "unexpected_error": "An unexpected error occurred. The detail was recorded in the application log.",
   "create": "Create",
   "password_confirmation": "Password confirmation",
   "address": "Address",

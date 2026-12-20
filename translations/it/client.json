@@ -50,7 +50,8 @@
       "title": "Credito",
       "balance_not_enough": "Il saldo non è sufficiente per aggiungerlo alla fattura.",
       "disabled": "Il pagamento per saldo è disattivato.",
-      "exceeds_total": "L'importo del saldo utilizzato supera il totale della fattura."
+      "exceeds_total": "L'importo del saldo utilizzato supera il totale della fattura.",
+      "currency_mismatch": "Il saldo può pagare solo una fattura nella valuta del negozio."
     },
     "credit_notes": "Attività",
     "credit_note_number": "Numero di credito",
@@ -407,7 +408,10 @@
     "spam": "Spam rilevato",
     "invoice_payment_failed": "Il pagamento della tua fattura è fallito",
     "account_blocked": "Il Suo account è stato bloccato per il motivo {_reason}. La preghiamo di contattarci per maggiori informazioni.",
+    "account_blocked_without_reason": "Il tuo account è stato bloccato. Contattaci per maggiori informazioni.",
     "account_suspended": "Il Suo account è stato sospeso per il motivo {_reason}. La preghiamo di contattarci per maggiori informazioni.",
+    "account_suspended_without_reason": "Il tuo account è stato sospeso. Contattaci per maggiori informazioni.",
+    "reason_not_specified": "Non specificato",
     "service_name_updated": "Il nome del servizio è stato aggiornato",
     "service_billing_updated": "Le informazioni di fatturazione sono state aggiornate",
     "email_must_be_verified": "Il tuo indirizzo email deve essere verificato per accedere a questa pagina",

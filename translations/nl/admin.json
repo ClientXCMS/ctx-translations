@@ -215,6 +215,8 @@
     "error_grant": "U kunt alleen machtigingen verlenen die u zelf hebt.",
     "error_own_role": "U kunt uw eigen rol of een beheerderrol niet wijzigen",
     "error_higher_account": "U kunt geen account wijzigen of verwijderen waarvan de rol hoger is dan die van u.",
+    "error_delete": "Deze rol kan niet worden verwijderd.",
+    "error_delete_staffs": "Deze rol telt personeelsleden en u kunt ze de standaardrol niet toewijzen: verander eerst hun rol",
     "admin_help": "Beheerdersrollen hebben toegang tot alle systeemfuncties",
     "subheading": "Hier is de lijst met alle rollen in het systeem",
     "create": {
@@ -225,13 +227,13 @@
       "title": "Rol blad {_name}",
       "subheading": "Hier is de informatie met betrekking tot deze rol die is gemaakt op {_date}"
     },
-    "error_delete": "Deze rol kan niet worden verwijderd.",
     "error_no_permissions": "Het is niet mogelijk om een rol te verwijderen die nog toestemmingen heeft."
   },
   "history": {
     "title": "Systeem geschiedenis",
     "subheading": "Hier is de geschiedenis van de systeemfoutmeldingen",
     "file": "Bestand {_file}",
+    "files": "Dagbladen bestanden",
     "description": "Bekijk systeemlogboeken om fouten te diagnosticeren, recente gebeurtenissen te analyseren en kritieke acties die op de instantie zijn uitgevoerd, in detail bij te houden.",
     "bigfile": "Dit bestand is te groot om weer te geven (max {_size})"
   },
@@ -507,6 +509,8 @@
     "invoice_number": "Factuurnummer",
     "deliveredsuccess": "Het product is succesvol afgeleverd",
     "deliveryqueued": "De levering van het product is succesvol in de wachtrij geplaatst",
+    "not_deliverable": "Alleen een artikel van een betaalde factuur, niet geleverd, niet geannuleerd of niet terugbetaald, kan worden geleverd",
+    "not_delivered": "Het artikel is niet geleverd: zijn type wordt niet ondersteund door enige uitbreiding, of een andere levering is al gaande",
     "notified": "De klant is op de hoogte gebracht",
     "regenerate_pdf": "PDF regenereren",
     "notify": "De klant op de hoogte stellen",
@@ -757,7 +761,8 @@
           "register_toslink": "Link van de algemene gebruiksvoorwaarden bij inschrijving",
           "register_toslink_help": "Indien geïntroduceerd, wordt een verplicht selectievakje met deze link weergegeven op het inschrijvingsformulier.",
           "allow_registration": "Registratie toestaan",
-          "auto_confirm_registration": "Automatische bevestiging van registratie",
+          "allow_api_registration": "Registratie via de client-API toestaan",
+          "allow_api_registration_help": "Geen effect zolang de client-API is uitgeschakeld in de API-instellingen.",
           "allow_reset_password": "Wachtwoord opnieuw instellen toestaan",
           "allow_plus_in_email": "Het teken \"+\" toestaan in e-mailadressen",
           "force_login_client": "Forceer de verbinding om toegang te krijgen tot het klantengedeelte",
@@ -823,6 +828,8 @@
     "empty": "Geen vlekken in deze staat.",
     "unknown_job": "Onbekende taak",
     "confirm_action": "Bevestigt u deze actie? Een gedwongen herstart kan een dubbele uitvoering veroorzaken.",
+    "select_all": "Selecteer alle weergegeven taken",
+    "select_job": "Selecteer de taak {_id}",
     "statuses": {
       "waiting": "In de wacht",
       "delayed": "Verschoven",
@@ -872,14 +879,17 @@
     "add": "Metagegevens toevoegen",
     "editwarning": "Wees voorzichtig, het wijzigen of verwijderen van metadata kan gevolgen hebben voor het systeem. Wees alsjeblieft zeker van wat je doet.",
     "updated": "De metadata is bijgewerkt.",
-    "model_not_found": "Het element is niet te vinden."
+    "model_not_found": "Het element is niet te vinden.",
+    "invalid_key": "Een nieuwe sleutel mag alleen kleine letters zonder accent, cijfers en het teken _ bevatten."
   },
   "flash": {
     "created": "Succesvol aangemaakt item.",
     "deleted": "Item succesvol verwijderd.",
     "updated": "De informatie is met succes bijgewerkt.",
     "updated_elements": "De {_counts} items zijn bijgewerkt.",
-    "no_items_selected": "Geen items geselecteerd"
+    "no_items_selected": "Geen items geselecteerd",
+    "mass_action_failed": "Element nr. {_id} ongewijzigd: {_message}",
+    "mass_action_unknown_reason": "Motief niet bekendgemaakt"
   },
   "create": "Scheppen",
   "blanktochange": "Laat leeg zodat u niet verandert",

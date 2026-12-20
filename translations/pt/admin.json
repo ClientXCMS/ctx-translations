@@ -215,6 +215,8 @@
     "error_grant": "Você só pode conceder permissões que você mesmo possui.",
     "error_own_role": "Você não pode alterar seu próprio papel ou um papel de administrador",
     "error_higher_account": "Você não pode alterar ou excluir uma conta cujo papel é superior ao seu.",
+    "error_delete": "Não é possível remover esse papel.",
+    "error_delete_staffs": "Este papel tem membros do pessoal e você não pode atribuir o papel padrão a eles: primeiro mude o papel deles",
     "admin_help": "As funções de administrador têm acesso a todos os recursos do sistema",
     "subheading": "Aqui está a lista de todas as funções no sistema",
     "create": {
@@ -225,13 +227,13 @@
       "title": "Planilha de funções {_name}",
       "subheading": "Aqui estão as informações relacionadas a essa função criada em {_date}"
     },
-    "error_delete": "Não é possível remover esse papel.",
     "error_no_permissions": "Não é possível remover um papel que ainda tenha permissões."
   },
   "history": {
     "title": "Histórico",
     "subheading": "Aqui está o histórico das mensagens de erro do sistema",
     "file": "Arquivo {_file}",
+    "files": "Arquivos Diários",
     "description": "Recupere mensagens de log do sistema para depuração do sistema.",
     "bigfile": "Este arquivo é muito grande para ser exibido (máx. {_size})"
   },
@@ -507,6 +509,8 @@
     "invoice_number": "Número da fatura",
     "deliveredsuccess": "O produto foi entregue com sucesso",
     "deliveryqueued": "A entrega do produto foi colocada na fila de espera com sucesso",
+    "not_deliverable": "Apenas um item de uma fatura paga, não entregue, cancelado ou reembolsado, pode ser entregue",
+    "not_delivered": "O item não foi entregue: seu tipo não é suportado por qualquer extensão, ou outra entrega já está em andamento",
     "notified": "O cliente foi notificado",
     "regenerate_pdf": "Regenerar PDF",
     "notify": "Notifique o cliente",
@@ -757,7 +761,8 @@
           "register_toslink": "Link das Condições Gerais de Utilização para inscrição",
           "register_toslink_help": "Se informado, uma caixa de seleção obrigatória com este link será exibida no formulário de inscrição.",
           "allow_registration": "Permitir registro",
-          "auto_confirm_registration": "Confirmação automática de registro",
+          "allow_api_registration": "Permitir o registo pela API do cliente",
+          "allow_api_registration_help": "Sem efeito enquanto a API cliente estiver desativada nas configurações da API.",
           "allow_reset_password": "Permitir redefinição de senha",
           "allow_plus_in_email": "Permitir o sinal \"+\" nos emails",
           "force_login_client": "Forçar a conexão para acessar a área do cliente",
@@ -823,6 +828,8 @@
     "empty": "Sem manchas nesta condição.",
     "unknown_job": "Tarefa desconhecida",
     "confirm_action": "Você confirma esta ação? Uma reinicialização forçada pode causar uma execução dupla.",
+    "select_all": "Selecione todas as tarefas apresentadas",
+    "select_job": "Selecionar a tarefa {_id}",
     "statuses": {
       "waiting": "Em espera",
       "delayed": "Adiado",
@@ -872,14 +879,17 @@
     "add": "Adicionar metadados",
     "editwarning": "Tenha cuidado, modificar ou excluir metadados pode ter consequências no sistema. Por favor, tenha certeza do que você está fazendo.",
     "updated": "Os metadados foram atualizados com êxito.",
-    "model_not_found": "O elemento não é encontrado."
+    "model_not_found": "O elemento não é encontrado.",
+    "invalid_key": "Uma nova chave pode conter apenas letras minúsculas sem acento, números e _."
   },
   "flash": {
     "created": "Item criado com sucesso.",
     "deleted": "Item excluído com sucesso.",
     "updated": "As informações foram atualizadas com sucesso.",
     "updated_elements": "Os itens {_counts} foram atualizados com êxito.",
-    "no_items_selected": "Nenhum item selecionado"
+    "no_items_selected": "Nenhum item selecionado",
+    "mass_action_failed": "Elemento no {_id} não modificado: {_message}",
+    "mass_action_unknown_reason": "Motivo não comunicado"
   },
   "create": "Criar",
   "blanktochange": "Deixe em branco para não mudar",

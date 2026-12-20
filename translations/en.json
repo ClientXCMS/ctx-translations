@@ -278,6 +278,8 @@
       "error_grant": "You can only grant permissions that you own.",
       "error_own_role": "You cannot change your own role or an administrator role.",
       "error_higher_account": "You cannot change or delete an account with a role that is superior to yours.",
+      "error_delete": "This role cannot be removed.",
+      "error_delete_staffs": "This role includes staff members and you can’t assign them the default role: change their role first",
       "admin_help": "Administrator roles have access to all system features",
       "subheading": "Here is the list of all the roles in the system",
       "create": {
@@ -288,13 +290,13 @@
         "title": "Role sheet {_name}",
         "subheading": "Here is the information related to this role created on {_date}"
       },
-      "error_delete": "This role cannot be removed.",
       "error_no_permissions": "It is not possible to delete a role with permissions."
     },
     "history": {
       "title": "History",
       "subheading": "Here is the history of the system error messages",
       "file": "File {_file}",
+      "files": "Archive of journals",
       "description": "Retrieve system log messages for system debugging.",
       "bigfile": "This file is too large to display (max {_size})"
     },
@@ -570,6 +572,8 @@
       "invoice_number": "Invoice number",
       "deliveredsuccess": "The product was successfully delivered",
       "deliveryqueued": "Product delivery has been queued successfully",
+      "not_deliverable": "Only an item of a paid invoice, not delivered, not cancelled or refunded, can be delivered.",
+      "not_delivered": "The item has not been delivered: its type is not supported by any extension, or another delivery is already underway",
       "notified": "The customer has been notified",
       "regenerate_pdf": "Regenerate PDF",
       "notify": "Notify the customer",
@@ -820,7 +824,8 @@
             "register_toslink": "Link to the general conditions of use for registration",
             "register_toslink_help": "If informed, a mandatory check box with this link will appear on the registration form.",
             "allow_registration": "Allow registration",
-            "auto_confirm_registration": "Automatic confirmation of registration",
+            "allow_api_registration": "Enable registration by client API",
+            "allow_api_registration_help": "No effect as long as the client API is disabled in the API settings.",
             "allow_reset_password": "Allow password reset",
             "allow_plus_in_email": "Allow the \"+\" sign in emails",
             "force_login_client": "Force the connection to access the customer area",
@@ -886,6 +891,8 @@
       "empty": "No stains in this condition.",
       "unknown_job": "Unknown task",
       "confirm_action": "Do you confirm this action? A forced restart can cause a double execution.",
+      "select_all": "Select all tasks displayed",
+      "select_job": "Select the task {_id}",
       "statuses": {
         "waiting": "On hold",
         "delayed": "Deferred",
@@ -935,14 +942,17 @@
       "add": "Add metadata",
       "editwarning": "Be careful, modifying or deleting metadata can have consequences on the system. Please be sure of what you are doing.",
       "updated": "Metadatas was successfully updated.",
-      "model_not_found": "The element is not found."
+      "model_not_found": "The element is not found.",
+      "invalid_key": "A new key can only contain tiny letters without accent, numbers and the _ character."
     },
     "flash": {
       "created": "Successfully created item.",
       "deleted": "Item deleted successfully.",
       "updated": "The information has been successfully updated.",
       "updated_elements": "The {_counts} items have been updated successfully.",
-      "no_items_selected": "No items selected"
+      "no_items_selected": "No items selected",
+      "mass_action_failed": "Element No. {_id} unchanged: {_message}",
+      "mass_action_unknown_reason": "Motive not disclosed"
     },
     "create": "Create",
     "blanktochange": "Leave blank so you don't change",
@@ -1032,7 +1042,16 @@
       "success_need_validation": "You must validate it by clicking on the link you received by email.",
       "success_validation_done": "Your account has been successfully verified.",
       "error_banned_email": "Your email address is banned. Please contact support.",
-      "error_registration_disabled": "Registration is disabled at this time."
+      "error_registration_disabled": "Registration is disabled at this time.",
+      "error_api_registration_disabled": "Registration via the API is disabled: create your account from the site.",
+      "success_check_email": "If this address can be used, a confirmation link has just been sent. Click on it to create your account.",
+      "confirm_title": "Confirm the creation of your account",
+      "confirm_description": "Your address is verified by this link. Click on the button to create your account, then log in with the password chosen at registration.",
+      "confirm_btn": "Create my account",
+      "confirm_invalid": "This confirmation link is not valid or has expired.",
+      "confirm_done": "Your address is confirmed and your account is created.",
+      "confirm_already": "This registration has already been confirmed, you can sign in.",
+      "confirm_email_taken": "An account already exists with this address. Log in, or use “Password forgotten” on the login page."
     },
     "forgot": {
       "btn": "Send the reset link",
@@ -1210,7 +1229,8 @@
         "title": "Credit",
         "balance_not_enough": "The balance is not enough to add it to the invoice.",
         "disabled": "Payment by balance is deactivated.",
-        "exceeds_total": "The amount of the balance used exceeds the total invoice."
+        "exceeds_total": "The amount of the balance used exceeds the total invoice.",
+        "currency_mismatch": "The balance can only pay one invoice in the currency of the store."
       },
       "credit_notes": "Assets",
       "credit_note_number": "Credit number",
@@ -1566,7 +1586,10 @@
       "spam": "Spam detected",
       "invoice_payment_failed": "The payment of your invoice has failed.",
       "account_blocked": "Your account has been blocked for the following reason: {_reason}",
+      "account_blocked_without_reason": "Your account has been blocked, please contact us for more information.",
       "account_suspended": "Your account has been suspended for the following reason: {_reason}",
+      "account_suspended_without_reason": "Your account has been suspended, please contact us for more information.",
+      "reason_not_specified": "Not specified",
       "service_name_updated": "The name of the service has been updated",
       "service_billing_updated": "Billing information has been updated",
       "email_must_be_verified": "Your email address must be verified to access this page",
@@ -1590,6 +1613,7 @@
   },
   "lang.fr.coupon": {
     "not_found": "Coupon not found",
+    "invalid_or_not_applicable": "This discount code is invalid or does not apply to your cart. Check the code and its terms of use.",
     "coupon_not_started": "The coupon has not started yet",
     "coupon_expired": "Coupon has expired",
     "coupon_not_applicable": "This coupon is not applicable to your cart.",
@@ -1961,6 +1985,7 @@
     "locale": "Language",
     "group": "Group",
     "username": "Username",
+    "unexpected_error": "An unexpected error occurred. The detail was recorded in the application log.",
     "create": "Create",
     "password_confirmation": "Password confirmation",
     "address": "Address",
@@ -2192,7 +2217,9 @@
       "ticket_closed_by": "Closed by {_name}",
       "ticket_auto_close": "The ticket was automatically closed after {_days} days.",
       "ticket_closed": "The ticket has been closed",
+      "ticket_already_closed": "This ticket is already closed.",
       "ticket_reopened": "The ticket has been reopened",
+      "ticket_not_closed": "This ticket is already open: there is nothing to reopen.",
       "ticket_replied": "Your reply has been sent",
       "message_updated": "The message has been updated",
       "ticket_message_deleted": "The message has been deleted",
@@ -2587,6 +2614,7 @@
     "send_email_messages": "Send emails",
     "dashboard_last_login": "Last login to the customer area",
     "show_logs": "View History",
+    "manage_queues": "Restart, release and remove tasks from rows",
     "show_customers": "View customers",
     "manage_customers": "Manage customers",
     "manage_staff": "Manage staff",
@@ -2789,6 +2817,8 @@
         "twitter_handle_help": "@username"
       },
       "social_section": "Social Media / Open Graph",
+      "scripts_reserved": "Scripts added to the site pages are reserved for administrator roles.",
+      "scripts_refused": "The page was not saved: it contained scripts, reserved for administrator roles.",
       "success": "The SEO settings have been saved successfully."
     },
     "primary": {
@@ -3235,6 +3265,7 @@
         "port": "Port",
         "type": "Server Type",
         "credentials_required": "To change the address or host name of that server, enter the ID and password again: those saved are never sent to another destination.",
+        "target_not_allowed": "This address cannot be tested: the machine itself, local link and reserved addresses are rejected.",
         "show": {
           "title": "Server Sheet {_name}",
           "subheading": "Here is the information related to this server created on {_date}"
@@ -3316,16 +3347,20 @@
           "choose": "Choose an existing server",
           "import": "Import a service",
           "new": "Create a new service",
-          "created": "The service has been successfully created"
+          "tabs_label": "Form of Creation of the Service",
+          "created": "The service has been successfully created",
+          "created_pending": "The service has been created. It remains in waiting until it is delivered by a member of the team authorized to deliver the services."
         },
         "show": {
           "customerbtn": "Customer file",
+          "tabs_label": "Sections of Service",
           "type": "Type of service",
           "notes": "Service Notes",
           "description_help": "You can add a description for this service. It will be visible to the client in their space.",
           "notes_help": "You can add a note for this service. It will not be visible to the client.",
           "title": "Service sheet {_name}",
           "max_renewals": "Maximum renewals",
+          "activate_requires_delivery": "Only a member of the team authorized to deliver the services can pass a service to the active state.",
           "subheading": "Here is the information related to the {_owner} service created on {_date}",
           "panel": {
             "title": "Management Panel"
@@ -3364,7 +3399,8 @@
           "success": "The service was successfully delivered",
           "in_queue": "Service delivery is already in the queue",
           "reinstall": "The service will be delivered again",
-          "not_pending": "The service is not waiting for delivery"
+          "not_pending": "The service is not waiting for delivery",
+          "not_delivered": "The service has not yet been delivered: it cannot be reactivated."
         },
         "suspend": {
           "btn": "Suspend",

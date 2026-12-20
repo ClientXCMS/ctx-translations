@@ -8,6 +8,7 @@
   "locale": "Lengua",
   "group": "Grupo",
   "username": "Nombre de usuario",
+  "unexpected_error": "Se produjo un error inesperado. El detalle se guardó en el diario de la aplicación.",
   "create": "Crear",
   "password_confirmation": "Confirmación de contraseña",
   "address": "Dirección",
