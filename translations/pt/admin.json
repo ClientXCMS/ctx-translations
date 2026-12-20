@@ -836,7 +836,6 @@
     }
   },
   "license": {
-    "click_to_activate": "Clique aqui para ativar sua licença",
     "title": "Licença",
     "subheading": "Valide sua licença para ativar seu produto",
     "subheading2": "Gerencie sua licença e informações relacionadas ou atualize seus módulos disponíveis.",
@@ -870,7 +869,8 @@
     "subheading": "Gerenciamento de metadados",
     "add": "Adicionar metadados",
     "editwarning": "Tenha cuidado, modificar ou excluir metadados pode ter consequências no sistema. Por favor, tenha certeza do que você está fazendo.",
-    "updated": "Os metadados foram atualizados com êxito."
+    "updated": "Os metadados foram atualizados com êxito.",
+    "model_not_found": "O elemento não é encontrado."
   },
   "flash": {
     "created": "Item criado com sucesso.",

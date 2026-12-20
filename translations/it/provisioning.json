@@ -232,6 +232,8 @@
         "catalog": "Importa da un registrar",
         "registrar": "Cancelliere",
         "unsupported": "Funzionalità non supportata",
+        "sandbox": "Sandbox di",
+        "production": "Produzione",
         "load": "Carica catalogo",
         "worker_help": "Il catalogo viene caricato dalla coda delle attività. Un lavoratore deve essere attivo se la coda è asincrona.",
         "catalog_help": "Seleziona le estensioni, quindi calcola i prezzi di vendita. Vengono importate solo le durate crittografate dal registrar, senza estrapolazione di prezzi o domini premium.",

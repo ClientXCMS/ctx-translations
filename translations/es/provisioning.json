@@ -232,6 +232,8 @@
         "catalog": "Importar desde un registrador",
         "registrar": "Registrador",
         "unsupported": "Característica no compatible",
+        "sandbox": "La sandbox",
+        "production": "Producción",
         "load": "Cargar catálogo",
         "worker_help": "El catálogo lo carga la cola de tareas. Un trabajador debe estar activo si su cola es asincrónica.",
         "catalog_help": "Seleccione extensiones y luego calcule los precios de venta. Sólo se importan las duraciones cifradas por el registrador, sin extrapolación de precios ni dominios premium.",

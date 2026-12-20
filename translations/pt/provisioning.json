@@ -232,6 +232,8 @@
         "catalog": "Importar de um registrador",
         "registrar": "Registrador",
         "unsupported": "Recurso não compatível",
+        "sandbox": "Sandbox em",
+        "production": "Produção",
         "load": "Carregar catálogo",
         "worker_help": "O catálogo é carregado pela fila de tarefas. Um trabalhador deverá estar ativo se sua fila for assíncrona.",
         "catalog_help": "Selecione extensões e calcule os preços de venda. Somente são importadas as durações criptografadas pelo registrador, sem extrapolação de preços ou domínios premium.",

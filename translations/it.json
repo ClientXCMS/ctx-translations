@@ -899,7 +899,6 @@
       }
     },
     "license": {
-      "click_to_activate": "Clicca qui per attivare la tua licenza",
       "title": "Licenza",
       "subheading": "Convalida la licenza per attivare il prodotto",
       "subheading2": "Gestisci la tua licenza e le informazioni correlate o aggiorna i moduli disponibili.",
@@ -933,7 +932,8 @@
       "subheading": "Gestione dei metadati",
       "add": "Aggiungere metadati",
       "editwarning": "Attenzione, la modifica o l'eliminazione dei metadati può avere conseguenze sul sistema. Per favore, sii sicuro di quello che stai facendo.",
-      "updated": "I metadati sono stati aggiornati correttamente."
+      "updated": "I metadati sono stati aggiornati correttamente.",
+      "model_not_found": "L’elemento non è trovato."
     },
     "flash": {
       "created": "Elemento creato correttamente.",
@@ -3158,6 +3158,8 @@
           "catalog": "Importa da un registrar",
           "registrar": "Cancelliere",
           "unsupported": "Funzionalità non supportata",
+          "sandbox": "Sandbox di",
+          "production": "Produzione",
           "load": "Carica catalogo",
           "worker_help": "Il catalogo viene caricato dalla coda delle attività. Un lavoratore deve essere attivo se la coda è asincrona.",
           "catalog_help": "Seleziona le estensioni, quindi calcola i prezzi di vendita. Vengono importate solo le durate crittografate dal registrar, senza estrapolazione di prezzi o domini premium.",

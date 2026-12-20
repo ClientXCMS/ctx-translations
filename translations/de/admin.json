@@ -836,7 +836,6 @@
     }
   },
   "license": {
-    "click_to_activate": "Klicken Sie hier, um Ihre Lizenz zu aktivieren",
     "title": "Lizenz",
     "subheading": "Bitte validieren Sie Ihre Lizenz, um Ihr Produkt zu aktivieren",
     "subheading2": "Verwalten Sie Ihre Lizenz und die zugehörigen Informationen oder aktualisieren Sie Ihre verfügbaren Module.",
@@ -870,7 +869,8 @@
     "subheading": "Metadaten-Verwaltung",
     "add": "Hinzufügen von Metadaten",
     "editwarning": "Seien Sie vorsichtig, das Ändern oder Löschen von Metadaten kann Folgen für das System haben. Bitte seien Sie sich sicher, was Sie tun.",
-    "updated": "Die Metadaten wurden erfolgreich aktualisiert."
+    "updated": "Die Metadaten wurden erfolgreich aktualisiert.",
+    "model_not_found": "Das Element ist nicht zu finden."
   },
   "flash": {
     "created": "Element erfolgreich erstellt.",

@@ -899,7 +899,6 @@
       }
     },
     "license": {
-      "click_to_activate": "Click here to activate your license",
       "title": "License",
       "subheading": "Please validate your license to activate your product",
       "subheading2": "Manage your license and related information or update your available modules.",
@@ -933,7 +932,8 @@
       "subheading": "Metadata Management",
       "add": "Add metadata",
       "editwarning": "Be careful, modifying or deleting metadata can have consequences on the system. Please be sure of what you are doing.",
-      "updated": "Metadatas was successfully updated."
+      "updated": "Metadatas was successfully updated.",
+      "model_not_found": "The element is not found."
     },
     "flash": {
       "created": "Successfully created item.",
@@ -3157,6 +3157,8 @@
           "catalog": "Import from a registrar",
           "registrar": "Registrar",
           "unsupported": "Unsupported feature",
+          "sandbox": "The Sandbox",
+          "production": "Production of",
           "load": "Load catalog",
           "worker_help": "The catalog is loaded by the task queue. A worker must be active if your queue is asynchronous.",
           "catalog_help": "Select extensions, then calculate sales prices. Only the durations encrypted by the registrar are imported, without extrapolation of prices or premium domains.",

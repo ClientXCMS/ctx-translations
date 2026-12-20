@@ -836,7 +836,6 @@
     }
   },
   "license": {
-    "click_to_activate": "Klik hier om uw licentie te activeren of opnieuw te activeren",
     "title": "Licentie",
     "subheading": "Valideer uw licentie om uw product te activeren",
     "subheading2": "Werk uw ClientXCMS-licentiegegevens en beschikbare add-ons bij.",
@@ -870,7 +869,8 @@
     "subheading": "Beheer van metagegevens",
     "add": "Metagegevens toevoegen",
     "editwarning": "Wees voorzichtig, het wijzigen of verwijderen van metadata kan gevolgen hebben voor het systeem. Wees alsjeblieft zeker van wat je doet.",
-    "updated": "De metadata is bijgewerkt."
+    "updated": "De metadata is bijgewerkt.",
+    "model_not_found": "Het element is niet te vinden."
   },
   "flash": {
     "created": "Succesvol aangemaakt item.",

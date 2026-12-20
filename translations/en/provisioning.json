@@ -232,6 +232,8 @@
         "catalog": "Import from a registrar",
         "registrar": "Registrar",
         "unsupported": "Unsupported feature",
+        "sandbox": "The Sandbox",
+        "production": "Production of",
         "load": "Load catalog",
         "worker_help": "The catalog is loaded by the task queue. A worker must be active if your queue is asynchronous.",
         "catalog_help": "Select extensions, then calculate sales prices. Only the durations encrypted by the registrar are imported, without extrapolation of prices or premium domains.",

@@ -376,6 +376,7 @@
       "details": "Detalles de la invitación",
       "expires_at": "Expira el",
       "owner": "propietario",
+      "permissions": "Permisiones",
       "scope": "Perímetro",
       "scope_all_services": "Todos los servicios",
       "scope_none": "Ningún servicio específico",

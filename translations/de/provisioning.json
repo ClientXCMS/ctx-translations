@@ -232,6 +232,8 @@
         "catalog": "Import von einem Registrar",
         "registrar": "Registrator",
         "unsupported": "Nicht unterstützte Funktion",
+        "sandbox": "Sandbox",
+        "production": "Produktion",
         "load": "Katalog laden",
         "worker_help": "Der Katalog wird von der Aufgabenwarteschlange geladen. Wenn Ihre Warteschlange asynchron ist, muss ein Worker aktiv sein.",
         "catalog_help": "Wählen Sie Erweiterungen aus und berechnen Sie dann die Verkaufspreise. Es werden nur die vom Registrar verschlüsselten Laufzeiten importiert, ohne Hochrechnung von Preisen oder Premium-Domains.",

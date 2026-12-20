@@ -899,7 +899,6 @@
       }
     },
     "license": {
-      "click_to_activate": "Klik hier om uw licentie te activeren of opnieuw te activeren",
       "title": "Licentie",
       "subheading": "Valideer uw licentie om uw product te activeren",
       "subheading2": "Werk uw ClientXCMS-licentiegegevens en beschikbare add-ons bij.",
@@ -933,7 +932,8 @@
       "subheading": "Beheer van metagegevens",
       "add": "Metagegevens toevoegen",
       "editwarning": "Wees voorzichtig, het wijzigen of verwijderen van metadata kan gevolgen hebben voor het systeem. Wees alsjeblieft zeker van wat je doet.",
-      "updated": "De metadata is bijgewerkt."
+      "updated": "De metadata is bijgewerkt.",
+      "model_not_found": "Het element is niet te vinden."
     },
     "flash": {
       "created": "Succesvol aangemaakt item.",
@@ -3158,6 +3158,8 @@
           "catalog": "Importeren vanuit een registrar",
           "registrar": "Registrar",
           "unsupported": "Niet-ondersteunde functie",
+          "sandbox": "De sandbox",
+          "production": "Productie",
           "load": "Catalogus laden",
           "worker_help": "De catalogus wordt geladen door de takenwachtrij. Er moet een werker actief zijn als uw wachtrij asynchroon is.",
           "catalog_help": "Selecteer extensies en bereken vervolgens de verkoopprijzen. Alleen de door de registrar gecodeerde looptijden worden geïmporteerd, zonder extrapolatie van prijzen of premiumdomeinen.",
