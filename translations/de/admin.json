@@ -734,6 +734,8 @@
           "password_security_level": "Sicherheitsniveau der Passwörter",
           "password_security_level_help": "Diese Richtlinie gilt für CLIENTXCMS-Konten und Kennwörter für virtuelle Maschinen.",
           "gdpr_purge_inactive_days": "Anzahl der Tage, bevor inaktive Clients gelöscht werden",
+          "register_toslink": "Link zu den Allgemeinen Nutzungsbedingungen zur Registrierung",
+          "register_toslink_help": "Wenn eingegeben, wird ein obligatorisches Kontrollkästchen mit diesem Link im Registrierungsformular angezeigt.",
           "allow_registration": "Registrierung zulassen",
           "auto_confirm_registration": "Automatische Bestätigung der Anmeldung",
           "allow_reset_password": "Zurücksetzen des Kennworts zulassen",
