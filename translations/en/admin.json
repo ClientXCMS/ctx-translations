@@ -734,6 +734,8 @@
           "password_security_level": "Security Level of Passwords",
           "password_security_level_help": "This policy applies to CLIENTXCMS accounts and virtual machine passwords.",
           "gdpr_purge_inactive_days": "Number of days before deleting inactive clients",
+          "register_toslink": "Link to the general conditions of use for registration",
+          "register_toslink_help": "If informed, a mandatory check box with this link will appear on the registration form.",
           "allow_registration": "Allow registration",
           "auto_confirm_registration": "Automatic confirmation of registration",
           "allow_reset_password": "Allow password reset",
