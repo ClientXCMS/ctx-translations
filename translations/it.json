@@ -2476,6 +2476,14 @@
       "detecteddomain": "Dominio rilevato: {_domain}. Assicurati che il dominio corrisponda esattamente a quello della tua licenza (compreso il subdominio se applicabile).",
       "eula": "Consultando questa pagina, l'utente accetta i termini della licenza CLIENTXCMS disponibile su clientxcms.com/eula."
     },
+    "setup_secret": {
+      "label": "Codice di messa in servizio",
+      "help": "Per visualizzarlo, eseguire « php artisan clientxcms {_install} -secret» nella cartella CLIENTXCMS sul tuo server.",
+      "invalid": "Questo codice di installazione è errato.",
+      "command": "Codice di installazione da inserire sulla prima pagina dell'installazione:",
+      "already_installed": "CLIENTXCMS è già installato: non è necessario alcun codice di avvio.",
+      "unreadable": "Non è stato possibile creare o leggere il codice di installazione: verificare che sia il server Web che l'utente della console possano leggere e scrivere nella cartella Storage di CLIENTXCMS."
+    },
     "register": {
       "title": "iscrizione",
       "btn": "Creare il conto",

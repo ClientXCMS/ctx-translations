@@ -14,6 +14,14 @@
     "detecteddomain": "Detected domain: {_domain}. Make sure that the domain exactly matches that of your license (including the subdomain if applicable).",
     "eula": "By viewing this page, you accept the terms of the CLIENTXCMS license available at clientxcms.com/eula."
   },
+  "setup_secret": {
+    "label": "Code of Service",
+    "help": "To view it, run “PHP clientxcms {_install} -secret” in the CLIENTXCMS folder on your server.",
+    "invalid": "This service code is incorrect.",
+    "command": "Code to be entered on the first page of the installation:",
+    "already_installed": "CLIENTXCMS is already installed: no commissioning code is required.",
+    "unreadable": "The implementation code could not be created or read: Make sure that both the web server and the user of the console can read and write in the CLIENTXCMS storage folder."
+  },
   "register": {
     "title": "Registration is",
     "btn": "Create the account",
