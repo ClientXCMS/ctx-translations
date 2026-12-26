@@ -68,6 +68,7 @@
     "staff": "Persoonlijk",
     "ticket_closed_reply": "Het is onmogelijk om een gesloten ticket te beantwoorden.",
     "ticket_created": "Uw ticket is gemaakt.",
+    "ticket_reply_too_soon": "Je hebt net een bericht verzonden. Wacht een paar seconden voordat je een ander bericht verzendt.",
     "ticket_message_cannot_edit": "Deze boodschap kan niet worden gewijzigd."
   },
   "admin": {

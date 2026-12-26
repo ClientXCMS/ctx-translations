@@ -11,10 +11,23 @@
       "success": "Die Abrechnungseinstellungen wurden erfolgreich gespeichert.",
       "webhookoncheckout": "Webhook an der Kasse",
       "tax": "Verwaltung der Mehrwertsteuer",
+      "vat_rates": {
+        "country": "Land (Zwei Buchstaben Code)",
+        "rate": "Die Rate (in Prozent)",
+        "from": "Datum der Wirkung",
+        "source": "Quelle",
+        "unlisted": "Anzahl der anderen Länder (in %)",
+        "unlisted_help": "Gilt für Kunden aus Ländern, die nicht auf der Tarifliste stehen, z. B. außerhalb der Europäischen Union. Geben Sie 0 ein, um diesen Kunden keine Mehrwertsteuer zu erheben.",
+        "in_force": "Aktuelle Rate nach Land",
+        "corrections": "Korrigieren oder Hinzufügen einer Rate",
+        "corrections_help": "Für das gleiche Land gilt der zuletzt gültige Zinssatz ab dem angegebenen Tag. Leere eine Zeile, um sie zu entfernen. Registriere, um neue Zeilen zu erhalten. Bereits erstellte Rechnungen behalten ihren Zinssatz.",
+        "field_of_line": "{_field}, Linie {_line}"
+      },
       "fields": {
         "store_vat_enabled": "Mehrwertsteuer aktivieren",
         "customermustbeconfirmed": "Der Kunde muss für die Bestellung bestätigt werden",
         "toslink": "Link zu den Allgemeinen Verkaufsbedingungen",
+        "toslink_other": "Der Link zu den allgemeinen Nutzungsbedingungen, der bei der Registrierung angezeigt wird, ist auf der Seite geregelt:",
         "invoice_prefix": "Präfix Rechnung",
         "billing_mode": "Abrechnungsmethode",
         "billing_modes": {
@@ -30,9 +43,10 @@
           "delete": "Löschen",
           "cancel": "Abbrechen"
         },
-        "vat_default_country": "Standardland für die Mehrwertsteuer",
+        "store_fixed_vat_rate": "Fixierter Mehrwertsteuersatz (in %)",
         "rates": {
           "title": "Mehrwertsteuersatz",
+          "help": "Die Regeln gelten in dieser Reihenfolge: der eigene Zinssatz des Kunden (Metadaten vat_percent), seine Befreiung (Metadaten vat_disabled), der feste Zinssatz und dann der Zinssatz seines Landes.",
           "vat_rate_by_country": "Mehrwertsteuersatz nach Land des Kunden",
           "vat_rate_fixed": "Fester Mehrwertsteuersatz",
           "vat_rate_by_company_country": "Mehrwertsteuersatz des Landes des bezahlenden Unternehmens (außer dem Land des Kunden)"

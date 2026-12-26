@@ -87,9 +87,11 @@
     "extension_version_not_compatible": "A versão da extensão {_extension} ({_current}) não é compatível com a versão necessária ({_version}).",
     "cache_cleared": "O cache foi limpo com êxito.",
     "enabled": "A extensão foi ativada com sucesso.",
+    "enabled_database_failed": "A extensão está habilitada, mas suas migrações ou dados básicos não conseguiram ser aplicados. Consulte os logs, recarregue a página e, em seguida, desative e reative a extensão.",
     "disabled": "A extensão foi desativada com sucesso.",
     "updated": "A extensão foi atualizada com sucesso.",
     "update_failed": "A instalação ou atualização da extensão falhou.",
+    "updated_database_failed": "A extensão foi atualizada, mas as migrações ou os dados básicos não conseguiram ser aplicados. Consulte os logs e, em seguida, reinicie a atualização.",
     "uninstalled": "A extensão foi desinstalada com sucesso.",
     "uninstall_must_disable_first": "A extensão deve ser desativada antes de ser desinstalada.",
     "uninstall_failed": "A desinstalação falhou."

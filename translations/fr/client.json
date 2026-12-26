@@ -18,6 +18,7 @@
         "details": "Détails de la facture",
         "index": "Mes factures",
         "paymethod": "Moyen de paiement",
+        "paymethod_other": "Autre moyen de paiement",
         "index_description": "Vous trouverez ci-dessous la liste de vos factures.",
         "identifier": "Identifiant de la facture",
         "filters": {
@@ -43,11 +44,14 @@
             "setting_fielddescription": "Informations bancaires à afficher sur la facture",
             "flash": "Veuillez effectuer le paiement sur le compte bancaire indiqué sur la facture. Votre commande sera traitée une fois le paiement reçu."
         },
+        "amount_due": "Reste à payer",
         "balance": {
             "success": "Le solde a été utilisé pour payer la facture.",
             "balance_addition": "Ajout de solde à la facture",
             "balance_addition_description": "Ajout de {_amount} déduite de la facture.",
             "title": "Crédit",
+            "returned": "l’annulation de la facture {_number}",
+            "taken_back": "la reprise du crédit de la facture {_number}",
             "balance_not_enough": "Le solde n'est pas suffisant pour l'ajouter à la facture.",
             "disabled": "Le paiement par solde est désactivé.",
             "exceeds_total": "Le montant du solde utilisé dépasse le total de la facture.",
@@ -100,6 +104,7 @@
         "show": "Détails du service",
         "upgradeservice": "Améliorer le service",
         "renewbtn": "Renouveler le service",
+        "price_unavailable": "Prix non disponible",
         "managebtn": "Gérer le service",
         "manageoptions": "Options du service",
         "expire_date": "Date d'expiration",
@@ -306,6 +311,16 @@
             "already_enabled": "La double authentification est déjà activée.",
             "not_enabled": "La double authentification n'est pas activée."
         },
+        "api_accesses": {
+            "title": "Accès par l'API",
+            "description": "Les applications connectées à votre compte. Révoquez un accès que vous n'utilisez plus : l'application devra se reconnecter.",
+            "connection": "Connexion par l'API",
+            "created": "Création :",
+            "last_used": "Dernière utilisation :",
+            "expires": "Fin :",
+            "revoke": "Révoquer",
+            "revoked": "L'accès a été révoqué."
+        },
         "changepassword": "Votre mot de passe a été modifié avec succès.",
         "security_question_removed": "La question de sécurité a été supprimée."
     },
@@ -394,8 +409,8 @@
         "service_suspended": "Le service est suspendu",
         "power_success": "L'action a été effectuée avec succès",
         "power_error": "Une erreur est survenue lors de l'exécution de l'action",
-        "email_not_verified": "Votre adresse email n'est pas vérifiée. &nbsp;<a href=\"{_url}\">Cliquez ici<\/a>&nbsp; pour recevoir un nouveau lien de vérification.",
-        "service_not_paid": "La facture de renouvellement est disponible. &nbsp;<a href=\"{_url}\">Cliquez ici<\/a>&nbsp; pour la payer et éviter une interruption.",
+        "email_not_verified": "Votre adresse email n'est pas vérifiée. <a href=\"{_url}\">Cliquez ici<\/a> pour recevoir un nouveau lien de vérification.",
+        "service_not_paid": "La facture de renouvellement est disponible. <a href=\"{_url}\">Cliquez ici<\/a> pour la payer et éviter une interruption.",
         "email_verification_sent": "Un nouveau lien de vérification a été envoyé à votre adresse email.",
         "internalerror": "Une erreur interne est survenue lors de l'affichage du service",
         "cannot_renew": "Ce service ne peut pas être renouvelé",

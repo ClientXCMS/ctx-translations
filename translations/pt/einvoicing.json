@@ -17,10 +17,12 @@
     "vat_number_validated": "Confirmado por VIES o {_date}.",
     "vat_number_unvalidated": "Não confirmado pela VIES: o número não determina o país da empresa.",
     "vat_number_invalid": "Este número de IVA intracomunitário não é reconhecido pelo serviço VIES da Comissão Europeia. Verifique-o ou deixe o campo vazio.",
+    "vat_number_throttled": "Muitos números de IVA verificados. Tente novamente em {_minutes} minuto(s), ou deixe o campo vazio.",
     "tax_registration_number": "Identificador fiscal local",
     "company_country": "País da empresa",
     "company_country_help": "Países cujo IVA é aplicável quando este modo é ativado. Informações automaticamente do número de IVA confirmado pela VIES; escolha um país para forçá-lo, ou deixe vazio para usar o país do número confirmado, se não houver o da conta.",
     "vat_applied": "IVA aplicável: {_country} ( {_rate} %)",
+    "reverse_charge": "As suas faturas são emitidas sem IVA: a sua empresa declara-as no seu próprio país (autoliquidação).",
     "tax_subject_status": "Situação fiscal da associação",
     "tax_subject_status_help": "Esta informação determina se a transação se enquadra na fatura eletrónica ou no relatório eletrónico.",
     "tax_status_unknown": "Eu não sei ainda",
@@ -144,5 +146,7 @@
     "credit_note": "Tendo emitido",
     "payment": "Coleção",
     "refund": "Reembolso"
-  }
+  },
+  "currency_outside_report": "Fatura em {_currency}, exceto o e-reporting estabelecido em {_report}.",
+  "reverse_charge": "Autoliquidação: IVA devido pelo adquirente (artigos 44.o e 196.o da Diretiva 2006/112/CE)."
 }

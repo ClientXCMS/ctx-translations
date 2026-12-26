@@ -11,10 +11,23 @@
       "success": "La configuración de facturación se ha guardado correctamente.",
       "webhookoncheckout": "Webhook al finalizar la compra",
       "tax": "Gestión del IVA",
+      "vat_rates": {
+        "country": "País (código de dos letras)",
+        "rate": "Porcentaje (en porcentaje)",
+        "from": "Fecha de efecto",
+        "source": "fuente",
+        "unlisted": "Porcentaje de otros países (en porcentaje)",
+        "unlisted_help": "Se aplica a los clientes de un país que no está en la lista de tarifas, por ejemplo, fuera de la Unión Europea. Introduzca 0 para no cobrar IVA a estos clientes.",
+        "in_force": "Tarifas en vigor por país",
+        "corrections": "Corregir o agregar una tasa",
+        "corrections_help": "Para un mismo país, la tasa cuya fecha de efecto es la más reciente se aplica, a partir del día indicado. Vaya una línea para retirarla. Regístrate para obtener nuevas líneas. Las facturas ya creadas mantienen su tasa.",
+        "field_of_line": "{_field}, línea {_line}"
+      },
       "fields": {
         "store_vat_enabled": "Activar el IVA",
         "customermustbeconfirmed": "El cliente debe ser confirmado para realizar el pedido",
         "toslink": "Enlace a las condiciones generales de venta",
+        "toslink_other": "El enlace de las condiciones generales de uso, mostrado en la inscripción, se regula en la página:",
         "invoice_prefix": "Prefijo de factura",
         "billing_mode": "Método de facturación",
         "billing_modes": {
@@ -30,9 +43,10 @@
           "delete": "Borrar",
           "cancel": "Cancelar"
         },
-        "vat_default_country": "País predeterminado para el IVA",
+        "store_fixed_vat_rate": "Tasa de IVA fija (en %)",
         "rates": {
           "title": "Tipo de IVA",
+          "help": "Las reglas se aplican en este orden: la tasa propia del cliente (metadatos vat_percent), su exención (metadatos vat_disabled), la tasa fija, luego la tasa de su país.",
           "vat_rate_by_country": "Tipo de IVA por país del cliente",
           "vat_rate_fixed": "Tipo fijo de IVA",
           "vat_rate_by_company_country": "Tasa de IVA del país de la empresa pagadora (sin el país del cliente)"

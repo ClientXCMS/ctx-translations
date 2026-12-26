@@ -39,6 +39,8 @@
     "balance_changed": "Променено салдо на клиента от {_old} до {_new} {_reason}",
     "account_verified": "Проверени сметки",
     "password_reset": "Парола е възстановен",
+    "password_changed": "Променена парола",
+    "security_question_updated": "Изменен въпрос за безопасност",
     "two_factor_enabled": "Активирана двойна аутентификация",
     "two_factor_disabled": "Двойна аутентификация деактивирана",
     "two_factor_recovery_codes_generated": "Създадени кодове за възстановяване на двойна автентикация",

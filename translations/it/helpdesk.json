@@ -68,6 +68,7 @@
     "staff": "personale",
     "ticket_closed_reply": "Impossibile rispondere a un biglietto chiuso.",
     "ticket_created": "Il tuo biglietto è stato creato.",
+    "ticket_reply_too_soon": "Hai appena inviato un messaggio. Attendi qualche secondo prima di inviare un altro.",
     "ticket_message_cannot_edit": "Questo messaggio non può essere modificato."
   },
   "admin": {

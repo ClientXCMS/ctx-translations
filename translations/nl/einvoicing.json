@@ -17,10 +17,12 @@
     "vat_number_validated": "Bevestigd door VIES de {_date}.",
     "vat_number_unvalidated": "Niet bevestigd door VIES: het nummer bepaalt niet het land van het bedrijf.",
     "vat_number_invalid": "Dit intracommunautaire btw-nummer wordt niet erkend door de VIES-dienst van de Europese Commissie.",
+    "vat_number_throttled": "Te veel gecontroleerde btw-nummers. Probeer het opnieuw in {_minutes} minuut(s), of laat het veld leeg.",
     "tax_registration_number": "Lokaal belastingnummer",
     "company_country": "Land van de onderneming",
     "company_country_help": "Landen waarvan de btw van toepassing is wanneer deze modus is ingeschakeld. Automatisch geïnformeerd vanaf het door VIES bevestigde btw-nummer; selecteer een land om het te dwingen, of laat leeg om het land van het bevestigde nummer te gebruiken, tenzij het land van het account.",
     "vat_applied": "Btw van toepassing: {_country} ( {_rate} %)",
+    "reverse_charge": "Uw facturen worden vrijgesteld van btw: uw bedrijf verklaart dit zelf in zijn land (autoliquidatie).",
     "tax_subject_status": "Fiscale situatie van de vereniging",
     "tax_subject_status_help": "Deze informatie bepaalt of de transactie onder elektronisch factureren of onder e-rapportage valt.",
     "tax_status_unknown": "Ik weet het nog niet",
@@ -144,5 +146,7 @@
     "credit_note": "Na uitgegeven",
     "payment": "Verzameling",
     "refund": "Terugbetaling"
-  }
+  },
+  "currency_outside_report": "Factuur in {_currency}, uitgezonderd de e-rapportage die is vastgesteld in {_report}.",
+  "reverse_charge": "Autoliquidatie: btw verschuldigd door de afnemer (artikelen 44 en 196 van Richtlijn 2006/112/EG)."
 }

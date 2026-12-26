@@ -87,9 +87,11 @@
     "extension_version_not_compatible": "The extension version {_extension} ({_current}) is not compatible with the required version ({_version}).",
     "cache_cleared": "The cache has been cleared successfully.",
     "enabled": "The extension has been successfully activated.",
+    "enabled_database_failed": "The extension is enabled, but its migrations or basic data could not be applied. View logs, reload the page, then disable and reactivate the extension.",
     "disabled": "The extension has been successfully disabled.",
     "updated": "The extension has been updated successfully.",
     "update_failed": "Installation or update of the extension failed.",
+    "updated_database_failed": "The extension was updated, but its migrations or basic data could not be applied. View logs and then restart the update.",
     "uninstalled": "The extension has been successfully uninstalled.",
     "uninstall_must_disable_first": "The extension must be disabled before being uninstalled.",
     "uninstall_failed": "The dismantling failed."

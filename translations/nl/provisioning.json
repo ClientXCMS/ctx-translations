@@ -58,6 +58,7 @@
   "www_root": "Hoofdmap van de website",
   "ip_addresses": "IP-adressen",
   "unlimited": "Onbegrensd",
+  "no_end_date": "Geen einddatum",
   "traffic": "Verkeer",
   "active_services": "Actieve diensten",
   "domains": "Gebieden",
@@ -309,6 +310,9 @@
       "type": "Server Type",
       "credentials_required": "Als u het adres of de hostnaam van deze server wilt wijzigen, voert u de ID en het wachtwoord opnieuw in: de opgeslagen gegevens worden nooit naar een andere bestemming gestuurd.",
       "target_not_allowed": "Dit adres kan niet worden getest: het adres van de machine zelf, de lokale link en de gereserveerde adressen worden geweigerd.",
+      "certificate_not_verified": "Het certificaat van het paneel kon niet worden geverifieerd ( {_reason} ). Installeer een erkend certificaat of accepteer een niet-geverifieerd certificaat in de serverkaart.",
+      "accept_unverified_certificate": "Een niet-gecontroleerd certificaat accepteren",
+      "accept_unverified_certificate_help": "Selecteer alleen als het paneel een zelfondertekend certificaat gebruikt: de identiteit wordt dan niet meer gecontroleerd. Een module die de HTTP-client van de kern nog niet gebruikt, kan deze keuze niet in aanmerking nemen.",
       "show": {
         "title": "Server Blad {_name}",
         "subheading": "Hier is de informatie met betrekking tot deze server gemaakt op {_date}"
@@ -369,14 +373,21 @@
         "enable_expiration_success": "Automatisch verlopen en de bijbehorende meldingen zijn opnieuw ingeschakeld."
       },
       "title": "Diensten",
+      "server_errors": {
+        "title": "Diensten te hervatten",
+        "filter": "Fout van de serveerster",
+        "option": "Terug naar het team"
+      },
       "add_days": "Dagen toevoegen",
       "sub_days": "Dagen aftrekken",
       "tab_not_found": "Kan het tabblad niet vinden",
       "add_days_question": "Hoeveel dagen wil je toevoegen?",
       "sub_days_question": "Hoeveel dagen wil je aftrekken?",
+      "invalid_days": "Het aantal dagen moet een geheel aantal groter zijn dan nul.",
       "invalid_product_type": "Ongeldig servicetype. U hebt een product van het type {_product} aangevraagd en een type {_type} geselecteerd. Kies a.u.b. hetzelfde type.",
       "expired": "Deze service is verlopen of beëindigd.",
       "delete_failed": "Kan de service op de server niet verwijderen: {_error}",
+      "delete_refused": "Service bewaard, de server weigert het te voltooien: {_error}. Om het toch te verwijderen, beëindigt u het eerst vanaf de fiches.",
       "imported": "Succesvol geïmporteerde service",
       "pricing_custom": "De prijs moet handmatig worden ingesteld voor deze service. U kunt deze later wijzigen.",
       "pricing_custom2": "De prijs is handmatig ingesteld voor deze service. Dit stelt in staat om wel of niet factureringscycli toe te staan.",
@@ -392,6 +403,7 @@
         "new": "Maak een nieuwe service",
         "tabs_label": "Manieren om de service te creëren",
         "created": "De service is succesvol gemaakt",
+        "not_delivered": "De service is gemaakt, maar de levering is mislukt: {_error}",
         "created_pending": "De service is gecreëerd. Het blijft wachten tot het wordt geleverd door een lid van het team dat gemachtigd is om de diensten te leveren."
       },
       "show": {
@@ -402,6 +414,7 @@
         "description_help": "U kunt een beschrijving voor deze service toevoegen. Deze zal zichtbaar zijn voor de klant in zijn ruimte.",
         "notes_help": "U kunt een opmerking toevoegen voor deze service. Deze zal niet zichtbaar zijn voor de klant.",
         "title": "Onderhoudsfiche {_name}",
+        "customer_locked": "De klant van een dienst verandert niet vanaf zijn figuur.",
         "max_renewals": "Maximale verlengingen",
         "activate_requires_delivery": "Alleen een lid van het team dat bevoegd is om de diensten te leveren, kan een dienst in de actieve toestand plaatsen.",
         "subheading": "Hier is de informatie met betrekking tot de {_owner}-service die op {_date} is gemaakt",
@@ -417,7 +430,24 @@
         "btn2": "De factuur uitreiken",
         "remove": "Factuur intrekken",
         "removed": "De factuur is succesvol ingetrokken",
-        "fromexistinginvoice": "Toevoegen aan een bestaande openstaande factuur"
+        "no_price": "Deze service heeft geen prijzen in {_currency}, zijn valuta. Vermeld de prijs van de service, of die van zijn product in die valuta.",
+        "cancelled": "Deze service is geannuleerd of zal worden geannuleerd. Herstel deze voordat u de vernieuwing in rekening brengt.",
+        "fromexistinginvoice": "Toevoegen aan een bestaande openstaande factuur",
+        "refused": {
+          "title": "Vernieuwing door de server geweigerd",
+          "help": "De klant heeft betaald en de vervaldatum is hier voorgelegd, maar de server heeft de verlenging niet toegepast. Opnieuw opstarten roept de server op, zonder nieuwe factuur en zonder de vervaldatum te wijzigen.",
+          "reason": "Laatste reactie op {_date}, vernieuwingen in afwachting : {_count}. Motief : {_error}",
+          "retry": "De vernieuwing hervatten",
+          "retried": "De serveerster heeft het verzoek ingediend.",
+          "failed": "De server weigerde opnieuw: {_error}",
+          "none": "Niets te doen voor deze service.",
+          "end_date_title": "Vervaldatum geweigerd door de server",
+          "end_date_help": "De ingediende vervaldatum wordt hier opgeslagen, maar de server heeft deze niet toegepast.",
+          "end_date_reason": "Laatste reactie op {_date}. Motief: {_error}",
+          "end_date_retry": "Terugsturen naar de server",
+          "end_date_saved": "De vervaldatum is opgeslagen, maar de server heeft deze geweigerd: {_error}",
+          "in_progress": "Er is al een herstel in gang voor deze dienst."
+        }
       },
       "configoptions": {
         "btn": "Service opties",
@@ -427,6 +457,7 @@
       "upgrade": {
         "btn": "Verbetering van de dienstverlening",
         "success": "De service is met succes verbeterd.",
+        "failed": "De service is niet verbeterd: {_error}",
         "makeupgrade": "Verbeter de service",
         "upgrade_type": "Type verbetering",
         "upgrade_types": {
@@ -539,6 +570,7 @@
       "use_owndomain": "Een bestaand domein gebruiken"
     },
     "configoptions_services": {
+      "no_price": "De optie \"{_option}\" heeft geen prijzen in {_currency}, de valuta van de service.",
       "title": "Opties voor serviceconfiguratie",
       "subheading": "Definieer de extra opties die beschikbaar zijn voor de services van uw klanten, inclusief aanpassingen en provisioningmodules.",
       "show": {

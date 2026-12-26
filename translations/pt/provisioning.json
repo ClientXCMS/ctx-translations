@@ -58,6 +58,7 @@
   "www_root": "Diretório raiz do site",
   "ip_addresses": "Endereços IP",
   "unlimited": "Ilimitado",
+  "no_end_date": "Sem data de fim",
   "traffic": "Tráfego",
   "active_services": "Serviços ativos",
   "domains": "Áreas",
@@ -309,6 +310,9 @@
       "type": "Tipo de servidor",
       "credentials_required": "Para alterar o endereço ou o nome do host deste servidor, insira novamente o ID e a senha: os registados nunca serão enviados para outro destino.",
       "target_not_allowed": "Este endereço não pode ser testado: os endereços da própria máquina, ligação local e reservados são rejeitados.",
+      "certificate_not_verified": "O certificado do painel não pôde ser verificado ( {_reason} ). Instale um certificado reconhecido ou aceite um certificado não verificado na ficha do servidor.",
+      "accept_unverified_certificate": "Aceitar um certificado não verificado",
+      "accept_unverified_certificate_help": "Apenas selecione se o painel usar um certificado auto-assinado: a sua identidade não é mais verificada. Um módulo que ainda não usa o cliente HTTP do núcleo pode não ter essa escolha em conta.",
       "show": {
         "title": "Planilha do servidor {_name}",
         "subheading": "Aqui estão as informações relacionadas a este servidor criado em {_date}"
@@ -369,14 +373,21 @@
         "enable_expiration_success": "A expiração automática e suas notificações foram reativadas."
       },
       "title": "Serviços",
+      "server_errors": {
+        "title": "Serviços a retomar",
+        "filter": "Erro do Servidor",
+        "option": "Para recomeçar pela equipe"
+      },
       "add_days": "Adicionar dias",
       "sub_days": "Subtrair dias",
       "tab_not_found": "Impossível encontrar a aba",
       "add_days_question": "Quantos dias você deseja adicionar?",
       "sub_days_question": "Quantos dias você deseja subtrair?",
+      "invalid_days": "O número de dias deve ser um número inteiro maior que zero.",
       "invalid_product_type": "Tipo de serviço inválido. Você solicitou um produto do tipo {_product} e selecionou um tipo {_type}. Por favor, escolha o mesmo tipo.",
       "expired": "Este serviço expirou ou terminou.",
       "delete_failed": "Não é possível excluir o serviço no servidor: {_error}",
+      "delete_refused": "Serviço mantido, seu servidor se recusa a concluí-lo: {_error}. Para removê-lo, primeiro conclua-o a partir de sua ficha.",
       "imported": "Serviço importado com êxito",
       "pricing_custom": "O preço deve ser configurado manualmente para este serviço. Você pode modificá-lo mais tarde.",
       "pricing_custom2": "O preço é configurado manualmente para este serviço. Este permite autorizar ou não ciclos de faturamento.",
@@ -392,6 +403,7 @@
         "new": "Criar um novo serviço",
         "tabs_label": "Modo de criação do serviço",
         "created": "O serviço foi criado com sucesso",
+        "not_delivered": "O serviço foi criado, mas a entrega falhou: {_error}",
         "created_pending": "O serviço foi criado. Ele permanece em espera até ser entregue por um membro da equipe autorizado a fornecer os serviços."
       },
       "show": {
@@ -402,6 +414,7 @@
         "description_help": "Você pode adicionar uma descrição para este serviço. Ela será visível para o cliente em seu espaço.",
         "notes_help": "Você pode adicionar uma nota para este serviço. Ela não será visível para o cliente.",
         "title": "Folha de serviço {_name}",
+        "customer_locked": "O cliente de um serviço não muda desde a sua ficha.",
         "max_renewals": "Renovações máximas",
         "activate_requires_delivery": "Apenas um membro da equipe autorizado a fornecer os serviços pode transferir um serviço para o estado ativo.",
         "subheading": "Aqui estão as informações relacionadas ao serviço {_owner} criado em {_date}",
@@ -417,7 +430,24 @@
         "btn2": "Emita a fatura",
         "remove": "Retirar fatura",
         "removed": "A fatura foi retirada com sucesso",
-        "fromexistinginvoice": "Adicionar a uma fatura pendente existente"
+        "no_price": "Este serviço não tem preços em {_currency}, sua moeda. Indique o preço do serviço, ou o de seu produto, nessa moeda.",
+        "cancelled": "Este serviço está cancelado ou será cancelado. Recupere-o antes de cobrar pela renovação.",
+        "fromexistinginvoice": "Adicionar a uma fatura pendente existente",
+        "refused": {
+          "title": "Renovação recusada pelo servidor",
+          "help": "O cliente pagou e a data de expiração foi adiada aqui, mas o servidor não aplicou a renovação.Restart chama o servidor novamente, sem nova fatura e sem alterar a data de expiração.",
+          "reason": "Última resposta a {_date}, renovações em espera: {_count}. Motivo: {_error}",
+          "retry": "Reiniciar a renovação",
+          "retried": "O garçom aceitou o pedido.",
+          "failed": "O servidor rejeitou novamente: {_error}",
+          "none": "Não há nada para recomeçar com esse serviço.",
+          "end_date_title": "Data de expiração recusada pelo servidor",
+          "end_date_help": "A data de expiração inserida é guardada aqui, mas o servidor não a aplicou. Reiniciar envia-a novamente, sem modificá-la.",
+          "end_date_reason": "Última resposta o {_date}. Motivo: {_error}",
+          "end_date_retry": "Devolver a data para o servidor",
+          "end_date_saved": "A data de expiração é guardada, mas o servidor recusou: {_error}",
+          "in_progress": "Uma recuperação já está em andamento para este serviço."
+        }
       },
       "configoptions": {
         "btn": "Opções de serviço",
@@ -427,6 +457,7 @@
       "upgrade": {
         "btn": "Melhoria de serviço",
         "success": "O serviço foi melhorado com sucesso.",
+        "failed": "O serviço não foi melhorado: {_error}",
         "makeupgrade": "Melhore o serviço",
         "upgrade_type": "Tipo de aprimoramento",
         "upgrade_types": {
@@ -539,6 +570,7 @@
       "use_owndomain": "Usar um domínio existente"
     },
     "configoptions_services": {
+      "no_price": "A opção “{_option}” não tem preços em {_currency}, a moeda do serviço.",
       "title": "Opções de configuração de serviço",
       "subheading": "Defina as opções adicionais disponíveis para os serviços de seus clientes, incluindo personalizações e módulos de provisionamento.",
       "show": {

@@ -58,6 +58,7 @@
   "www_root": "Stammverzeichnis der Website",
   "ip_addresses": "IP-Adressen",
   "unlimited": "Unbegrenzt",
+  "no_end_date": "Ohne Enddatum",
   "traffic": "Verkehr",
   "active_services": "Aktive Dienstleistungen",
   "domains": "Flächen",
@@ -309,6 +310,9 @@
       "type": "Server-Typ",
       "credentials_required": "Um die Adresse oder den Hostname dieses Servers zu ändern, geben Sie die Kennung und das Passwort erneut ein: Die gespeicherten Daten werden niemals an einen anderen Zielort gesendet.",
       "target_not_allowed": "Diese Adresse kann nicht getestet werden: Die Adresse des Geräts selbst, die lokale Verbindung und die reservierte Adresse werden abgelehnt.",
+      "certificate_not_verified": "Das Panel-Zertifikat konnte nicht überprüft werden ( {_reason} ). Installieren Sie ein anerkanntes Zertifikat oder akzeptieren Sie ein nicht überprüftes Zertifikat in der Serverkarte.",
+      "accept_unverified_certificate": "Akzeptieren eines nicht überprüften Zertifikats",
+      "accept_unverified_certificate_help": "Wählen Sie nur, wenn das Panel ein selbstsigniertes Zertifikat verwendet: Ihre Identität wird dann nicht mehr überprüft. Ein Modul, das noch nicht den HTTP-Client des Kerns verwendet, kann diese Wahl nicht berücksichtigen.",
       "show": {
         "title": "Server-Blatt {_name}",
         "subheading": "Hier sind die Informationen zu diesem Server, der am {_date} erstellt wurde:"
@@ -369,14 +373,21 @@
         "enable_expiration_success": "Der automatische Ablauf und die zugehörigen Benachrichtigungen wurden wieder aktiviert."
       },
       "title": "Dienste",
+      "server_errors": {
+        "title": "Dienstleistungen wieder aufzunehmen",
+        "filter": "Fehler des Kellners",
+        "option": "Zurück zum Team"
+      },
       "add_days": "Tage hinzufügen",
       "sub_days": "Tage subtrahieren",
       "tab_not_found": "Es ist unmöglich, den Tab zu finden",
       "add_days_question": "Wie viele Tage möchten Sie hinzufügen?",
       "sub_days_question": "Wie viele Tage möchten Sie abziehen?",
+      "invalid_days": "Die Anzahl der Tage muss eine ganze Zahl größer als Null sein.",
       "invalid_product_type": "Ungültiger Diensttyp. Sie haben ein Produkt vom Typ {_product} angefordert und einen Typ {_type} ausgewählt. Bitte wählen Sie den gleichen Typ.",
       "expired": "Dieser Dienst ist abgelaufen oder beendet.",
       "delete_failed": "Der Dienst kann auf dem Server nicht gelöscht werden: {_error}",
+      "delete_refused": "Service beibehalten, der Server weigert sich, es abzuschließen: {_error}. Um es trotzdem zu löschen, beenden Sie es zuerst aus seinem Chip.",
       "imported": "Erfolgreich importierter Dienst",
       "pricing_custom": "Der Preis muss manuell für diesen Dienst konfiguriert werden. Sie können ihn später ändern.",
       "pricing_custom2": "Der Preis ist manuell für diesen Dienst festgelegt. Dies erlaubt, Rechnungszyklen zu genehmigen oder abzulehnen.",
@@ -392,6 +403,7 @@
         "new": "Erstellen eines neuen Diensts",
         "tabs_label": "Art der Erstellung des Dienstes",
         "created": "Der Dienst wurde erfolgreich erstellt",
+        "not_delivered": "Der Service wurde erstellt, aber die Lieferung erfolgte nicht: {_error}",
         "created_pending": "Der Service wurde erstellt. Es bleibt warten, bis es von einem Mitglied des Teams, das berechtigt ist, die Dienste zu liefern, geliefert wird."
       },
       "show": {
@@ -402,6 +414,7 @@
         "description_help": "Sie können eine Beschreibung für diesen Dienst hinzufügen. Sie wird für den Kunden in seinem Bereich sichtbar sein.",
         "notes_help": "Sie können eine Nachricht für diesen Service hinzufügen. Sie wird für den Kunden nicht sichtbar sein.",
         "title": "Serviceblatt {_name}",
+        "customer_locked": "Der Kunde eines Dienstes ändert sich nicht von seinem Profil.",
         "max_renewals": "Maximale Verlängerungen",
         "activate_requires_delivery": "Nur ein Mitglied des Teams, das zur Bereitstellung der Dienste berechtigt ist, kann einen Dienst in den aktiven Zustand bringen.",
         "subheading": "Hier sind die Informationen zum {_owner}-Dienst, der auf {_date} erstellt wurde:",
@@ -417,7 +430,24 @@
         "btn2": "Stellen Sie die Rechnung aus",
         "remove": "Rechnung zurückziehen",
         "removed": "Die Rechnung wurde erfolgreich zurückgezogen",
-        "fromexistinginvoice": "Zu einer vorhandenen ausstehenden Rechnung hinzufügen"
+        "no_price": "Dieser Service hat keine Preise in {_currency}, seine Währung. Geben Sie den Preis des Dienstes oder des Produkts in dieser Währung ein.",
+        "cancelled": "Dieser Service ist abgesagt oder wird es sein. Wiederherstellen Sie ihn, bevor Sie die Verlängerung in Rechnung stellen.",
+        "fromexistinginvoice": "Zu einer vorhandenen ausstehenden Rechnung hinzufügen",
+        "refused": {
+          "title": "Verlängerung vom Server abgelehnt",
+          "help": "Der Kunde hat bezahlt und das Ablaufdatum wurde hier weitergeleitet, aber der Server hat die Verlängerung nicht angewendet. Neustart ruft den Server erneut an, ohne neue Rechnung und ohne Änderung des Ablaufdatums.",
+          "reason": "Letzte Antwort auf {_date}, Erneuerungen in Erwartung: {_count}. Motiv: {_error}",
+          "retry": "Die Erneuerung neu starten",
+          "retried": "Der Kellner hat den Antrag erfüllt.",
+          "failed": "Der Server hat erneut abgelehnt: {_error}",
+          "none": "Nichts, was für diesen Service neu zu starten.",
+          "end_date_title": "Ablaufdatum, der vom Server abgelehnt wurde",
+          "end_date_help": "Das eingegebene Ablaufdatum wird hier gespeichert, aber der Server hat es nicht angewendet.",
+          "end_date_reason": "Letzte Antwort {_date}. Motiv: {_error}",
+          "end_date_retry": "Datum an den Server senden",
+          "end_date_saved": "Das Ablaufdatum wird gespeichert, aber der Server hat es abgelehnt: {_error}",
+          "in_progress": "Ein Wiederaufbau für diesen Service ist bereits im Gange."
+        }
       },
       "configoptions": {
         "btn": "Service-Optionen",
@@ -427,6 +457,7 @@
       "upgrade": {
         "btn": "Verbesserung des Service",
         "success": "Der Service wurde erfolgreich verbessert.",
+        "failed": "Der Service wurde nicht verbessert: {_error}",
         "makeupgrade": "Verbessern Sie den Service",
         "upgrade_type": "Art der Erweiterung",
         "upgrade_types": {
@@ -539,6 +570,7 @@
       "use_owndomain": "Verwenden einer vorhandenen Domäne"
     },
     "configoptions_services": {
+      "no_price": "Die Option \"{_option}\" hat keinen Preis in {_currency}, der Währung des Dienstes.",
       "title": "Optionen für die Dienstkonfiguration",
       "subheading": "Definieren Sie die zusätzlichen Optionen, die für die Services Ihrer Kunden verfügbar sind, einschließlich Anpassungen und Bereitstellungsmodulen.",
       "show": {

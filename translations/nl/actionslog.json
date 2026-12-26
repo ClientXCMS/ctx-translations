@@ -39,6 +39,8 @@
     "balance_changed": "Klantsaldo gewijzigd van {_old} naar {_new} {_reason}",
     "account_verified": "Geverifieerd account",
     "password_reset": "Wachtwoord opnieuw instellen",
+    "password_changed": "Passwoord gewijzigd",
+    "security_question_updated": "Gewijzigde veiligheidsvraag",
     "two_factor_enabled": "Tweefactorauthenticatie ingeschakeld",
     "two_factor_disabled": "Tweefactorauthenticatie uitgeschakeld",
     "two_factor_recovery_codes_generated": "Herstelcodes voor tweefactorauthenticatie gegenereerd",

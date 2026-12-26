@@ -68,6 +68,7 @@
     "staff": "Personally",
     "ticket_closed_reply": "It is impossible to answer a closed ticket.",
     "ticket_created": "Your ticket has been created.",
+    "ticket_reply_too_soon": "You just sent a message, wait a few seconds before sending another one.",
     "ticket_message_cannot_edit": "This message cannot be changed."
   },
   "admin": {

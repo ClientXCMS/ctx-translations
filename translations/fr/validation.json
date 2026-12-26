@@ -82,6 +82,7 @@
         "numeric": "La valeur de {_attribute} ne peut pas être supérieure à {_max}.",
         "string": "Le texte de {_attribute} ne peut pas contenir plus de {_max} caractères."
     },
+    "max_bytes": "Le texte de {_attribute} est trop long : il ne peut pas dépasser {_max} octets, mise en forme comprise.",
     "max_digits": "Le champ {_attribute} ne doit pas avoir plus de {_max} chiffres.",
     "mimes": "Le champ {_attribute} doit être un fichier de type : {_values}.",
     "mimetypes": "Le champ {_attribute} doit être un fichier de type : {_values}.",
@@ -101,6 +102,7 @@
     "not_in": "Le champ {_attribute} sélectionné n'est pas valide.",
     "not_regex": "Le format du champ {_attribute} n'est pas valide.",
     "numeric": "Le champ {_attribute} doit contenir un nombre.",
+    "page_link": "Le champ {_attribute} doit être une adresse http ou https, ou une page du site qui commence par \/ (exemple : \/cgu).",
     "password": {
         "letters": "Le champ {_attribute} doit contenir au moins une lettre.",
         "mixed": "Le champ {_attribute} doit contenir au moins une majuscule et une minuscule.",
@@ -117,6 +119,8 @@
     "prohibited_if": "Le champ {_attribute} est interdit quand {_other} a la valeur {_value}.",
     "prohibited_unless": "Le champ {_attribute} est interdit à moins que {_other} est l'une des valeurs {_values}.",
     "prohibits": "Le champ {_attribute} interdit {_other} d'être présent.",
+    "public_http_url": "Le champ {_attribute} doit être une adresse http ou https publique (les adresses privées, locales et de lien local ne sont pas acceptées).",
+    "public_smtp_host": "Le champ {_attribute} doit désigner un serveur public (les adresses privées, locales et de lien local ne sont pas acceptées).",
     "regex": "Le format du champ {_attribute} est invalide.",
     "required": "Le champ {_attribute} est obligatoire.",
     "required_array_keys": "Le champ {_attribute} doit contenir des entrées pour : {_values}.",

@@ -9,6 +9,7 @@
   },
   "locales": {
     "translations_saved": "The translations were successfully recorded.",
+    "setting_not_translatable": "The “{_setting}” setting is not translated.",
     "subheading": "Translation",
     "title": "Languages",
     "changedefaulthelp": "You can change the default language in the global settings.",
@@ -64,6 +65,7 @@
     "title": "API keys",
     "subheading": "Manage all of your CLIENTXCMS API keys.",
     "last_used": "Last used",
+    "expired": "Expired the {_date}",
     "is_admin": "Administrator permission",
     "admin_help": "Administrator API keys have access to all the features of the system.",
     "create": {
@@ -104,9 +106,12 @@
     "subheading": "Welcome to the Admin Dashboard",
     "monthly_usage": "Cumulative consumption of the month",
     "notification_error": "An error occurred in the last 24 hours on the sending of emails. Error: {_message}",
+    "stripe_webhook_secret": "The Stripe webhook secret is missing or has retained its example value. Stripe payments are not automatically confirmed until your Stripe account is registered in the gateway settings.",
     "cron_never_executed": "Task Scheduler never appears to have run. Check the cron job configuration.",
     "cron_inactive_since": "The Task Scheduler no longer responds from the {_date}. Check that the cron task runs every minute.",
     "cron_task_failed": "The scheduled task “{_task}” failed the {_date}. Error: {_message}",
+    "provider_removals_abandoned": "The deleted account data could not be removed from a payment provider ( {_count} ): {_items}. Remove it from the provider space and then run “php artisan payments {_retry} -removals --done=number”.",
+    "provider_removals_account": "account {_id}",
     "queue_worker_inactive": "The queue worker has not responded for more than 5 minutes.",
     "queue_jobs_blocked": "{_count} task(s) have been waiting to be completed for more than 15 minutes.",
     "queue_jobs_reserved": "{_count} task(s) have been reserved by a worker for too long.",
@@ -454,6 +459,10 @@
   },
   "credit_notes": {
     "title": "Assets",
+    "credit_note": "Having",
+    "issued": "Emily",
+    "date": "Date of emission",
+    "refund_for_invoice": "Have on the bill {_number}",
     "issue_credit_note": "Issue a credit",
     "select_invoice": "Select an invoice",
     "no_invoices": "No invoices found for this customer",
@@ -489,7 +498,10 @@
       "complete": "Mark as Paid",
       "refund": "Mark as refunded",
       "cancel": "Mark as Cancelled",
-      "fail": "Mark as Failed"
+      "fail": "Mark as Failed",
+      "not_deletable": "Only an invoice in default, pending or cancelled, and never issued, can be deleted.",
+      "credit_spent": "the customer has already spent part of the credit on this invoice. Open the invoice to see the amount concerned before refunding or canceling it.",
+      "already_done": "The bill is already in this state."
     },
     "export": {
       "btn": "Exporter",
@@ -497,7 +509,8 @@
       "subheading": "Export invoices in CSV, XLSX or PDF format",
       "format": "Format",
       "date_to": "End date",
-      "date_from": "Start date"
+      "date_from": "Start date",
+      "too_many": "This export exceeds {_max} bills, the limit of this format. Please reduce the period or add a filter."
     },
     "filters": {
       "date_from": "Invoices created since",
@@ -510,6 +523,9 @@
     "deliveredsuccess": "The product was successfully delivered",
     "deliveryqueued": "Product delivery has been queued successfully",
     "not_deliverable": "Only an item of a paid invoice, not delivered, not cancelled or refunded, can be delivered.",
+    "credit_taken_back": "This invoice has credited the customer’s balance: refunding or cancelling it will take {_amount} on that balance.",
+    "credit_already_spent": "{_amount} have already been spent and will not be recovered: the balance never becomes negative, and this amount will remain recorded in the invoice history.",
+    "not_cancellable": "Only one item of a paid invoice can be cancelled.Before paying, remove the line from the blender, or cancel the invoice and rewrite it without this item",
     "not_delivered": "The item has not been delivered: its type is not supported by any extension, or another delivery is already underway",
     "notified": "The customer has been notified",
     "regenerate_pdf": "Regenerate PDF",
@@ -537,6 +553,10 @@
       "not_in_draft": "The invoice is not in drafts",
       "empty": "No items have been added to this invoice",
       "set_in_draft": "The invoice is now editable.",
+      "other_customer": "This service belongs to another customer than that of the invoice.",
+      "closed": "This invoice can no longer be modified: no services can be added to it.",
+      "partly_paid": "This service is on the #{_id} invoice, already partially paid. This invoice must be paid in full before adding the service to another.",
+      "renewal_pending": "This service already has a pending renewal on the bill #{_id}. Terminate or cancel this renewal before adding another.",
       "invoiceserviceinfo": "An existing invoice is available for this service. By adding this product, the invoice #{_id} will be cancelled.",
       "not_in_pending": "The bill is not waiting."
     },
@@ -574,6 +594,12 @@
           "draft_invoice": "Invoice drafted",
           "send_invoice": "Invoice sent",
           "paid_invoice": "Payment confirmed",
+          "extra_payment": "Payment received, to be refunded",
+          "balance_returned": "Accounts on the customer’s credit",
+          "credit_taken_back": "Credit of the invoice recovered on the client's balance",
+          "cancelled_service_renewed": "Renewal paid for cancelled service: to be refunded, or service to be restored",
+          "renewal_dropped": "Renewal paid but not applied, service ended: to be refunded",
+          "partial_payment": "Part payment received, the rest is still due",
           "failed_invoice": "Payment failed",
           "pending_invoice": "Payment pending",
           "add_line": "Line added",
@@ -605,6 +631,7 @@
     "payinvoicedescription": "Charge from a customer source to pay the bill.",
     "regenerated_pdf_success": "The PDF of the invoice has been successfully regenerated.",
     "edit_not_pending": "Only pending bills can be changed.",
+    "issued_field_locked": "This invoice is issued: this field does not change anymore.",
     "notify_not_pending": "Only pending invoices can be notified.",
     "notify_sent": "The notification has been sent."
   },
@@ -663,6 +690,7 @@
   },
   "settings": {
     "title": "Settings",
+    "page_link_help": "A full address or page of the site (example: /cgu).",
     "core": {
       "title": "General Settings",
       "description": "General parameters of CLIENTXCMS (name, address, logo, favicon, mail)",
@@ -697,11 +725,13 @@
         "title": "Global settings",
         "success": "The settings in the customer area have been saved successfully.",
         "description": "Customer Area Settings",
+        "timezone_pending": "{_saved} had been saved but was never applied, the application uses {_current}. To apply it, select it from the list and then save.",
         "fields": {
           "app_name": "Name of the customer area",
           "app_env": "Customer Area Environment",
           "app_debug": "Debug mode",
           "app_timezone": "Time zone",
+          "app_timezone_help": "Changing zone delays reading of previously saved dates, such as deadlines and invoices.",
           "app_address": "Customer area address (available on invoices)",
           "app_logo": "Customer Area Logo",
           "app_favicon": "Customer Area Favicon",
@@ -716,6 +746,7 @@
         "title": "Security Settings",
         "description": "Security settings in the customer area",
         "auth": "Authentication",
+        "registration": "Registration is",
         "password_levels": {
           "compatibility": "Compatibility: Minimum 8 characters",
           "standard": "Standard — 12 characters, majuscules, minuscules and numbers",
@@ -749,6 +780,21 @@
             "ovh_sender": "OVHcloud sender"
           }
         },
+        "mfa": {
+          "title": "Limitations of double authentication",
+          "fields": {
+            "mfa_email_max_attempts": "Test by code sent by e-mail",
+            "mfa_email_max_cycles": "E-mail codes exhausted before sending pause",
+            "mfa_email_cooldown_minutes": "Delivery by e-mail (in minutes)",
+            "mfa_email_code_ttl_minutes": "Validity of a code sent by email (in minutes)",
+            "mfa_device_max_attempts": "Testing with the application or a rescue code before locking",
+            "mfa_device_lock_minutes": "Length of time (in minutes)",
+            "mfa_sms_daily_cap": "Maximum number of SMSs per account and per day (0: no sending)",
+            "mfa_sms_code_ttl_minutes": "Validity of a code sent by SMS (in minutes)",
+            "mfa_trusted_devices_max": "Maximum number of trusted devices per account (0: no)",
+            "trust_device_days": "Reliability time of a device (in days)"
+          }
+        },
         "fields": {
           "admin_prefix": "Administration Prefix",
           "hash_driver": "Hash Driver",
@@ -760,6 +806,7 @@
           "gdpr_purge_inactive_days": "Number of days before deleting inactive clients",
           "register_toslink": "Link to the general conditions of use for registration",
           "register_toslink_help": "If informed, a mandatory check box with this link will appear on the registration form.",
+          "register_toslink_other": "The link to the general conditions of sale, displayed at the payment, is regulated in the page:",
           "allow_registration": "Allow registration",
           "allow_api_registration": "Enable registration by client API",
           "allow_api_registration_help": "No effect as long as the client API is disabled in the API settings.",
@@ -772,7 +819,11 @@
           "passkeys_enabled": "Authorize access keys for clients",
           "banned_emails_help": "Separated by commas (e.g. mailinator.com, yopmail.com, exemple@example.com)",
           "hash_driver_help": "/!\\ The old passwords will not be compatible with the new driver. You need to reset user passwords.",
-          "gdpr_purge_inactive_days_help": "Number of days of inactivity before customer data erasure (GDPR)."
+          "gdpr_purge_inactive_days_help": "Number of days of inactivity before customer data erasure (GDPR).",
+          "gdpr_purge_scheduled": "Delete inactive customer accounts every night",
+          "gdpr_purge_scheduled_help": "Each customer is notified by email 30, 7 and 1 days in advance, and a login cancelles the deletion. An account with a paid invoice, a pending invoice or an ongoing service is retained.",
+          "purge_deleted_records": "Delete permanently deleted items that have reached the deadline",
+          "purge_deleted_records_help": "{_years} years after they are deleted, tickets, files and services are deleted, and former team members lose their identity."
         },
         "success": "The security settings have been saved successfully."
       }
@@ -806,6 +857,11 @@
         "square": {
           "location_help": "Square location ID (find it in the Developer Dashboard)",
           "webhook_help": "Signature for validating webhooks (optional)"
+        },
+        "paypal": {
+          "refused_sandbox": "PayPal rejects these IDs in sandbox mode. Nothing has been saved: check the customer ID, secret and chosen mode.",
+          "refused_live": "PayPal rejects these real-time identifiers.Nothing has been saved: check the customer ID, secrecy and chosen mode.",
+          "unavailable": "PayPal was unable to verify these identifiers.Nothing was saved: try again in a few minutes."
         },
         "success": "The gateway configuration has been successfully saved."
       }
@@ -888,11 +944,16 @@
     "updated": "The information has been successfully updated.",
     "updated_elements": "The {_counts} items have been updated successfully.",
     "no_items_selected": "No items selected",
+    "mass_action_summary": "Updated items: {_updated}, Rejected items: {_refused}.",
     "mass_action_failed": "Element No. {_id} unchanged: {_message}",
     "mass_action_unknown_reason": "Motive not disclosed"
   },
   "create": "Create",
   "blanktochange": "Leave blank so you don't change",
+  "secret": {
+    "saved": "A value is saved. Leave it empty to keep.",
+    "clear": "Delete the recorded value"
+  },
   "toggle_password_visibility": "Show or hide the password",
   "blanktonolimit": "Leave blank so as not to limit",
   "updatedetails": "Update details",

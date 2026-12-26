@@ -39,6 +39,8 @@
     "balance_changed": "O saldo do cliente foi alterado de {_old} para {_new} {_reason}",
     "account_verified": "Conta verificada",
     "password_reset": "Redefinição de senha",
+    "password_changed": "Password alterado",
+    "security_question_updated": "Questão de segurança alterada",
     "two_factor_enabled": "Autenticação de dois fatores ativada",
     "two_factor_disabled": "Autenticação de dois fatores desativada",
     "two_factor_recovery_codes_generated": "Códigos de recuperação de autenticação de dois fatores gerados",

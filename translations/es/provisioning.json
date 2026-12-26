@@ -58,6 +58,7 @@
   "www_root": "Directorio raíz del sitio web",
   "ip_addresses": "Direcciones IP",
   "unlimited": "Ilimitado",
+  "no_end_date": "Sin fecha de finalización",
   "traffic": "Tráfico",
   "active_services": "Servicios activos",
   "domains": "Áreas",
@@ -309,6 +310,9 @@
       "type": "Tipo de servidor",
       "credentials_required": "Para cambiar la dirección o el nombre de host de este servidor, introduzca de nuevo el identificador y la contraseña: los almacenados nunca se envían a otro destino.",
       "target_not_allowed": "Esta dirección no puede ser probada: se rechazan las direcciones de la propia máquina, el enlace local y las reservadas.",
+      "certificate_not_verified": "El certificado del panel no pudo ser verificado ( {_reason} ). Instale un certificado reconocido, o acepte un certificado no verificado en la ficha del servidor.",
+      "accept_unverified_certificate": "Aceptar un certificado no verificado",
+      "accept_unverified_certificate_help": "Sólo se debe marcar si el panel utiliza un certificado autodeclarado: su identidad ya no se verifica. Un módulo que no utilice todavía el cliente HTTP del núcleo puede no tener en cuenta esta elección.",
       "show": {
         "title": "Server Sheet {_name}",
         "subheading": "Aquí está la información relacionada con este servidor creado en {_date}"
@@ -369,14 +373,21 @@
         "enable_expiration_success": "Se ha vuelto a habilitar la caducidad automática y sus notificaciones."
       },
       "title": "Servicios",
+      "server_errors": {
+        "title": "Servicios a reanudar",
+        "filter": "Errores del servidor",
+        "option": "A reanudar por el equipo"
+      },
       "add_days": "Agregar días",
       "sub_days": "Restar días",
       "tab_not_found": "Imposible encontrar la pestaña",
       "add_days_question": "¿Cuántos días quieres añadir?",
       "sub_days_question": "¿Cuántos días quieres restar?",
+      "invalid_days": "El número de días debe ser un número entero mayor que cero.",
       "invalid_product_type": "Tipo de servicio no válido. Ha solicitado un producto de tipo {_product} y ha seleccionado un tipo {_type}. Por favor, elija el mismo tipo.",
       "expired": "Este servicio ha caducado o ha finalizado.",
       "delete_failed": "No se puede eliminar el servicio en el servidor: {_error}",
+      "delete_refused": "Servicio guardado, su servidor se niega a terminarlo: {_error}. Para eliminarlo de todos modos, termine primero desde su fichero.",
       "imported": "Servicio importado con éxito",
       "pricing_custom": "El precio debe configurarse manualmente para este servicio. Puedes modificarlo más tarde.",
       "pricing_custom2": "El precio se configura manualmente para este servicio. Este permite autorizar o no ciclos de facturación.",
@@ -392,6 +403,7 @@
         "new": "Crear un nuevo servicio",
         "tabs_label": "Modo de creación del servicio",
         "created": "El servicio se ha creado con éxito",
+        "not_delivered": "El servicio se creó, pero su entrega falló: {_error}",
         "created_pending": "El servicio ha sido creado. Se mantiene en espera hasta su entrega por un miembro del equipo autorizado para entregar los servicios."
       },
       "show": {
@@ -402,6 +414,7 @@
         "description_help": "Puedes añadir una descripción para este servicio. Será visible para el cliente en su espacio.",
         "notes_help": "Puede agregar una nota para este servicio. No será visible para el cliente.",
         "title": "Hoja de servicio {_name}",
+        "customer_locked": "El cliente de un servicio no cambia desde su ficha.",
         "max_renewals": "Renovaciones máximas",
         "activate_requires_delivery": "Sólo un miembro del equipo autorizado para prestar los servicios puede transferir un servicio al estado activo.",
         "subheading": "Esta es la información relacionada con el servicio {_owner} creado en {_date}",
@@ -417,7 +430,24 @@
         "btn2": "Emitir la factura",
         "remove": "Retirar factura",
         "removed": "La factura se ha retirado con éxito",
-        "fromexistinginvoice": "Añadir a una factura pendiente existente"
+        "no_price": "Este servicio no tiene precios en {_currency}, su moneda. Introduce el precio del servicio, o el de su producto en esa moneda.",
+        "cancelled": "Este servicio está cancelado o va a serlo. Restablecelo antes de cobrar su renovación.",
+        "fromexistinginvoice": "Añadir a una factura pendiente existente",
+        "refused": {
+          "title": "Renovación rechazada por el servidor",
+          "help": "El cliente pagó y la fecha de caducidad se adelantó aquí, pero el servidor no aplicó la renovación. Reiniciar llama al servidor de nuevo, sin nueva factura y sin cambiar la fecha de caducidad.",
+          "reason": "Última respuesta el {_date}, actualizaciones en espera: {_count}. Motivo: {_error}",
+          "retry": "Reanudar la renovación",
+          "retried": "El camarero cumplió la petición.",
+          "failed": "El servidor rechazó de nuevo: {_error}",
+          "none": "No hay nada que renovar para este servicio.",
+          "end_date_title": "Fecha de caducidad rechazada por el servidor",
+          "end_date_help": "La fecha de caducidad introducida se guarda aquí, pero el servidor no la ha aplicado. Reiniciarla le envía de nuevo, sin modificarla.",
+          "end_date_reason": "Última respuesta el {_date}. Motivo: {_error}",
+          "end_date_retry": "Devolver la fecha al servidor",
+          "end_date_saved": "La fecha de caducidad se guarda, pero el servidor la rechaza: {_error}",
+          "in_progress": "Ya está en marcha una reestructuración para este servicio."
+        }
       },
       "configoptions": {
         "btn": "Opciones del servicio",
@@ -427,6 +457,7 @@
       "upgrade": {
         "btn": "Mejora del servicio",
         "success": "El servicio se ha mejorado con éxito.",
+        "failed": "Servicio no mejorado: {_error}",
         "makeupgrade": "Mejorar el servicio",
         "upgrade_type": "Tipo de mejora",
         "upgrade_types": {
@@ -539,6 +570,7 @@
       "use_owndomain": "Usar un dominio existente"
     },
     "configoptions_services": {
+      "no_price": "La opción “{_option}” no tiene precios en {_currency}, la moneda del servicio.",
       "title": "Opciones de configuración de los servicios",
       "subheading": "Gestionar opciones adicionales de configuración del servicio",
       "show": {

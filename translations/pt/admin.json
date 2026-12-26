@@ -9,6 +9,7 @@
   },
   "locales": {
     "translations_saved": "As traduções foram gravadas com sucesso.",
+    "setting_not_translatable": "A definição “{_setting}” não é traduzida.",
     "subheading": "Tradução",
     "title": "Idiomas",
     "changedefaulthelp": "Você pode alterar o idioma padrão nas configurações globais.",
@@ -64,6 +65,7 @@
     "title": "Chaves da API",
     "subheading": "Gerencie todas as suas chaves de API CLIENTXCMS.",
     "last_used": "Último uso",
+    "expired": "Expirado o {_date}",
     "is_admin": "Permissão de administrador",
     "admin_help": "As chaves de API de administradores têm acesso a todas as funcionalidades do sistema.",
     "create": {
@@ -104,9 +106,12 @@
     "subheading": "Bem-vindo ao Painel de Administração",
     "monthly_usage": "Consumo acumulado do mês",
     "notification_error": "Ocorreu um erro nas últimas 24 horas no envio de e-mails. Erro: {_message}",
+    "stripe_webhook_secret": "O segredo do webhook Stripe está faltando ou manteve seu valor de exemplo. Os pagamentos Stripe não são confirmados automaticamente enquanto o da sua conta Stripe não estiver registrado nas configurações da gateway.",
     "cron_never_executed": "O Agendador de tarefas nunca parece ter sido executado. Verifique a configuração do cron job.",
     "cron_inactive_since": "O Planejador de Tarefas deixa de responder a partir do {_date}. Verifique se a tarefa cron é executada a cada minuto.",
     "cron_task_failed": "A tarefa programada “{_task}” falhou no {_date}. Erro: {_message}",
+    "provider_removals_abandoned": "Os dados da conta excluída não puderam ser removidos de um provedor de pagamento ( {_count} ): {_items}. Remova-os do espaço do provedor e, em seguida, inicie \"php artisan payments {_retry} -removals --done=número\".",
+    "provider_removals_account": "Conta {_id}",
     "queue_worker_inactive": "O trabalhador da fila não respondeu por mais de 5 minutos.",
     "queue_jobs_blocked": "{_count} tarefa(s) estão esperando por mais de 15 minutos.",
     "queue_jobs_reserved": "{_count} tarefa(s) são reservados por um trabalhador por muito tempo.",
@@ -454,6 +459,10 @@
   },
   "credit_notes": {
     "title": "Ativos",
+    "credit_note": "ter",
+    "issued": "emissões",
+    "date": "Data de emissão",
+    "refund_for_invoice": "Ter na fatura {_number}",
     "issue_credit_note": "Emitir um crédito",
     "select_invoice": "Selecione uma fatura",
     "no_invoices": "Nenhuma fatura encontrada para este cliente",
@@ -489,7 +498,10 @@
       "complete": "Marcar como pago",
       "refund": "Marcar como reembolsado",
       "cancel": "Marcar como Cancelado",
-      "fail": "Marcar como reprovado"
+      "fail": "Marcar como reprovado",
+      "not_deletable": "Apenas uma fatura pendente, em espera ou cancelada, e nunca emitida, pode ser excluída.",
+      "credit_spent": "o cliente já gastou parte do crédito desta fatura. Abra a fatura para ver o valor relevante antes de reembolsá-la ou cancelá-la.",
+      "already_done": "A conta já está nesse estado."
     },
     "export": {
       "btn": "Exportador",
@@ -497,7 +509,8 @@
       "subheading": "Exportar faturas nos formatos CSV, XLSX ou PDF",
       "format": "Formato",
       "date_to": "Data de término",
-      "date_from": "Data de início"
+      "date_from": "Data de início",
+      "too_many": "Esta exportação excede {_max} faturas, o limite deste formato. Por favor, reduza o período ou adicione um filtro."
     },
     "filters": {
       "date_from": "Faturas criadas desde",
@@ -510,6 +523,9 @@
     "deliveredsuccess": "O produto foi entregue com sucesso",
     "deliveryqueued": "A entrega do produto foi colocada na fila de espera com sucesso",
     "not_deliverable": "Apenas um item de uma fatura paga, não entregue, cancelado ou reembolsado, pode ser entregue",
+    "credit_taken_back": "Esta fatura creditou o saldo do cliente: reembolsá-lo ou cancelá-lo assumirá {_amount} sobre esse saldo.",
+    "credit_already_spent": "{_amount} já foram gastos e não serão recuperados: o saldo nunca se torna negativo, e esse montante permanecerá registrado no histórico da fatura.",
+    "not_cancellable": "Apenas um item de uma fatura paga pode ser cancelado. Antes do pagamento, remova a linha do rascunho, ou cancele a fatura e faça-a novamente sem esse item",
     "not_delivered": "O item não foi entregue: seu tipo não é suportado por qualquer extensão, ou outra entrega já está em andamento",
     "notified": "O cliente foi notificado",
     "regenerate_pdf": "Regenerar PDF",
@@ -537,6 +553,10 @@
       "not_in_draft": "A fatura não está em rascunhos",
       "empty": "Nenhum item foi adicionado a esta fatura",
       "set_in_draft": "A fatura agora é editável.",
+      "other_customer": "Este serviço pertence a outro cliente que não o da fatura.",
+      "closed": "Esta fatura não pode mais ser alterada: nenhum serviço pode ser adicionado a ela.",
+      "partly_paid": "Este serviço está na fatura # {_id}, já paga em parte. Esta fatura deve ser paga na íntegra antes de adicionar o serviço a outra.",
+      "renewal_pending": "Este serviço já tem uma renovação pendente na sua fatura # {_id}. Terminar ou cancelar essa renovação antes de adicionar outra.",
       "invoiceserviceinfo": "Uma fatura existente está disponível para este serviço. Ao adicionar este produto, a fatura #{_id} será cancelada.",
       "not_in_pending": "A fatura não está em espera."
     },
@@ -574,6 +594,12 @@
           "draft_invoice": "Fatura em rascunho",
           "send_invoice": "Fatura enviada",
           "paid_invoice": "Pagamento confirmado",
+          "extra_payment": "Pagamento recebido adicional, a ser reembolsado",
+          "balance_returned": "Contabilidade no crédito do cliente",
+          "credit_taken_back": "Crédito da fatura retomado sobre o saldo do cliente",
+          "cancelled_service_renewed": "Renovação paga por serviço cancelado: a ser reembolsado, ou serviço a ser restaurado",
+          "renewal_dropped": "Renovação paga, mas não aplicada, o serviço terminou: a ser reembolsado",
+          "partial_payment": "Pagamento parcial recebido, o resto ainda é devido",
           "failed_invoice": "Pagamento falhado",
           "pending_invoice": "Pagamento pendente",
           "add_line": "Linha adicionada",
@@ -605,6 +631,7 @@
     "payinvoicedescription": "Cobrar de uma fonte do cliente para pagar a conta.",
     "regenerated_pdf_success": "O PDF da fatura foi reproduzido com sucesso.",
     "edit_not_pending": "Somente as faturas pendentes podem ser alteradas.",
+    "issued_field_locked": "Esta fatura é emitida: este campo não muda mais. Crie um ter para corrigir.",
     "notify_not_pending": "Somente as faturas em espera podem ser notificadas.",
     "notify_sent": "A notificação foi enviada."
   },
@@ -663,6 +690,7 @@
   },
   "settings": {
     "title": "Parâmetros",
+    "page_link_help": "Um endereço completo ou uma página do site (exemplo: /cgu).",
     "core": {
       "title": "Configurações gerais",
       "description": "Parâmetros gerais de CLIENTXCMS (nome, endereço, logotipo, favicon, e-mail)",
@@ -697,11 +725,13 @@
         "title": "Configurações globais",
         "success": "As configurações na área do cliente foram salvas com sucesso.",
         "description": "Configurações da Área do Cliente",
+        "timezone_pending": "{_saved} foi gravado, mas nunca foi aplicado, o aplicativo usa {_current}. Para aplicá-lo, selecione-o da lista e, em seguida, salve.",
         "fields": {
           "app_name": "Nome da área do cliente",
           "app_env": "Área do cliente Ambiente",
           "app_debug": "Modo de depuração",
           "app_timezone": "Fuso horário",
+          "app_timezone_help": "Alterar o fuso de fuso retarda a leitura de datas já salvas, como prazos e faturas.",
           "app_address": "Endereço da área do cliente (disponível nas faturas)",
           "app_logo": "Logotipo da Área do Cliente",
           "app_favicon": "Área do cliente Favicon",
@@ -716,6 +746,7 @@
         "title": "Configurações de segurança",
         "description": "Configurações de segurança na área do cliente",
         "auth": "Autenticação",
+        "registration": "Inscrição",
         "password_levels": {
           "compatibility": "Compatibilidade – mínimo de 8 caracteres",
           "standard": "Padrão – 12 caracteres, maiúsculas, minúsculas e números",
@@ -749,6 +780,21 @@
             "ovh_sender": "Remetente OVHcloud"
           }
         },
+        "mfa": {
+          "title": "Limites da dupla autenticação",
+          "fields": {
+            "mfa_email_max_attempts": "Testes por código enviado por e-mail",
+            "mfa_email_max_cycles": "Códigos de e-mail esgotados antes da pausa de envio",
+            "mfa_email_cooldown_minutes": "Pausa de envio por e-mail (em minutos)",
+            "mfa_email_code_ttl_minutes": "Validade de um código enviado por e-mail (em minutos)",
+            "mfa_device_max_attempts": "Teste com o aplicativo ou código de emergência antes do bloqueio",
+            "mfa_device_lock_minutes": "Duração do bloqueio (em minutos)",
+            "mfa_sms_daily_cap": "Número máximo de SMS por conta e por dia (0: nenhum envio)",
+            "mfa_sms_code_ttl_minutes": "Validade de um código enviado por SMS (em minutos)",
+            "mfa_trusted_devices_max": "Número máximo de dispositivos de confiança por conta (0: nenhum)",
+            "trust_device_days": "Duração de confiança de um dispositivo (em dias)"
+          }
+        },
         "fields": {
           "admin_prefix": "Prefixo de administração",
           "hash_driver": "Hash Driver",
@@ -760,6 +806,7 @@
           "gdpr_purge_inactive_days": "Número de dias antes de excluir clientes inativos",
           "register_toslink": "Link das Condições Gerais de Utilização para inscrição",
           "register_toslink_help": "Se informado, uma caixa de seleção obrigatória com este link será exibida no formulário de inscrição.",
+          "register_toslink_other": "O link das condições gerais de venda, exibido no pagamento, é definido na página:",
           "allow_registration": "Permitir registro",
           "allow_api_registration": "Permitir o registo pela API do cliente",
           "allow_api_registration_help": "Sem efeito enquanto a API cliente estiver desativada nas configurações da API.",
@@ -772,7 +819,11 @@
           "passkeys_enabled": "Autorizar chaves de acesso para clientes",
           "banned_emails_help": "Separados por vírgulas (por exemplo, mailinator.com, yopmail.com, exemple@example.com)",
           "hash_driver_help": "/!\\ As senhas antigas não serão compatíveis com o novo driver. Você precisa redefinir as senhas de usuário.",
-          "gdpr_purge_inactive_days_help": "Número de dias de inatividade antes da exclusão de dados do cliente (RGPD)."
+          "gdpr_purge_inactive_days_help": "Número de dias de inatividade antes da exclusão de dados do cliente (RGPD).",
+          "gdpr_purge_scheduled": "Eliminar contas de clientes inativas todas as noites",
+          "gdpr_purge_scheduled_help": "Cada cliente é notificado por e-mail 30, 7 e 1 dias antes, e um login anula a remoção. Uma conta com uma fatura paga, uma fatura em espera ou um serviço em andamento é mantida.",
+          "purge_deleted_records": "Excluir permanentemente os itens excluídos que chegaram ao prazo",
+          "purge_deleted_records_help": "{_years} anos após a sua remoção, os ingressos, arquivos e serviços são apagados, e os antigos membros da equipe perdem a sua identidade."
         },
         "success": "As configurações de segurança foram salvas com sucesso."
       }
@@ -806,6 +857,11 @@
         "square": {
           "location_help": "ID de localização Square (encontre-o no Developer Dashboard)",
           "webhook_help": "Assinatura para validar os webhooks (opcional)"
+        },
+        "paypal": {
+          "refused_sandbox": "O PayPal rejeita esses identificadores no modo sandbox. Nada foi salvo: verifique o ID do cliente, o segredo e o modo escolhido.",
+          "refused_live": "O PayPal rejeita esses identificadores no modo real. Nada foi salvo: verifique o ID do cliente, o segredo e o modo escolhido.",
+          "unavailable": "O PayPal não conseguiu verificar esses identificadores.Nada foi salvo: tente novamente em alguns minutos."
         },
         "success": "A configuração do gateway foi salva com êxito."
       }
@@ -888,11 +944,16 @@
     "updated": "As informações foram atualizadas com sucesso.",
     "updated_elements": "Os itens {_counts} foram atualizados com êxito.",
     "no_items_selected": "Nenhum item selecionado",
+    "mass_action_summary": "Elementos atualizados: {_updated}, Elementos rejeitados: {_refused}.",
     "mass_action_failed": "Elemento no {_id} não modificado: {_message}",
     "mass_action_unknown_reason": "Motivo não comunicado"
   },
   "create": "Criar",
   "blanktochange": "Deixe em branco para não mudar",
+  "secret": {
+    "saved": "Um valor é salvo. Deixe vazio para guardá-lo.",
+    "clear": "Excluir o valor registrado"
+  },
   "toggle_password_visibility": "Mostrar ou ocultar a senha",
   "blanktonolimit": "Deixe em branco para não limitar",
   "updatedetails": "Detalhes da atualização",

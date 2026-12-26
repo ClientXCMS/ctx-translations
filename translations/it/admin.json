@@ -9,6 +9,7 @@
   },
   "locales": {
     "translations_saved": "Le traduzioni sono state registrate con successo.",
+    "setting_not_translatable": "L’impostazione “{_setting}” non viene tradotta.",
     "subheading": "Traduzione",
     "title": "Lingue",
     "changedefaulthelp": "È possibile modificare la lingua predefinita nelle impostazioni globali.",
@@ -64,6 +65,7 @@
     "title": "Chiavi API",
     "subheading": "Gestisci tutte le tue chiavi API CLIENTXCMS.",
     "last_used": "Ultima utilizzo",
+    "expired": "Scaduto il {_date}",
     "is_admin": "Permesso amministratore",
     "admin_help": "Le chiavi API degli amministratori hanno accesso a tutte le funzionalità del sistema",
     "create": {
@@ -104,9 +106,12 @@
     "subheading": "Benvenuto nella dashboard di amministrazione",
     "monthly_usage": "Consumo cumulativo del mese",
     "notification_error": "Si è verificato un errore nelle ultime 24 ore nell'invio delle email. Errore: {_message}",
+    "stripe_webhook_secret": "Il segreto del webhook Stripe manca o ha mantenuto il suo valore di esempio. I pagamenti Stripe non vengono confermati automaticamente finché il tuo account Stripe non è registrato nelle impostazioni del gateway.",
     "cron_never_executed": "L'Utilità di pianificazione non sembra mai essere stata eseguita. Controlla la configurazione del lavoro cron.",
     "cron_inactive_since": "Il pianificatore delle attività non risponde più dal {_date}. Assicurarsi che l'attività cron venga eseguita ogni minuto.",
     "cron_task_failed": "L'attività pianificata \"{_task}\" ha fallito il {_date}. Errore: {_message}",
+    "provider_removals_abandoned": "I dati dell'account cancellati non possono essere rimossi da un provider di pagamento ( {_count} ): {_items}. Rimuoverli dallo spazio del provider e quindi eseguire \" php artisan payments {_retry} -removals --done=numero\".",
+    "provider_removals_account": "Conto {_id}",
     "queue_worker_inactive": "L'operatore in coda non risponde da più di 5 minuti.",
     "queue_jobs_blocked": "{_count} attività(s) sono in attesa di esecuzione per più di 15 minuti.",
     "queue_jobs_reserved": "{_count} attività(s) sono riservati da un worker per troppo tempo.",
@@ -454,6 +459,10 @@
   },
   "credit_notes": {
     "title": "Attività",
+    "credit_note": "avere",
+    "issued": "emissioni",
+    "date": "Data di emissione",
+    "refund_for_invoice": "Avere sulla fattura {_number}",
     "issue_credit_note": "Emettere un credito",
     "select_invoice": "Seleziona una fattura",
     "no_invoices": "Nessuna fattura trovata per questo cliente",
@@ -489,7 +498,10 @@
       "complete": "Segna come pagato",
       "refund": "Contrassegna come rimborsato",
       "cancel": "Contrassegna come annullato",
-      "fail": "Contrassegna come non riuscito"
+      "fail": "Contrassegna come non riuscito",
+      "not_deletable": "Solo una fattura in sospeso, in attesa o cancellata, e mai emessa, può essere cancellata",
+      "credit_spent": "il cliente ha già speso una parte del credito di questa fattura. Apri la fattura per vedere l'importo in questione prima di rimborsarla o cancellarla.",
+      "already_done": "La fattura è già in questo stato."
     },
     "export": {
       "btn": "Esportatore",
@@ -497,7 +509,8 @@
       "subheading": "Esporta le fatture in formato CSV, XLSX o PDF",
       "format": "Formato",
       "date_to": "Data di fine",
-      "date_from": "Data di inizio"
+      "date_from": "Data di inizio",
+      "too_many": "Questa esportazione supera {_max} fatture, il limite di questo formato. Si prega di ridurre il periodo o aggiungere un filtro."
     },
     "filters": {
       "date_from": "Fatture create da allora",
@@ -510,6 +523,9 @@
     "deliveredsuccess": "Il prodotto è stato consegnato con successo",
     "deliveryqueued": "La consegna del prodotto è stata messa in coda con successo",
     "not_deliverable": "Solo un articolo di una fattura pagata, non consegnato, annullato o rimborsato, può essere consegnato",
+    "credit_taken_back": "Questa fattura ha accreditato il saldo del cliente: rimborsarlo o cancellarlo prenderà {_amount} su questo saldo.",
+    "credit_already_spent": "{_amount} sono già stati spesi e non saranno ripristinati: il saldo non diventa mai negativo, e questo importo rimarrà registrato nella cronologia della fattura.",
+    "not_cancellable": "Solo un articolo di una fattura pagata può essere annullato. Prima del pagamento, rimuovere la riga dalla scatola, o annullare la fattura e riprodurla senza questo articolo",
     "not_delivered": "L'articolo non è stato consegnato: il suo tipo non è supportato da alcuna estensione, o un'altra consegna è già in corso",
     "notified": "Il cliente è stato avvisato",
     "regenerate_pdf": "Rigenera PDF",
@@ -537,6 +553,10 @@
       "not_in_draft": "La fattura non è in bozza",
       "empty": "Nessun articolo è stato aggiunto a questa fattura",
       "set_in_draft": "La fattura è ora modificabile.",
+      "other_customer": "Questo servizio appartiene a un cliente diverso da quello della fattura.",
+      "closed": "Questa fattura non è più modificabile: nessun servizio può essere aggiunto.",
+      "partly_paid": "Questo servizio è sulla fattura # {_id}, già pagata in parte. Questa fattura deve essere pagata interamente prima di aggiungere il servizio ad un altro.",
+      "renewal_pending": "Questo servizio ha già un rinnovo in attesa sulla fattura # {_id}. Terminare o annullare questo rinnovo prima di aggiungere un altro.",
       "invoiceserviceinfo": "Per questo servizio è disponibile una fattura esistente. Aggiungendo questo prodotto, la fattura #{_id} verrà annullata.",
       "not_in_pending": "La fattura non è in attesa."
     },
@@ -574,6 +594,12 @@
           "draft_invoice": "Fattura in bozza",
           "send_invoice": "Fattura inviata",
           "paid_invoice": "Pagamento confermato",
+          "extra_payment": "Pagamento ricevuto in più, da rimborsare",
+          "balance_returned": "Contabilità sul credito del cliente",
+          "credit_taken_back": "Credito della fattura recuperato sul saldo del cliente",
+          "cancelled_service_renewed": "Rinnovo pagato per un servizio cancellato: da rimborsare, o servizio da ripristinare",
+          "renewal_dropped": "Rinnovo pagato ma non applicato, il servizio è terminato: da rimborsare",
+          "partial_payment": "Pagamento parziale ricevuto, il resto è ancora dovuto",
           "failed_invoice": "Pagamento fallito",
           "pending_invoice": "Pagamento in attesa",
           "add_line": "Riga aggiunta",
@@ -605,6 +631,7 @@
     "payinvoicedescription": "Addebita da una fonte del cliente per pagare la fattura.",
     "regenerated_pdf_success": "Il PDF della fattura è stato rigenerato con successo.",
     "edit_not_pending": "Solo le fatture in attesa possono essere modificate.",
+    "issued_field_locked": "Questa fattura è emessa: questo campo non cambia più. Crea un avere per correggerlo.",
     "notify_not_pending": "Solo le fatture in attesa possono essere notificate.",
     "notify_sent": "La notifica è stata inviata."
   },
@@ -663,6 +690,7 @@
   },
   "settings": {
     "title": "Parametri",
+    "page_link_help": "Un indirizzo completo o una pagina del sito (esempio: /cgu).",
     "core": {
       "title": "Impostazioni generali",
       "description": "Parametri generali di CLIENTXCMS (nome, indirizzo, logo, favicon, mail)",
@@ -697,11 +725,13 @@
         "title": "Impostazioni globali",
         "success": "Le impostazioni nell'area clienti sono state salvate con successo.",
         "description": "Impostazioni Area Clienti",
+        "timezone_pending": "{_saved} era stato registrato ma non è mai stato applicato, l'applicazione utilizza {_current}. Per applicarlo, selezionarlo dall'elenco e poi salvare.",
         "fields": {
           "app_name": "Nome dell'area clienti",
           "app_env": "Area Clienti Ambiente",
           "app_debug": "Modalità di debug",
           "app_timezone": "Fuso orario",
+          "app_timezone_help": "Cambiare fascia ritarda la lettura delle date già salvate, come scadenze e fatture.",
           "app_address": "Indirizzo dell'area clienti (disponibile sulle fatture)",
           "app_logo": "Logo Area Clienti",
           "app_favicon": "Area Clienti Favicon",
@@ -716,6 +746,7 @@
         "title": "Impostazioni di sicurezza",
         "description": "Impostazioni di sicurezza nell'area clienti",
         "auth": "Autenticazione",
+        "registration": "iscrizione",
         "password_levels": {
           "compatibility": "Compatibilità: minimo 8 caratteri",
           "standard": "Standard – 12 caratteri, maiuscole, minuscole e cifre",
@@ -749,6 +780,21 @@
             "ovh_sender": "Mittente OVHcloud"
           }
         },
+        "mfa": {
+          "title": "Limiti della doppia autenticazione",
+          "fields": {
+            "mfa_email_max_attempts": "Test per codice inviato via e-mail",
+            "mfa_email_max_cycles": "Codice di posta elettronica esaurito prima della sospensione delle spedizioni",
+            "mfa_email_cooldown_minutes": "Interruzione degli invii via e-mail (in minuti)",
+            "mfa_email_code_ttl_minutes": "Validità di un codice inviato via e-mail (in minuti)",
+            "mfa_device_max_attempts": "Prova con l'applicazione o un codice di emergenza prima del blocco",
+            "mfa_device_lock_minutes": "Durata del blocco (in minuti)",
+            "mfa_sms_daily_cap": "Numero massimo di SMS per conto e giorno (0: nessun invio)",
+            "mfa_sms_code_ttl_minutes": "Validità di un codice inviato tramite SMS (in minuti)",
+            "mfa_trusted_devices_max": "Numero massimo di dispositivi di fiducia per conto (0: nessun)",
+            "trust_device_days": "Durata di fiducia di un dispositivo (in giorni)"
+          }
+        },
         "fields": {
           "admin_prefix": "Prefisso amministrazione",
           "hash_driver": "Hash Driver",
@@ -760,6 +806,7 @@
           "gdpr_purge_inactive_days": "Numero di giorni prima dell'eliminazione dei clienti inattivi",
           "register_toslink": "Link alle condizioni generali di utilizzo per l'iscrizione",
           "register_toslink_help": "Se inserito, una casella di controllo obbligatoria con questo link viene visualizzata sul modulo di registrazione.",
+          "register_toslink_other": "Il link alle condizioni generali di vendita, visualizzato al pagamento, si regola nella pagina:",
           "allow_registration": "Consenti registrazione",
           "allow_api_registration": "Permettere la registrazione tramite l'API client",
           "allow_api_registration_help": "Senza effetto finché l'API client è disattivata nelle impostazioni dell'API.",
@@ -772,7 +819,11 @@
           "passkeys_enabled": "Autorizzare le chiavi di accesso per i client",
           "banned_emails_help": "Separati da virgole (ad es. mailinator.com, yopmail.com, exemple@example.com)",
           "hash_driver_help": "/!\\ Le vecchie password non saranno compatibili con il nuovo driver. È necessario reimpostare le password degli utenti.",
-          "gdpr_purge_inactive_days_help": "Numero di giorni di inattività prima della cancellazione dei dati dei clienti (RGPD)."
+          "gdpr_purge_inactive_days_help": "Numero di giorni di inattività prima della cancellazione dei dati dei clienti (RGPD).",
+          "gdpr_purge_scheduled": "Rimuovere ogni notte gli account clienti inattivi",
+          "gdpr_purge_scheduled_help": "Ogni cliente viene avvisato tramite e-mail 30, 7 e 1 giorni prima, e un login cancella la cancellazione. Un account con una fattura pagata, una fattura in attesa o un servizio in corso viene mantenuto.",
+          "purge_deleted_records": "Eliminare definitivamente gli elementi cancellati in scadenza",
+          "purge_deleted_records_help": "{_years} anni dopo la cancellazione, i biglietti, i file e i servizi vengono cancellati e gli ex membri del team perdono la loro identità."
         },
         "success": "Le impostazioni di sicurezza sono state salvate correttamente."
       }
@@ -806,6 +857,11 @@
         "square": {
           "location_help": "ID posizione Square (lo trova nel Developer Dashboard)",
           "webhook_help": "Firma per convalidare i webhook (opzionale)"
+        },
+        "paypal": {
+          "refused_sandbox": "PayPal rifiuta questi ID in modalità sandbox. Niente è stato salvato: verifica l'ID del cliente, il segreto e la modalità scelta.",
+          "refused_live": "PayPal rifiuta questi ID in modalità reale. Niente è stato registrato: verifica l'ID del cliente, il segreto e la modalità scelta.",
+          "unavailable": "PayPal non è stato in grado di verificare questi ID. Niente è stato salvato: provare di nuovo in pochi minuti."
         },
         "success": "La configurazione del gateway è stata salvata correttamente."
       }
@@ -888,11 +944,16 @@
     "updated": "Le informazioni sono state aggiornate con successo.",
     "updated_elements": "Gli elementi {_counts} sono stati aggiornati correttamente.",
     "no_items_selected": "Nessun elemento selezionato",
+    "mass_action_summary": "Elementi aggiornati: {_updated}, elementi rifiutati: {_refused}.",
     "mass_action_failed": "Elemento n. {_id} non modificato: {_message}",
     "mass_action_unknown_reason": "Motivo non comunicato"
   },
   "create": "Creare",
   "blanktochange": "Lascia vuoto in modo da non modificare",
+  "secret": {
+    "saved": "Un valore viene salvato. Lascia vuoto per conservarlo.",
+    "clear": "Eliminare il valore registrato"
+  },
   "toggle_password_visibility": "Mostrare o nascondere la password",
   "blanktonolimit": "Lasciare vuoto per non limitare",
   "updatedetails": "Dettagli dell'aggiornamento",

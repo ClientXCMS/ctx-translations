@@ -82,6 +82,7 @@
     "numeric": "De waarde van {_attribute} kan niet groter zijn dan {_max}.",
     "string": "De tekst in {_attribute} mag niet meer dan {_max} tekens bevatten."
   },
+  "max_bytes": "De tekst van {_attribute} is te lang: het mag niet groter zijn dan {_max} bytes, inclusief opmaak.",
   "max_digits": "Het veld {_attribute} mag niet langer zijn dan {_max} cijfers.",
   "mimes": "Het veld {_attribute} moet een bestand zijn van het type: {_values}.",
   "mimetypes": "Het veld {_attribute} moet een bestand zijn van het type: {_values}.",
@@ -101,6 +102,7 @@
   "not_in": "Het geselecteerde veld {_attribute} is ongeldig.",
   "not_regex": "De opmaak van het veld {_attribute} is ongeldig.",
   "numeric": "Het veld {_attribute} moet een getal bevatten.",
+  "page_link": "Het veld {_attribute} moet een http-adres of https-adres zijn, of een pagina van de site die begint met / (bijvoorbeeld /cgu).",
   "password": {
     "letters": "Het veld {_attribute} moet ten minste één letter bevatten.",
     "mixed": "Het veld {_attribute} moet ten minste één hoofdletter en één kleine letter bevatten.",
@@ -117,6 +119,8 @@
   "prohibited_if": "Het veld {_attribute} is verboden als {_other} is ingesteld op {_value}.",
   "prohibited_unless": "Het veld {_attribute} is verboden, tenzij {_other} een van de waarden van {_values} is.",
   "prohibits": "Het veld {_attribute} verbiedt {_other} om aanwezig te zijn.",
+  "public_http_url": "Het veld {_attribute} moet een openbaar http- of https-adres zijn (private, lokale en lokale linkadressen worden niet geaccepteerd).",
+  "public_smtp_host": "Het veld {_attribute} moet een publieke server aangeven (private, lokale en lokale linkadressen worden niet ondersteund).",
   "regex": "De opmaak van het veld {_attribute} is ongeldig.",
   "required": "Het veld {_attribute} is verplicht.",
   "required_array_keys": "Het veld {_attribute} moet de volgende gegevens bevatten: {_values}.",

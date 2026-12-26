@@ -46,6 +46,8 @@
       "balance_changed": "Solde du client modifié de {_old} à {_new} {_reason}",
       "account_verified": "Compte vérifié",
       "password_reset": "Mot de passe réinitialisé",
+      "password_changed": "Mot de passe modifié",
+      "security_question_updated": "Question de sécurité modifiée",
       "two_factor_enabled": "Double authentification activée",
       "two_factor_disabled": "Double authentification désactivée",
       "two_factor_recovery_codes_generated": "Codes de récupération de double authentification générés",
@@ -72,6 +74,7 @@
     },
     "locales": {
       "translations_saved": "Les traductions ont été enregistrées avec succès.",
+      "setting_not_translatable": "Le réglage « {_setting} » ne se traduit pas.",
       "subheading": "Traduction",
       "title": "Langues",
       "changedefaulthelp": "Vous pouvez changer la langue par défaut dans les paramètres globaux.",
@@ -127,6 +130,7 @@
       "title": "Clés API",
       "subheading": "Gérez l'ensemble de vos clés d'API CLIENTXCMS.",
       "last_used": "Dernière utilisation",
+      "expired": "Expirée le {_date}",
       "is_admin": "Permission administrateur",
       "admin_help": "Les clés API administrateurs ont accès à toutes les fonctionnalités du système",
       "create": {
@@ -167,9 +171,12 @@
       "subheading": "Bienvenue sur le tableau de bord de l'administration",
       "monthly_usage": "Consommation cumulée du mois",
       "notification_error": "Une erreur est survenue dans les dernières 24 heures sur l'envoi de mail. Erreur : {_message}",
+      "stripe_webhook_secret": "Le secret de webhook Stripe manque ou a gardé sa valeur d'exemple. Les paiements Stripe ne sont pas confirmés automatiquement tant que celui de votre compte Stripe n'est pas enregistré dans les réglages de la passerelle.",
       "cron_never_executed": "Le planificateur de tâches ne semble jamais avoir été exécuté. Vérifiez la configuration de la tâche cron.",
       "cron_inactive_since": "Le planificateur de tâches ne répond plus depuis le {_date}. Vérifiez que la tâche cron s’exécute chaque minute.",
       "cron_task_failed": "La tâche planifiée « {_task} » a échoué le {_date}. Erreur : {_message}",
+      "provider_removals_abandoned": "Les données de comptes supprimés n’ont pas pu être retirées chez un prestataire de paiement ({_count}) : {_items}. Retirez-les depuis l’espace du prestataire, puis lancez « php artisan payments{_retry}-removals --done=numéro ».",
+      "provider_removals_account": "compte {_id}",
       "queue_worker_inactive": "Le worker de la file d’attente ne répond plus depuis plus de 5 minutes.",
       "queue_jobs_blocked": "{_count} tâche(s) attendent leur exécution depuis plus de 15 minutes.",
       "queue_jobs_reserved": "{_count} tâche(s) sont réservées par un worker depuis trop longtemps.",
@@ -517,6 +524,10 @@
     },
     "credit_notes": {
       "title": "Avoirs",
+      "credit_note": "Avoir",
+      "issued": "Émis",
+      "date": "Date d'émission",
+      "refund_for_invoice": "Avoir sur la facture {_number}",
       "issue_credit_note": "Émettre un avoir",
       "select_invoice": "Sélectionner une facture",
       "no_invoices": "Aucune facture trouvée pour ce client",
@@ -552,7 +563,10 @@
         "complete": "Marquer comme payé",
         "refund": "Marquer comme remboursé",
         "cancel": "Marquer comme annulé",
-        "fail": "Marquer comme échoué"
+        "fail": "Marquer comme échoué",
+        "not_deletable": "seule une facture en brouillon, en attente ou annulée, et jamais émise, peut être supprimée",
+        "credit_spent": "le client a déjà dépensé une partie du crédit de cette facture. Ouvrez la facture pour voir le montant concerné avant de la rembourser ou de l'annuler.",
+        "already_done": "la facture est déjà dans cet état"
       },
       "export": {
         "btn": "Exporter",
@@ -560,7 +574,8 @@
         "subheading": "Exporter les factures au format CSV, XLSX ou PDF",
         "format": "Format",
         "date_to": "Date de fin",
-        "date_from": "Date de début"
+        "date_from": "Date de début",
+        "too_many": "Cet export dépasse {_max} factures, la limite de ce format. Veuillez réduire la période ou ajouter un filtre."
       },
       "filters": {
         "date_from": "Factures créées depuis",
@@ -573,6 +588,9 @@
       "deliveredsuccess": "Le produit a été livré avec succès",
       "deliveryqueued": "La livraison du produit a été mise en file d'attente avec succès",
       "not_deliverable": "Seul un article d'une facture payée, ni livré, ni annulé, ni remboursé, peut être livré",
+      "credit_taken_back": "Cette facture a crédité le solde du client : la rembourser ou l'annuler reprendra {_amount} sur ce solde.",
+      "credit_already_spent": "{_amount} ont déjà été dépensés et ne seront pas repris : le solde ne devient jamais négatif, et ce montant restera noté dans l'historique de la facture.",
+      "not_cancellable": "Seul un article d'une facture payée peut être annulé. Avant le paiement, supprimez la ligne du brouillon, ou annulez la facture et refaites-la sans cet article",
       "not_delivered": "L'article n'a pas été livré : son type n'est pris en charge par aucune extension, ou une autre livraison est déjà en cours",
       "notified": "Le client a été notifié",
       "regenerate_pdf": "Régénérer le PDF",
@@ -600,6 +618,10 @@
         "not_in_draft": "La facture n'est pas en brouillons",
         "empty": "Aucun article n'a été ajouté à cette facture",
         "set_in_draft": "La facture est désormais éditable.",
+        "other_customer": "Ce service appartient à un autre client que celui de la facture.",
+        "closed": "Cette facture n'est plus modifiable : aucun service ne peut y être ajouté.",
+        "partly_paid": "Ce service est sur la facture #{_id}, déjà réglée en partie. Cette facture doit être réglée en totalité avant d'ajouter le service à une autre.",
+        "renewal_pending": "Ce service a déjà un renouvellement en attente sur la facture #{_id}. Terminez ou annulez ce renouvellement avant d'en ajouter un autre.",
         "invoiceserviceinfo": "Une facture déjà existante est disponible pour ce service. En ajoutant ce produit, la facture #{_id} sera annulée.",
         "not_in_pending": "La facture n'est pas en attente."
       },
@@ -637,6 +659,12 @@
             "draft_invoice": "Facture en brouillon",
             "send_invoice": "Facture envoyée",
             "paid_invoice": "Paiement confirmé",
+            "extra_payment": "Paiement reçu en plus, à rembourser",
+            "balance_returned": "Acompte rendu sur le crédit du client",
+            "credit_taken_back": "Crédit de la facture repris sur le solde du client",
+            "cancelled_service_renewed": "Renouvellement payé pour un service annulé : à rembourser, ou service à rétablir",
+            "renewal_dropped": "Renouvellement payé mais non appliqué, le service est terminé : à rembourser",
+            "partial_payment": "Paiement partiel reçu, le reste est encore dû",
             "failed_invoice": "Paiement échoué",
             "pending_invoice": "Paiement en attente",
             "add_line": "Ligne ajoutée",
@@ -668,6 +696,7 @@
       "payinvoicedescription": "Débitez à partir d'une source du client pour payer la facture.",
       "regenerated_pdf_success": "Le PDF de la facture a été régénéré avec succès.",
       "edit_not_pending": "Seules les factures en attente peuvent être modifiées.",
+      "issued_field_locked": "Cette facture est émise : ce champ ne change plus. Créez un avoir pour la corriger.",
       "notify_not_pending": "Seules les factures en attente peuvent être notifiées.",
       "notify_sent": "La notification a été envoyée."
     },
@@ -726,6 +755,7 @@
     },
     "settings": {
       "title": "Paramètres",
+      "page_link_help": "Une adresse complète ou une page du site (exemple : /cgu).",
       "core": {
         "title": "Paramètres généraux",
         "description": "Paramètres généraux de CLIENTXCMS (nom, adresse, logo, favicon, mail)",
@@ -760,11 +790,13 @@
           "title": "Paramètres globaux",
           "success": "Les paramètres globaux ont été enregistrés avec succès.",
           "description": "Paramètres généraux de l’espace client (nom, adresse, logo, favicon, etc.)",
+          "timezone_pending": "{_saved} avait été enregistré mais n'a jamais été appliqué, l'application utilise {_current}. Pour l'appliquer, choisissez-le dans la liste puis enregistrez.",
           "fields": {
             "app_name": "Nom de l'espace client",
             "app_env": "Environnement de l'espace client",
             "app_debug": "Mode debug",
             "app_timezone": "Fuseau horaire",
+            "app_timezone_help": "Changer de fuseau décale la lecture des dates déjà enregistrées, comme les échéances et les factures. Elles ne sont pas converties.",
             "app_address": "Adresse de l'espace client (disponible sur les factures)",
             "app_logo": "Logo de l'espace client",
             "app_favicon": "Favicon de l'espace client",
@@ -779,6 +811,7 @@
           "title": "Paramètres de sécurité",
           "description": "Configurez les options de sécurité, y compris les politiques de mot de passe, les restrictions d’accès et les options d’inscription",
           "auth": "Authentification",
+          "registration": "Inscription",
           "password_levels": {
             "compatibility": "Compatibilité — 8 caractères minimum",
             "standard": "Standard — 12 caractères, majuscules, minuscules et chiffres",
@@ -812,6 +845,21 @@
               "ovh_sender": "Expéditeur OVHcloud"
             }
           },
+          "mfa": {
+            "title": "Limites de la double authentification",
+            "fields": {
+              "mfa_email_max_attempts": "Essais par code envoyé par e-mail",
+              "mfa_email_max_cycles": "Codes par e-mail épuisés avant la pause des envois",
+              "mfa_email_cooldown_minutes": "Pause des envois par e-mail (en minutes)",
+              "mfa_email_code_ttl_minutes": "Validité d'un code envoyé par e-mail (en minutes)",
+              "mfa_device_max_attempts": "Essais avec l'application ou un code de secours avant le verrouillage",
+              "mfa_device_lock_minutes": "Durée du verrouillage (en minutes)",
+              "mfa_sms_daily_cap": "Nombre maximal de SMS par compte et par jour (0 : aucun envoi)",
+              "mfa_sms_code_ttl_minutes": "Validité d'un code envoyé par SMS (en minutes)",
+              "mfa_trusted_devices_max": "Nombre maximal d'appareils de confiance par compte (0 : aucun)",
+              "trust_device_days": "Durée de confiance d'un appareil (en jours)"
+            }
+          },
           "fields": {
             "admin_prefix": "Préfixe de l'administration",
             "hash_driver": "Driver de hash",
@@ -823,6 +871,7 @@
             "gdpr_purge_inactive_days": "Nombre de jours avant suppression des clients inactifs",
             "register_toslink": "Lien des conditions générales d'utilisation à l'inscription",
             "register_toslink_help": "Si renseigné, une case à cocher obligatoire avec ce lien s'affiche sur le formulaire d'inscription.",
+            "register_toslink_other": "Le lien des conditions générales de vente, affiché au paiement, se règle dans la page :",
             "allow_registration": "Autoriser l'inscription",
             "allow_api_registration": "Autoriser l'inscription par l'API client",
             "allow_api_registration_help": "Sans effet tant que l'API client est désactivée dans les réglages de l'API.",
@@ -835,7 +884,11 @@
             "passkeys_enabled": "Autoriser les clés d’accès pour les clients",
             "banned_emails_help": "Séparés par des virgules (exemple : mailinator.com, yopmail.com, exemple@example.com)",
             "hash_driver_help": "/!\\ Les anciens mots de passe ne seront pas compatibles avec le nouveau driver. Vous devez réinitialiser les mots de passe des utilisateurs.",
-            "gdpr_purge_inactive_days_help": "Nombre de jours d'inactivité avant la purge des données clients (RGPD)."
+            "gdpr_purge_inactive_days_help": "Nombre de jours d'inactivité avant la purge des données clients (RGPD).",
+            "gdpr_purge_scheduled": "Supprimer chaque nuit les comptes clients inactifs",
+            "gdpr_purge_scheduled_help": "Chaque client est prévenu par courriel 30, 7 et 1 jours avant, et une connexion annule la suppression. Un compte avec une facture payée, une facture en attente ou un service en cours est conservé.",
+            "purge_deleted_records": "Effacer définitivement les éléments supprimés arrivés à échéance",
+            "purge_deleted_records_help": "{_years} ans après leur suppression, les tickets, leurs fichiers et les services sont effacés, et les anciens membres de l'équipe perdent leur identité. Les factures sont toujours conservées."
           },
           "success": "Les paramètres de sécurité ont été enregistrés avec succès."
         }
@@ -869,6 +922,11 @@
           "square": {
             "location_help": "ID de localisation Square (trouvez-le dans le Developer Dashboard)",
             "webhook_help": "Signature pour valider les webhooks (optionnel)"
+          },
+          "paypal": {
+            "refused_sandbox": "PayPal refuse ces identifiants en mode sandbox. Rien n'a été enregistré : vérifiez l'ID client, le secret et le mode choisi.",
+            "refused_live": "PayPal refuse ces identifiants en mode réel. Rien n'a été enregistré : vérifiez l'ID client, le secret et le mode choisi.",
+            "unavailable": "PayPal n'a pas pu vérifier ces identifiants. Rien n'a été enregistré : réessayez dans quelques minutes."
           },
           "success": "La configuration de la passerelle a été enregistrée avec succès."
         }
@@ -951,11 +1009,16 @@
       "updated": "Les informations ont été mises à jour avec succès.",
       "updated_elements": "Les {_counts} éléments ont été mis à jour avec succès.",
       "no_items_selected": "Aucun élément sélectionné",
+      "mass_action_summary": "Éléments mis à jour : {_updated}, éléments refusés : {_refused}.",
       "mass_action_failed": "Élément n° {_id} non modifié : {_message}",
       "mass_action_unknown_reason": "motif non communiqué"
     },
     "create": "Créer",
     "blanktochange": "Laissez vide pour ne pas changer",
+    "secret": {
+      "saved": "Une valeur est enregistrée. Laissez vide pour la garder.",
+      "clear": "Effacer la valeur enregistrée"
+    },
     "toggle_password_visibility": "Afficher ou masquer le mot de passe",
     "blanktonolimit": "Laissez vide pour ne pas limiter",
     "updatedetails": "Mettre à jour les détails",
@@ -992,6 +1055,10 @@
   "lang.fr.auth": {
     "failed": "Ces identifiants ne correspondent pas à nos enregistrements.",
     "password": "Le mot de passe est incorrect",
+    "captcha": {
+      "invalid": "La vérification anti-robot n'a pas abouti. Recommencez-la, puis renvoyez le formulaire.",
+      "unavailable": "Le service de vérification anti-robot ne répond pas pour le moment. Réessayez dans quelques instants."
+    },
     "throttle": "Tentatives de connexion trop nombreuses. Veuillez essayer de nouveau dans {_seconds} secondes.",
     "signed_in_as": "Connecté en tant que",
     "login": {
@@ -1008,7 +1075,8 @@
       "btn": "Confirmer",
       "title": "Confirmer le mot de passe",
       "heading": "Confirmer le mot de passe",
-      "subheading": "Pour des raisons de sécurité, veuillez confirmer votre mot de passe pour continuer."
+      "subheading": "Pour des raisons de sécurité, veuillez confirmer votre mot de passe pour continuer.",
+      "not_saved": "Votre demande n'a pas été enregistrée. Confirmez votre mot de passe, puis recommencez."
     },
     "confirm_register": {
       "heading": "Vérification de l'adresse e-mail",
@@ -1113,10 +1181,23 @@
         "success": "Les paramètres de facturation ont été enregistrés avec succès.",
         "webhookoncheckout": "Webhook au checkout",
         "tax": "Gestion de la TVA",
+        "vat_rates": {
+          "country": "Pays (code à deux lettres)",
+          "rate": "Taux (en %)",
+          "from": "Date d'effet",
+          "source": "Source",
+          "unlisted": "Taux des autres pays (en %)",
+          "unlisted_help": "S'applique aux clients d'un pays absent de la liste des taux, par exemple hors de l'Union européenne. Saisissez 0 pour ne pas facturer de TVA à ces clients.",
+          "in_force": "Taux en vigueur aujourd'hui, par pays",
+          "corrections": "Corriger ou ajouter un taux",
+          "corrections_help": "Pour un même pays, le taux dont la date d'effet est la plus récente s'applique, dès le jour indiqué. Videz une ligne pour la retirer. Enregistrez pour obtenir de nouvelles lignes. Les factures déjà créées gardent leur taux.",
+          "field_of_line": "{_field}, ligne {_line}"
+        },
         "fields": {
           "store_vat_enabled": "Activer la TVA",
           "customermustbeconfirmed": "Le client doit être confirmé pour commander",
           "toslink": "Lien des conditions générales de vente",
+          "toslink_other": "Le lien des conditions générales d'utilisation, affiché à l'inscription, se règle dans la page :",
           "invoice_prefix": "Préfixe des factures",
           "billing_mode": "Mode de facturation",
           "billing_modes": {
@@ -1132,9 +1213,10 @@
             "delete": "Supprimer",
             "cancel": "Annuler"
           },
-          "vat_default_country": "Pays par défaut pour la TVA",
+          "store_fixed_vat_rate": "Taux de TVA fixe (en %)",
           "rates": {
             "title": "Taux de TVA",
+            "help": "Les règles s’appliquent dans cet ordre : le taux propre du client (métadonnée vat_percent), son exonération (métadonnée vat_disabled), le taux fixe, puis le taux de son pays. Les factures déjà émises ne changent pas.",
             "vat_rate_by_country": "Taux de TVA par pays du client",
             "vat_rate_fixed": "Taux de TVA fixe",
             "vat_rate_by_company_country": "Taux de TVA du pays de l'entreprise payante (sinon pays du client)"
@@ -1197,6 +1279,7 @@
       "details": "Détails de la facture",
       "index": "Mes factures",
       "paymethod": "Moyen de paiement",
+      "paymethod_other": "Autre moyen de paiement",
       "index_description": "Vous trouverez ci-dessous la liste de vos factures.",
       "identifier": "Identifiant de la facture",
       "filters": {
@@ -1222,11 +1305,14 @@
         "setting_fielddescription": "Informations bancaires à afficher sur la facture",
         "flash": "Veuillez effectuer le paiement sur le compte bancaire indiqué sur la facture. Votre commande sera traitée une fois le paiement reçu."
       },
+      "amount_due": "Reste à payer",
       "balance": {
         "success": "Le solde a été utilisé pour payer la facture.",
         "balance_addition": "Ajout de solde à la facture",
         "balance_addition_description": "Ajout de {_amount} déduite de la facture.",
         "title": "Crédit",
+        "returned": "l’annulation de la facture {_number}",
+        "taken_back": "la reprise du crédit de la facture {_number}",
         "balance_not_enough": "Le solde n'est pas suffisant pour l'ajouter à la facture.",
         "disabled": "Le paiement par solde est désactivé.",
         "exceeds_total": "Le montant du solde utilisé dépasse le total de la facture.",
@@ -1279,6 +1365,7 @@
       "show": "Détails du service",
       "upgradeservice": "Améliorer le service",
       "renewbtn": "Renouveler le service",
+      "price_unavailable": "Prix non disponible",
       "managebtn": "Gérer le service",
       "manageoptions": "Options du service",
       "expire_date": "Date d'expiration",
@@ -1485,6 +1572,16 @@
         "already_enabled": "La double authentification est déjà activée.",
         "not_enabled": "La double authentification n'est pas activée."
       },
+      "api_accesses": {
+        "title": "Accès par l'API",
+        "description": "Les applications connectées à votre compte. Révoquez un accès que vous n'utilisez plus : l'application devra se reconnecter.",
+        "connection": "Connexion par l'API",
+        "created": "Création :",
+        "last_used": "Dernière utilisation :",
+        "expires": "Fin :",
+        "revoke": "Révoquer",
+        "revoked": "L'accès a été révoqué."
+      },
       "changepassword": "Votre mot de passe a été modifié avec succès.",
       "security_question_removed": "La question de sécurité a été supprimée."
     },
@@ -1573,8 +1670,8 @@
       "service_suspended": "Le service est suspendu",
       "power_success": "L'action a été effectuée avec succès",
       "power_error": "Une erreur est survenue lors de l'exécution de l'action",
-      "email_not_verified": "Votre adresse email n'est pas vérifiée. &nbsp;<a href=\"{_url}\">Cliquez ici</a>&nbsp; pour recevoir un nouveau lien de vérification.",
-      "service_not_paid": "La facture de renouvellement est disponible. &nbsp;<a href=\"{_url}\">Cliquez ici</a>&nbsp; pour la payer et éviter une interruption.",
+      "email_not_verified": "Votre adresse email n'est pas vérifiée. <a href=\"{_url}\">Cliquez ici</a> pour recevoir un nouveau lien de vérification.",
+      "service_not_paid": "La facture de renouvellement est disponible. <a href=\"{_url}\">Cliquez ici</a> pour la payer et éviter une interruption.",
       "email_verification_sent": "Un nouveau lien de vérification a été envoyé à votre adresse email.",
       "internalerror": "Une erreur interne est survenue lors de l'affichage du service",
       "cannot_renew": "Ce service ne peut pas être renouvelé",
@@ -1694,10 +1791,12 @@
       "vat_number_validated": "Confirmé par VIES le {_date}.",
       "vat_number_unvalidated": "Non confirmé par VIES : le numéro ne détermine pas le pays de l’entreprise.",
       "vat_number_invalid": "Ce numéro de TVA intracommunautaire n’est pas reconnu par le service VIES de la Commission européenne. Vérifiez-le ou laissez le champ vide.",
+      "vat_number_throttled": "Trop de numéros de TVA vérifiés. Réessayez dans {_minutes} minute(s), ou laissez le champ vide.",
       "tax_registration_number": "Identifiant fiscal local",
       "company_country": "Pays de l’entreprise",
       "company_country_help": "Pays dont la TVA s’applique lorsque ce mode est activé. Renseigné automatiquement depuis le numéro de TVA confirmé par VIES ; choisissez un pays pour le forcer, ou laissez vide pour utiliser le pays du numéro confirmé, à défaut celui du compte.",
       "vat_applied": "TVA appliquée : {_country} ({_rate} %)",
+      "reverse_charge": "Vos factures sont émises sans TVA : votre entreprise la déclare elle-même dans son pays (autoliquidation).",
       "tax_subject_status": "Situation fiscale de l’association",
       "tax_subject_status_help": "Cette information détermine si la transaction relève de la facturation électronique ou de l’e-reporting.",
       "tax_status_unknown": "Je ne sais pas encore",
@@ -1821,7 +1920,9 @@
       "credit_note": "Avoir émis",
       "payment": "Encaissement",
       "refund": "Remboursement"
-    }
+    },
+    "currency_outside_report": "Facture en {_currency}, hors de l’e-reporting établi en {_report}. Déclarez-la avec votre comptable.",
+    "reverse_charge": "Autoliquidation : TVA due par le preneur (articles 44 et 196 de la directive 2006/112/CE)."
   },
   "lang.fr.errors": {
     "common": {
@@ -1968,9 +2069,11 @@
       "extension_version_not_compatible": "La version de l'extension {_extension} ({_current}) n'est pas compatible avec la version requise ({_version}).",
       "cache_cleared": "Le cache a été vidé avec succès.",
       "enabled": "L'extension a été activée avec succès.",
+      "enabled_database_failed": "L'extension est activée, mais ses migrations ou ses données de base n'ont pas pu être appliquées. Consultez les journaux, rechargez la page, puis désactivez et réactivez l'extension.",
       "disabled": "L'extension a été désactivée avec succès.",
       "updated": "L'extension a été mise à jour avec succès.",
       "update_failed": "L'installation ou la mise à jour de l'extension a échoué.",
+      "updated_database_failed": "L'extension a été mise à jour, mais ses migrations ou ses données de base n'ont pas pu être appliquées. Consultez les journaux, puis relancez la mise à jour.",
       "uninstalled": "L'extension a été désinstallée avec succès.",
       "uninstall_must_disable_first": "L'extension doit être désactivée avant d'être désinstallée.",
       "uninstall_failed": "La désinstallation a échoué."
@@ -2270,6 +2373,7 @@
       "staff": "Personnel",
       "ticket_closed_reply": "Impossible de répondre à un ticket fermé.",
       "ticket_created": "Votre ticket a été créé.",
+      "ticket_reply_too_soon": "Vous venez d'envoyer un message. Patientez quelques secondes avant d'en envoyer un autre.",
       "ticket_message_cannot_edit": "Ce message ne peut pas être modifié."
     },
     "admin": {
@@ -2659,6 +2763,7 @@
     "staff_permissions": "Permissions du personnel",
     "manage_api_keys": "Gérer les clés API",
     "manage_subdomains_hosts": "Gérer les sous-domaines hôtes",
+    "manage_domain_tlds": "Gérer les extensions de domaines",
     "manage_update": "Mettre à jour CLIENTXCMS",
     "manage_backups": "Gérer les sauvegardes",
     "subusers": {
@@ -3024,6 +3129,7 @@
     "www_root": "Répertoire racine du site web",
     "ip_addresses": "Adresses IP",
     "unlimited": "Illimité",
+    "no_end_date": "Sans date de fin",
     "traffic": "Trafic",
     "active_services": "Services actifs",
     "domains": "Domaines",
@@ -3275,6 +3381,9 @@
         "type": "Type de serveur",
         "credentials_required": "Pour changer l'adresse ou le nom d'hôte de ce serveur, saisissez à nouveau l'identifiant et le mot de passe : ceux enregistrés ne sont jamais envoyés vers une autre destination.",
         "target_not_allowed": "Cette adresse ne peut pas être testée : les adresses de la machine elle-même, lien-local et réservées sont refusées. Une adresse de réseau privé reste acceptée.",
+        "certificate_not_verified": "Le certificat du panel n'a pas pu être vérifié ({_reason}). Installez un certificat reconnu, ou acceptez un certificat non vérifié dans la fiche du serveur.",
+        "accept_unverified_certificate": "Accepter un certificat non vérifié",
+        "accept_unverified_certificate_help": "À cocher seulement si le panel utilise un certificat auto-signé : son identité n'est alors plus contrôlée. Un module qui n'utilise pas encore le client HTTP du cœur peut ne pas tenir compte de ce choix.",
         "show": {
           "title": "Fiche serveur {_name}",
           "subheading": "Voici les informations liées à ce serveur créé le {_date}"
@@ -3335,14 +3444,21 @@
           "enable_expiration_success": "L’expiration automatique et ses notifications ont été réactivées."
         },
         "title": "Services",
+        "server_errors": {
+          "title": "Services à reprendre",
+          "filter": "Erreur du serveur",
+          "option": "À reprendre par l'équipe"
+        },
         "add_days": "Ajouter des jours",
         "sub_days": "Soustraire des jours",
         "tab_not_found": "Impossible de trouver l'onglet",
         "add_days_question": "Combien de jours voulez-vous ajouter ?",
         "sub_days_question": "Combien de jours voulez-vous soustraire ?",
+        "invalid_days": "le nombre de jours doit être un nombre entier supérieur à zéro",
         "invalid_product_type": "Type de service invalide. Vous avez demandé un produit de type {_product} et sélectionné un type {_type}. Veuillez choisir un même type.",
         "expired": "Ce service a expiré ou est terminé.",
         "delete_failed": "Impossible de supprimer le service sur le serveur : {_error}",
+        "delete_refused": "Service gardé, son serveur refuse de le terminer : {_error}. Pour le supprimer quand même, terminez-le d'abord depuis sa fiche.",
         "imported": "Service importé avec succès",
         "pricing_custom": "Le prix doit être configuré manuellement pour ce service. Vous pouvez le modifier plus tard.",
         "pricing_custom2": "Le prix est configuré manuellement pour ce service. Celui ci permet d'autoriser ou non des cycles de facturation.",
@@ -3358,6 +3474,7 @@
           "new": "Créer un nouveau service",
           "tabs_label": "Mode de création du service",
           "created": "Le service a été créé avec succès",
+          "not_delivered": "Le service a été créé, mais sa livraison a échoué : {_error}",
           "created_pending": "Le service a été créé. Il reste en attente jusqu'à sa livraison par un membre de l'équipe autorisé à livrer les services."
         },
         "show": {
@@ -3368,6 +3485,7 @@
           "description_help": "Vous pouvez ajouter une description pour ce service. Elle sera visible par le client sur son espace.",
           "notes_help": "Vous pouvez ajouter une note pour ce service. Elle ne sera pas visible par le client.",
           "title": "Fiche service {_name}",
+          "customer_locked": "Le client d'un service ne se change pas depuis sa fiche.",
           "max_renewals": "Renouvellements maximum",
           "activate_requires_delivery": "Seul un membre de l'équipe autorisé à livrer les services peut passer un service à l'état actif.",
           "subheading": "Voici les informations liées au service de {_owner} créé le {_date}",
@@ -3383,7 +3501,24 @@
           "btn2": "Émettre la facture",
           "remove": "Retirer la facture",
           "removed": "La facture a été retirée avec succès",
-          "fromexistinginvoice": "Ajouter sur une facture existante en attente"
+          "no_price": "Ce service n'a pas de prix en {_currency}, sa monnaie. Renseignez le prix du service, ou celui de son produit dans cette monnaie.",
+          "cancelled": "Ce service est annulé ou va l'être. Rétablissez-le avant de facturer son renouvellement.",
+          "fromexistinginvoice": "Ajouter sur une facture existante en attente",
+          "refused": {
+            "title": "Renouvellement refusé par le serveur",
+            "help": "Le client a payé et la date d'expiration a avancé ici, mais le serveur n'a pas appliqué le renouvellement. Relancer appelle de nouveau le serveur, sans nouvelle facture et sans modifier la date d'expiration.",
+            "reason": "Dernière réponse le {_date}, renouvellements en attente : {_count}. Motif : {_error}",
+            "retry": "Relancer le renouvellement",
+            "retried": "Le serveur a appliqué la demande.",
+            "failed": "Le serveur a de nouveau refusé : {_error}",
+            "none": "Rien à relancer pour ce service.",
+            "end_date_title": "Date d'expiration refusée par le serveur",
+            "end_date_help": "La date d'expiration saisie est enregistrée ici, mais le serveur ne l'a pas appliquée. Relancer la lui envoie de nouveau, sans la modifier.",
+            "end_date_reason": "Dernière réponse le {_date}. Motif : {_error}",
+            "end_date_retry": "Renvoyer la date au serveur",
+            "end_date_saved": "La date d'expiration est enregistrée, mais le serveur l'a refusée : {_error}",
+            "in_progress": "Une relance est déjà en cours pour ce service."
+          }
         },
         "configoptions": {
           "btn": "Options du service",
@@ -3393,6 +3528,7 @@
         "upgrade": {
           "btn": "Amélioration du service",
           "success": "Le service a été amélioré avec succès.",
+          "failed": "Le service n'a pas été amélioré : {_error}",
           "makeupgrade": "Améliorer le service",
           "upgrade_type": "Type d'amélioration",
           "upgrade_types": {
@@ -3505,6 +3641,7 @@
         "use_owndomain": "Utiliser un domaine existant"
       },
       "configoptions_services": {
+        "no_price": "L'option « {_option} » n'a pas de prix en {_currency}, la monnaie du service.",
         "title": "Options de configuration des services",
         "subheading": "Définissez les options supplémentaires disponibles pour les services de vos clients, incluant les personnalisations et les modules d'approvisionnement.",
         "show": {
@@ -3786,6 +3923,7 @@
       "numeric": "La valeur de {_attribute} ne peut pas être supérieure à {_max}.",
       "string": "Le texte de {_attribute} ne peut pas contenir plus de {_max} caractères."
     },
+    "max_bytes": "Le texte de {_attribute} est trop long : il ne peut pas dépasser {_max} octets, mise en forme comprise.",
     "max_digits": "Le champ {_attribute} ne doit pas avoir plus de {_max} chiffres.",
     "mimes": "Le champ {_attribute} doit être un fichier de type : {_values}.",
     "mimetypes": "Le champ {_attribute} doit être un fichier de type : {_values}.",
@@ -3805,6 +3943,7 @@
     "not_in": "Le champ {_attribute} sélectionné n'est pas valide.",
     "not_regex": "Le format du champ {_attribute} n'est pas valide.",
     "numeric": "Le champ {_attribute} doit contenir un nombre.",
+    "page_link": "Le champ {_attribute} doit être une adresse http ou https, ou une page du site qui commence par / (exemple : /cgu).",
     "password": {
       "letters": "Le champ {_attribute} doit contenir au moins une lettre.",
       "mixed": "Le champ {_attribute} doit contenir au moins une majuscule et une minuscule.",
@@ -3821,6 +3960,8 @@
     "prohibited_if": "Le champ {_attribute} est interdit quand {_other} a la valeur {_value}.",
     "prohibited_unless": "Le champ {_attribute} est interdit à moins que {_other} est l'une des valeurs {_values}.",
     "prohibits": "Le champ {_attribute} interdit {_other} d'être présent.",
+    "public_http_url": "Le champ {_attribute} doit être une adresse http ou https publique (les adresses privées, locales et de lien local ne sont pas acceptées).",
+    "public_smtp_host": "Le champ {_attribute} doit désigner un serveur public (les adresses privées, locales et de lien local ne sont pas acceptées).",
     "regex": "Le format du champ {_attribute} est invalide.",
     "required": "Le champ {_attribute} est obligatoire.",
     "required_array_keys": "Le champ {_attribute} doit contenir des entrées pour : {_values}.",

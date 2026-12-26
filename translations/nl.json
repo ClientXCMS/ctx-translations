@@ -46,6 +46,8 @@
       "balance_changed": "Klantsaldo gewijzigd van {_old} naar {_new} {_reason}",
       "account_verified": "Geverifieerd account",
       "password_reset": "Wachtwoord opnieuw instellen",
+      "password_changed": "Passwoord gewijzigd",
+      "security_question_updated": "Gewijzigde veiligheidsvraag",
       "two_factor_enabled": "Tweefactorauthenticatie ingeschakeld",
       "two_factor_disabled": "Tweefactorauthenticatie uitgeschakeld",
       "two_factor_recovery_codes_generated": "Herstelcodes voor tweefactorauthenticatie gegenereerd",
@@ -72,6 +74,7 @@
     },
     "locales": {
       "translations_saved": "De vertalingen werden met succes opgenomen.",
+      "setting_not_translatable": "De instelling “{_setting}” wordt niet vertaald.",
       "subheading": "Vertaling",
       "title": "Talen",
       "changedefaulthelp": "U kunt de standaardtaal wijzigen in de algemene instellingen.",
@@ -127,6 +130,7 @@
       "title": "API-sleutels",
       "subheading": "Beheer al uw CLIENTXCMS API-sleutels.",
       "last_used": "Laatste gebruik",
+      "expired": "Verlopen van de {_date}",
       "is_admin": "Administratieve toestemming",
       "admin_help": "Beheer API-sleutels hebben toegang tot alle functies van het systeem.",
       "create": {
@@ -167,9 +171,12 @@
       "subheading": "Welkom op het beheerdersdashboard",
       "monthly_usage": "Cumulatief verbruik van de maand",
       "notification_error": "In de afgelopen 24 uur is er een fout opgetreden bij het verzenden van e-mails. Fout: {_message}",
+      "stripe_webhook_secret": "Stripe webhook-geheim ontbreekt of heeft zijn voorbeeldwaarde behouden. Stripe-betalingen worden niet automatisch bevestigd zolang uw Stripe-account niet is opgeslagen in de gateway-instellingen.",
       "cron_never_executed": "Taakplanner lijkt nooit te zijn uitgevoerd. Controleer de cronjob-configuratie.",
       "cron_inactive_since": "De taakplanner reageert niet meer vanaf {_date}. Controleer of de taak cron elke minuut wordt uitgevoerd.",
       "cron_task_failed": "De geplande taak “{_task}” mislukt de {_date}. Fout: {_message}",
+      "provider_removals_abandoned": "De gegevens van de verwijderde accounts konden niet worden verwijderd bij een betalingsdienstaanbieder ( {_count} ): {_items}. Verwijder ze uit de providerruimte en start vervolgens \"php artisan payments {_retry} -removals --done=nummer\".",
+      "provider_removals_account": "rekening {_id}",
       "queue_worker_inactive": "De wachtrijmedewerker heeft langer dan 5 minuten niet gereageerd.",
       "queue_jobs_blocked": "{_count} taak(s) wachten langer dan 15 minuten op hun uitvoering.",
       "queue_jobs_reserved": "{_count} taak(s) zijn gereserveerd door een worker te lang.",
@@ -517,6 +524,10 @@
     },
     "credit_notes": {
       "title": "Activa",
+      "credit_note": "hebben",
+      "issued": "uitgegeven",
+      "date": "Datum van uitzending",
+      "refund_for_invoice": "Heb op de factuur {_number}",
       "issue_credit_note": "Geef een krediet uit",
       "select_invoice": "Selecteer een factuur",
       "no_invoices": "Geen facturen gevonden voor deze klant",
@@ -552,7 +563,10 @@
         "complete": "Markeren als betaald",
         "refund": "Markeren als terugbetaald",
         "cancel": "Markeren als geannuleerd",
-        "fail": "Markeren als mislukt"
+        "fail": "Markeren als mislukt",
+        "not_deletable": "Alleen een factuur in afwachting of geannuleerd en nooit uitgegeven, kan worden verwijderd.",
+        "credit_spent": "de klant heeft al een deel van het krediet van deze factuur besteed. Open de factuur om het betrokken bedrag te bekijken voordat u het terugbetaalt of annuleert.",
+        "already_done": "De factuur staat al in deze staat."
       },
       "export": {
         "btn": "Exporteur",
@@ -560,7 +574,8 @@
         "subheading": "Exporteer de facturen in CSV-, XLSX- of PDF-formaat",
         "format": "Formaat",
         "date_to": "Einddatum",
-        "date_from": "Startdatum"
+        "date_from": "Startdatum",
+        "too_many": "Deze export overschrijdt {_max} facturen, de limiet van dit formaat."
       },
       "filters": {
         "date_from": "Facturen aangemaakt sindsdien",
@@ -573,6 +588,9 @@
       "deliveredsuccess": "Het product is succesvol afgeleverd",
       "deliveryqueued": "De levering van het product is succesvol in de wachtrij geplaatst",
       "not_deliverable": "Alleen een artikel van een betaalde factuur, niet geleverd, niet geannuleerd of niet terugbetaald, kan worden geleverd",
+      "credit_taken_back": "Deze factuur heeft het saldo van de klant gecrediteerd: het terugbetalen of annuleren ervan zal {_amount} op dit saldo opnemen.",
+      "credit_already_spent": "{_amount} zijn al uitgegeven en zullen niet worden teruggenomen: het saldo wordt nooit negatief en dit bedrag zal in de factuurgeschiedenis worden opgenomen.",
+      "not_cancellable": "Alleen een item van een betaalde factuur kan worden geannuleerd. Voordat u betaalt, verwijder de lijn van de schroef of annuleer de factuur en maak deze opnieuw zonder dit item",
       "not_delivered": "Het artikel is niet geleverd: zijn type wordt niet ondersteund door enige uitbreiding, of een andere levering is al gaande",
       "notified": "De klant is op de hoogte gebracht",
       "regenerate_pdf": "PDF regenereren",
@@ -600,6 +618,10 @@
         "not_in_draft": "De factuur is niet in concept",
         "empty": "Er zijn geen artikelen aan deze factuur toegevoegd",
         "set_in_draft": "De factuur kan nu worden bewerkt.",
+        "other_customer": "Deze dienst is eigendom van een andere klant dan die van de factuur.",
+        "closed": "Deze factuur kan niet meer worden gewijzigd: er kunnen geen diensten worden toegevoegd.",
+        "partly_paid": "Deze service is op de factuur #{_id}, al gedeeltelijk betaald. Deze factuur moet volledig worden betaald voordat de service aan een andere wordt toegevoegd.",
+        "renewal_pending": "Deze service heeft al een vernieuwing in afwachting op de factuur # {_id}. Voltooi of annuleer deze vernieuwing voordat u een andere toevoegt.",
         "invoiceserviceinfo": "Voor deze service is een bestaande factuur beschikbaar. Door dit product toe te voegen, wordt de factuur #{_id} geannuleerd.",
         "not_in_pending": "De factuur staat niet te wachten."
       },
@@ -637,6 +659,12 @@
             "draft_invoice": "Factuur in concept",
             "send_invoice": "Factuur verzonden",
             "paid_invoice": "Betaling bevestigd",
+            "extra_payment": "Extra betaald, terug te betalen",
+            "balance_returned": "Afrekening op het krediet van de klant",
+            "credit_taken_back": "Credit van de factuur overgenomen op het saldo van de klant",
+            "cancelled_service_renewed": "Betaalde verlenging voor een geannuleerde dienst: terug te betalen, of service te herstellen",
+            "renewal_dropped": "Verlenging betaald maar niet toegepast, de dienst is beëindigd: terug te betalen",
+            "partial_payment": "Deelbetaling ontvangen, de rest is nog verschuldigd",
             "failed_invoice": "Betaling mislukt",
             "pending_invoice": "Betaling in behandeling",
             "add_line": "Regel toegevoegd",
@@ -668,6 +696,7 @@
       "payinvoicedescription": "Breng kosten in rekening bij een klant om de rekening te betalen.",
       "regenerated_pdf_success": "De PDF van de factuur is met succes vernieuwd.",
       "edit_not_pending": "Alleen rekeningen in afwachting kunnen worden gewijzigd.",
+      "issued_field_locked": "Deze factuur is uitgegeven: dit veld verandert niet meer.",
       "notify_not_pending": "Alleen facturen in afwachting kunnen worden meegedeeld.",
       "notify_sent": "De kennisgeving is verzonden."
     },
@@ -726,6 +755,7 @@
     },
     "settings": {
       "title": "Parameters",
+      "page_link_help": "Een volledig adres of een pagina van de site (bijvoorbeeld /cgu).",
       "core": {
         "title": "Algemene instellingen",
         "description": "Algemene parameters van CLIENTXCMS (naam, adres, logo, favicon, mail)",
@@ -760,11 +790,13 @@
           "title": "Algemene instellingen",
           "success": "De instellingen in het klantengedeelte zijn met succes opgeslagen.",
           "description": "Configureer de belangrijkste instellingen van het klantengedeelte en de algemene informatie die nodig is om het goed te laten functioneren.",
+          "timezone_pending": "{_saved} werd opgeslagen maar nooit toegepast, de applicatie gebruikt {_current}. Om het toe te passen, selecteer het uit de lijst en sla het op.",
           "fields": {
             "app_name": "Naam van de klantenzone",
             "app_env": "Omgeving van de klantenzone",
             "app_debug": "Foutopsporingsmodus",
             "app_timezone": "Tijdzone",
+            "app_timezone_help": "Het wijzigen van de zone vertraagt het lezen van reeds opgeslagen data, zoals vervaldatums en facturen.",
             "app_address": "Adres van de klantenzone (beschikbaar op facturen)",
             "app_logo": "Logo van de klantenzone",
             "app_favicon": "Klantenzone Favicon",
@@ -779,6 +811,7 @@
           "title": "Beveiligingsinstellingen",
           "description": "Configureer beveiligingsopties, waaronder wachtwoordbeleid, toegangsbeperkingen en inschrijvingsopties.",
           "auth": "Authenticatie",
+          "registration": "inschrijving",
           "password_levels": {
             "compatibility": "Compatibiliteit: minimaal 8 tekens",
             "standard": "Standaard - 12 tekens, hoofdletters, kleinletters en cijfers",
@@ -812,6 +845,21 @@
               "ovh_sender": "OVHcloud-afzender"
             }
           },
+          "mfa": {
+            "title": "Beperkingen van dubbele authenticatie",
+            "fields": {
+              "mfa_email_max_attempts": "Testcode verzonden per e-mail",
+              "mfa_email_max_cycles": "E-mailcodes die zijn uitgeput vóór de pauze van verzendingen",
+              "mfa_email_cooldown_minutes": "Verzending per e-mail (in minuten)",
+              "mfa_email_code_ttl_minutes": "Geldigheid van een code die per e-mail is verzonden (in minuten)",
+              "mfa_device_max_attempts": "Testen met de app of een hulpcode vóór het vergrendelen",
+              "mfa_device_lock_minutes": "Duur van de vergrendeling (in minuten)",
+              "mfa_sms_daily_cap": "Maximaal aantal SMS per account per dag (0: geen verzending)",
+              "mfa_sms_code_ttl_minutes": "Geldigheid van een code verzonden via SMS (in minuten)",
+              "mfa_trusted_devices_max": "Maximaal aantal vertrouwde apparaten per account (0: geen)",
+              "trust_device_days": "Vertrouwensduur van een apparaat (in dagen)"
+            }
+          },
           "fields": {
             "admin_prefix": "Voorvoegsel voor beheer",
             "hash_driver": "Hash-stuurprogramma",
@@ -823,6 +871,7 @@
             "gdpr_purge_inactive_days": "Aantal dagen voordat inactieve klanten worden verwijderd",
             "register_toslink": "Link van de algemene gebruiksvoorwaarden bij inschrijving",
             "register_toslink_help": "Indien geïntroduceerd, wordt een verplicht selectievakje met deze link weergegeven op het inschrijvingsformulier.",
+            "register_toslink_other": "De link van de algemene verkoopvoorwaarden, weergegeven bij betaling, wordt geregeld op de pagina:",
             "allow_registration": "Registratie toestaan",
             "allow_api_registration": "Registratie via de client-API toestaan",
             "allow_api_registration_help": "Geen effect zolang de client-API is uitgeschakeld in de API-instellingen.",
@@ -835,7 +884,11 @@
             "passkeys_enabled": "Autoriseer toegangssleutels voor klanten",
             "banned_emails_help": "Gescheiden door komma's (bijv. mailinator.com, yopmail.com, exemple@example.com)",
             "hash_driver_help": "/!\\ De oude wachtwoorden zijn niet compatibel met het nieuwe stuurprogramma. U moet gebruikerswachtwoorden opnieuw instellen.",
-            "gdpr_purge_inactive_days_help": "Aantal dagen van inactiviteit vóór de verwijdering van klantgegevens (GDPR)."
+            "gdpr_purge_inactive_days_help": "Aantal dagen van inactiviteit vóór de verwijdering van klantgegevens (GDPR).",
+            "gdpr_purge_scheduled": "Verwijder elke nacht inactieve klantenaccounts",
+            "gdpr_purge_scheduled_help": "Elke klant wordt 30, 7 en 1 dagen vooraf per e-mail gewaarschuwd en een aanmelding annuleert de verwijdering. Een account met een betaalde factuur, een in afwachting staande factuur of een lopende service wordt bewaard.",
+            "purge_deleted_records": "Verwijder voorlopig verwijderde items",
+            "purge_deleted_records_help": "{_years} jaar na verwijdering worden tickets, bestanden en diensten verwijderd, en oude teamleden verliezen hun identiteit."
           },
           "success": "De beveiligingsinstellingen zijn succesvol opgeslagen."
         }
@@ -869,6 +922,11 @@
           "square": {
             "location_help": "Square Locatie-ID (te vinden in het Developer Dashboard)",
             "webhook_help": "Handtekening om webhooks te valideren (optioneel)"
+          },
+          "paypal": {
+            "refused_sandbox": "PayPal weigert deze ID's in de sandbox-modus. Er is niets opgeslagen: controleer de klant-ID, het geheim en de gekozen modus.",
+            "refused_live": "PayPal weigert deze ID's in de echte modus. Er is niets opgeslagen: controleer de klant-ID, het geheim en de gekozen modus.",
+            "unavailable": "PayPal kon deze ID's niet verifiëren. Er werd niets opgeslagen: probeer het over een paar minuten opnieuw."
           },
           "success": "De gatewayconfiguratie is met succes opgeslagen."
         }
@@ -951,11 +1009,16 @@
       "updated": "De informatie is met succes bijgewerkt.",
       "updated_elements": "De {_counts} items zijn bijgewerkt.",
       "no_items_selected": "Geen items geselecteerd",
+      "mass_action_summary": "Bijgewerkte items: {_updated}, afgewezen items: {_refused}.",
       "mass_action_failed": "Element nr. {_id} ongewijzigd: {_message}",
       "mass_action_unknown_reason": "Motief niet bekendgemaakt"
     },
     "create": "Scheppen",
     "blanktochange": "Laat leeg zodat u niet verandert",
+    "secret": {
+      "saved": "Een waarde wordt opgeslagen. Laat deze leeg.",
+      "clear": "Verwijder de geregistreerde waarde"
+    },
     "toggle_password_visibility": "Het wachtwoord weergeven of verbergen",
     "blanktonolimit": "Laat leeg om niet te beperken",
     "updatedetails": "Details bijwerken",
@@ -992,6 +1055,10 @@
   "lang.fr.auth": {
     "failed": "Deze identificatiegegevens komen niet overeen met onze gegevens.",
     "password": "Het wachtwoord is onjuist",
+    "captcha": {
+      "invalid": "De anti-robot-verificatie is mislukt. Start het opnieuw en stuur het formulier terug.",
+      "unavailable": "De anti-robot verificatiedienst reageert momenteel niet. Probeer het over een paar seconden opnieuw."
+    },
     "throttle": "Te veel inlogpogingen. Probeer het over {_seconds} seconden opnieuw.",
     "signed_in_as": "Ingelogd als",
     "login": {
@@ -1008,7 +1075,8 @@
       "btn": "Bevestigen",
       "title": "Bevestig wachtwoord",
       "heading": "Bevestig wachtwoord",
-      "subheading": "Bevestig om veiligheidsredenen uw wachtwoord om door te gaan."
+      "subheading": "Bevestig om veiligheidsredenen uw wachtwoord om door te gaan.",
+      "not_saved": "Uw aanvraag is niet geregistreerd. Bevestig uw wachtwoord en begin opnieuw."
     },
     "confirm_register": {
       "heading": "Verificatie van e-mailadres",
@@ -1113,10 +1181,23 @@
         "success": "De factureringsinstellingen zijn succesvol opgeslagen.",
         "webhookoncheckout": "Webhook bij het afrekenen",
         "tax": "Btw-beheer",
+        "vat_rates": {
+          "country": "Land (code van twee letters)",
+          "rate": "Het percentage (in %)",
+          "from": "Datum van effect",
+          "source": "bron",
+          "unlisted": "Percentage van andere landen (in %)",
+          "unlisted_help": "Het geldt voor klanten uit een land dat niet op de tarieflijst staat, bijvoorbeeld buiten de Europese Unie. Voer 0 in om deze klanten geen btw in rekening te brengen.",
+          "in_force": "Huidige tarieven per land",
+          "corrections": "Een tarief corrigeren of toevoegen",
+          "corrections_help": "Voor hetzelfde land is het tarief met de meest recente inwerkingtreding van toepassing vanaf de aangegeven dag. Leeg een lijn om deze te verwijderen. Registreer om nieuwe lijn te krijgen. Al gecreëerde facturen behouden hun tarief.",
+          "field_of_line": "{_field}, lijn {_line}"
+        },
         "fields": {
           "store_vat_enabled": "Btw activeren",
           "customermustbeconfirmed": "De klant moet worden bevestigd om te bestellen",
           "toslink": "Link naar de algemene verkoopsvoorwaarden",
+          "toslink_other": "De link van de algemene gebruiksvoorwaarden, weergegeven bij de inschrijving, wordt geregeld op de pagina:",
           "invoice_prefix": "Voorvoegsel van de factuur",
           "billing_mode": "Wijze van facturering",
           "billing_modes": {
@@ -1132,9 +1213,10 @@
             "delete": "Verwijderen",
             "cancel": "Annuleren"
           },
-          "vat_default_country": "Standaardland voor btw",
+          "store_fixed_vat_rate": "Vaste btw tarief (in %)",
           "rates": {
             "title": "Btw-tarief",
+            "help": "De regels zijn van toepassing in deze volgorde: het eigen tarief van de klant (metadata vat_percent), zijn vrijstelling (metadata vat_disabled), het vaste tarief en vervolgens het tarief van zijn land.",
             "vat_rate_by_country": "Btw-tarief per land van de klant",
             "vat_rate_fixed": "Vast btw-tarief",
             "vat_rate_by_company_country": "BTW-tarief van het land van de onderneming die betaalt (anders dan het land van de klant)"
@@ -1197,6 +1279,7 @@
       "details": "Factuurgegevens",
       "index": "Mijn facturen",
       "paymethod": "Betalingsmethode",
+      "paymethod_other": "Andere betaalmethode",
       "index_description": "Hieronder vindt u een lijst van uw facturen.",
       "identifier": "Factuur-ID",
       "filters": {
@@ -1222,11 +1305,14 @@
         "setting_fielddescription": "Bankgegevens die op de factuur moeten worden weergegeven",
         "flash": "Gelieve de betaling over te maken op de bankrekening die op de factuur staat vermeld. Uw bestelling wordt verwerkt zodra de betaling is ontvangen."
       },
+      "amount_due": "Nog te betalen",
       "balance": {
         "success": "Het saldo is gebruikt om de factuur te betalen.",
         "balance_addition": "Toevoegen van saldo aan de factuur",
         "balance_addition_description": "Toevoeging van {_amount} afgetrokken van de factuur.",
         "title": "Krediet",
+        "returned": "annulering van de factuur {_number}",
+        "taken_back": "de terugname van de factuur krediet {_number}",
         "balance_not_enough": "Het saldo is niet voldoende om het aan de factuur toe te voegen.",
         "disabled": "Betaling per saldo is uitgeschakeld.",
         "exceeds_total": "Het gebruikte saldo overschrijdt het totaal van de factuur.",
@@ -1279,6 +1365,7 @@
       "show": "Service Details",
       "upgradeservice": "Verbeter de service",
       "renewbtn": "Service verlengen",
+      "price_unavailable": "Prijs niet beschikbaar",
       "managebtn": "Beheer de service",
       "manageoptions": "Service opties",
       "expire_date": "Vervaldatum",
@@ -1485,6 +1572,16 @@
         "already_enabled": "De dubbele authenticatie is al geactiveerd.",
         "not_enabled": "De dubbele authenticatie is niet geactiveerd."
       },
+      "api_accesses": {
+        "title": "Toegang via API",
+        "description": "Apps die verbonden zijn met uw account. Herroep een toegang die u niet langer gebruikt: de app moet opnieuw inloggen.",
+        "connection": "Verbinding via API",
+        "created": "De creatie :",
+        "last_used": "Laatste gebruik:",
+        "expires": "Het einde:",
+        "revoke": "herroepen",
+        "revoked": "De toegang is ingetrokken."
+      },
       "changepassword": "Uw wachtwoord is met succes gewijzigd.",
       "security_question_removed": "De kwestie van veiligheid is verwijderd."
     },
@@ -1573,8 +1670,8 @@
       "service_suspended": "De dienst is opgeschort",
       "power_success": "De actie is succesvol uitgevoerd",
       "power_error": "Er is een fout opgetreden tijdens het uitvoeren van de actie",
-      "email_not_verified": "Uw e-mailadres is niet geverifieerd. &nbsp;<a href=\"{_url}\">Klik hier</a>&nbsp; om een nieuwe verificatielink te ontvangen.",
-      "service_not_paid": "De verlengingsfactuur is beschikbaar. &nbsp;<a href=\"{_url}\">Klik hier</a>&nbsp; om ervoor te betalen en een onderbreking te voorkomen.",
+      "email_not_verified": "Uw e-mailadres is niet geverifieerd. <a href=\" {_url} \">Klik hier</a> om een nieuwe verificatielink te ontvangen.",
+      "service_not_paid": "De vernieuwingsfactuur is beschikbaar. <a href=\" {_url} \">Klik hier</a> om te betalen en een onderbreking te voorkomen.",
       "email_verification_sent": "Er is een nieuwe verificatielink naar uw e-mailadres gestuurd.",
       "internalerror": "Er is een interne fout opgetreden tijdens het weergeven van de service",
       "cannot_renew": "Deze service kan niet worden verlengd",
@@ -1694,10 +1791,12 @@
       "vat_number_validated": "Bevestigd door VIES de {_date}.",
       "vat_number_unvalidated": "Niet bevestigd door VIES: het nummer bepaalt niet het land van het bedrijf.",
       "vat_number_invalid": "Dit intracommunautaire btw-nummer wordt niet erkend door de VIES-dienst van de Europese Commissie.",
+      "vat_number_throttled": "Te veel gecontroleerde btw-nummers. Probeer het opnieuw in {_minutes} minuut(s), of laat het veld leeg.",
       "tax_registration_number": "Lokaal belastingnummer",
       "company_country": "Land van de onderneming",
       "company_country_help": "Landen waarvan de btw van toepassing is wanneer deze modus is ingeschakeld. Automatisch geïnformeerd vanaf het door VIES bevestigde btw-nummer; selecteer een land om het te dwingen, of laat leeg om het land van het bevestigde nummer te gebruiken, tenzij het land van het account.",
       "vat_applied": "Btw van toepassing: {_country} ( {_rate} %)",
+      "reverse_charge": "Uw facturen worden vrijgesteld van btw: uw bedrijf verklaart dit zelf in zijn land (autoliquidatie).",
       "tax_subject_status": "Fiscale situatie van de vereniging",
       "tax_subject_status_help": "Deze informatie bepaalt of de transactie onder elektronisch factureren of onder e-rapportage valt.",
       "tax_status_unknown": "Ik weet het nog niet",
@@ -1821,7 +1920,9 @@
       "credit_note": "Na uitgegeven",
       "payment": "Verzameling",
       "refund": "Terugbetaling"
-    }
+    },
+    "currency_outside_report": "Factuur in {_currency}, uitgezonderd de e-rapportage die is vastgesteld in {_report}.",
+    "reverse_charge": "Autoliquidatie: btw verschuldigd door de afnemer (artikelen 44 en 196 van Richtlijn 2006/112/EG)."
   },
   "lang.fr.errors": {
     "common": {
@@ -1968,9 +2069,11 @@
       "extension_version_not_compatible": "De extensieversie {_extension} ({_current}) is niet compatibel met de vereiste versie ({_version}).",
       "cache_cleared": "De cache is gewist.",
       "enabled": "De extensie is succesvol geactiveerd.",
+      "enabled_database_failed": "De extensie is ingeschakeld, maar de migratie of de basisgegevens konden niet worden toegepast. Bekijk de logboeken, laad de pagina opnieuw op en schakel de extensie uit en activeer deze opnieuw.",
       "disabled": "De extensie is succesvol uitgeschakeld.",
       "updated": "De extensie is succesvol bijgewerkt.",
       "update_failed": "De installatie of update van de extensie is mislukt.",
+      "updated_database_failed": "De extensie werd bijgewerkt, maar de migratie of de basisgegevens konden niet worden toegepast.",
       "uninstalled": "De extensie is succesvol verwijderd.",
       "uninstall_must_disable_first": "De extensie moet worden uitgeschakeld voordat deze kan worden verwijderd.",
       "uninstall_failed": "De ontmanteling is mislukt."
@@ -2270,6 +2373,7 @@
       "staff": "Persoonlijk",
       "ticket_closed_reply": "Het is onmogelijk om een gesloten ticket te beantwoorden.",
       "ticket_created": "Uw ticket is gemaakt.",
+      "ticket_reply_too_soon": "Je hebt net een bericht verzonden. Wacht een paar seconden voordat je een ander bericht verzendt.",
       "ticket_message_cannot_edit": "Deze boodschap kan niet worden gewijzigd."
     },
     "admin": {
@@ -2659,6 +2763,7 @@
     "staff_permissions": "Machtigingen van het personeel",
     "manage_api_keys": "Beheren van API-sleutels",
     "manage_subdomains_hosts": "Beheren van de host-subdomeinen",
+    "manage_domain_tlds": "Het beheren van uitbreidingen van gebieden",
     "manage_update": "CLIENTXCMS bijwerken",
     "manage_backups": "Back-ups beheren",
     "subusers": {
@@ -3024,6 +3129,7 @@
     "www_root": "Hoofdmap van de website",
     "ip_addresses": "IP-adressen",
     "unlimited": "Onbegrensd",
+    "no_end_date": "Geen einddatum",
     "traffic": "Verkeer",
     "active_services": "Actieve diensten",
     "domains": "Gebieden",
@@ -3275,6 +3381,9 @@
         "type": "Server Type",
         "credentials_required": "Als u het adres of de hostnaam van deze server wilt wijzigen, voert u de ID en het wachtwoord opnieuw in: de opgeslagen gegevens worden nooit naar een andere bestemming gestuurd.",
         "target_not_allowed": "Dit adres kan niet worden getest: het adres van de machine zelf, de lokale link en de gereserveerde adressen worden geweigerd.",
+        "certificate_not_verified": "Het certificaat van het paneel kon niet worden geverifieerd ( {_reason} ). Installeer een erkend certificaat of accepteer een niet-geverifieerd certificaat in de serverkaart.",
+        "accept_unverified_certificate": "Een niet-gecontroleerd certificaat accepteren",
+        "accept_unverified_certificate_help": "Selecteer alleen als het paneel een zelfondertekend certificaat gebruikt: de identiteit wordt dan niet meer gecontroleerd. Een module die de HTTP-client van de kern nog niet gebruikt, kan deze keuze niet in aanmerking nemen.",
         "show": {
           "title": "Server Blad {_name}",
           "subheading": "Hier is de informatie met betrekking tot deze server gemaakt op {_date}"
@@ -3335,14 +3444,21 @@
           "enable_expiration_success": "Automatisch verlopen en de bijbehorende meldingen zijn opnieuw ingeschakeld."
         },
         "title": "Diensten",
+        "server_errors": {
+          "title": "Diensten te hervatten",
+          "filter": "Fout van de serveerster",
+          "option": "Terug naar het team"
+        },
         "add_days": "Dagen toevoegen",
         "sub_days": "Dagen aftrekken",
         "tab_not_found": "Kan het tabblad niet vinden",
         "add_days_question": "Hoeveel dagen wil je toevoegen?",
         "sub_days_question": "Hoeveel dagen wil je aftrekken?",
+        "invalid_days": "Het aantal dagen moet een geheel aantal groter zijn dan nul.",
         "invalid_product_type": "Ongeldig servicetype. U hebt een product van het type {_product} aangevraagd en een type {_type} geselecteerd. Kies a.u.b. hetzelfde type.",
         "expired": "Deze service is verlopen of beëindigd.",
         "delete_failed": "Kan de service op de server niet verwijderen: {_error}",
+        "delete_refused": "Service bewaard, de server weigert het te voltooien: {_error}. Om het toch te verwijderen, beëindigt u het eerst vanaf de fiches.",
         "imported": "Succesvol geïmporteerde service",
         "pricing_custom": "De prijs moet handmatig worden ingesteld voor deze service. U kunt deze later wijzigen.",
         "pricing_custom2": "De prijs is handmatig ingesteld voor deze service. Dit stelt in staat om wel of niet factureringscycli toe te staan.",
@@ -3358,6 +3474,7 @@
           "new": "Maak een nieuwe service",
           "tabs_label": "Manieren om de service te creëren",
           "created": "De service is succesvol gemaakt",
+          "not_delivered": "De service is gemaakt, maar de levering is mislukt: {_error}",
           "created_pending": "De service is gecreëerd. Het blijft wachten tot het wordt geleverd door een lid van het team dat gemachtigd is om de diensten te leveren."
         },
         "show": {
@@ -3368,6 +3485,7 @@
           "description_help": "U kunt een beschrijving voor deze service toevoegen. Deze zal zichtbaar zijn voor de klant in zijn ruimte.",
           "notes_help": "U kunt een opmerking toevoegen voor deze service. Deze zal niet zichtbaar zijn voor de klant.",
           "title": "Onderhoudsfiche {_name}",
+          "customer_locked": "De klant van een dienst verandert niet vanaf zijn figuur.",
           "max_renewals": "Maximale verlengingen",
           "activate_requires_delivery": "Alleen een lid van het team dat bevoegd is om de diensten te leveren, kan een dienst in de actieve toestand plaatsen.",
           "subheading": "Hier is de informatie met betrekking tot de {_owner}-service die op {_date} is gemaakt",
@@ -3383,7 +3501,24 @@
           "btn2": "De factuur uitreiken",
           "remove": "Factuur intrekken",
           "removed": "De factuur is succesvol ingetrokken",
-          "fromexistinginvoice": "Toevoegen aan een bestaande openstaande factuur"
+          "no_price": "Deze service heeft geen prijzen in {_currency}, zijn valuta. Vermeld de prijs van de service, of die van zijn product in die valuta.",
+          "cancelled": "Deze service is geannuleerd of zal worden geannuleerd. Herstel deze voordat u de vernieuwing in rekening brengt.",
+          "fromexistinginvoice": "Toevoegen aan een bestaande openstaande factuur",
+          "refused": {
+            "title": "Vernieuwing door de server geweigerd",
+            "help": "De klant heeft betaald en de vervaldatum is hier voorgelegd, maar de server heeft de verlenging niet toegepast. Opnieuw opstarten roept de server op, zonder nieuwe factuur en zonder de vervaldatum te wijzigen.",
+            "reason": "Laatste reactie op {_date}, vernieuwingen in afwachting : {_count}. Motief : {_error}",
+            "retry": "De vernieuwing hervatten",
+            "retried": "De serveerster heeft het verzoek ingediend.",
+            "failed": "De server weigerde opnieuw: {_error}",
+            "none": "Niets te doen voor deze service.",
+            "end_date_title": "Vervaldatum geweigerd door de server",
+            "end_date_help": "De ingediende vervaldatum wordt hier opgeslagen, maar de server heeft deze niet toegepast.",
+            "end_date_reason": "Laatste reactie op {_date}. Motief: {_error}",
+            "end_date_retry": "Terugsturen naar de server",
+            "end_date_saved": "De vervaldatum is opgeslagen, maar de server heeft deze geweigerd: {_error}",
+            "in_progress": "Er is al een herstel in gang voor deze dienst."
+          }
         },
         "configoptions": {
           "btn": "Service opties",
@@ -3393,6 +3528,7 @@
         "upgrade": {
           "btn": "Verbetering van de dienstverlening",
           "success": "De service is met succes verbeterd.",
+          "failed": "De service is niet verbeterd: {_error}",
           "makeupgrade": "Verbeter de service",
           "upgrade_type": "Type verbetering",
           "upgrade_types": {
@@ -3505,6 +3641,7 @@
         "use_owndomain": "Een bestaand domein gebruiken"
       },
       "configoptions_services": {
+        "no_price": "De optie \"{_option}\" heeft geen prijzen in {_currency}, de valuta van de service.",
         "title": "Opties voor serviceconfiguratie",
         "subheading": "Definieer de extra opties die beschikbaar zijn voor de services van uw klanten, inclusief aanpassingen en provisioningmodules.",
         "show": {
@@ -3786,6 +3923,7 @@
       "numeric": "De waarde van {_attribute} kan niet groter zijn dan {_max}.",
       "string": "De tekst in {_attribute} mag niet meer dan {_max} tekens bevatten."
     },
+    "max_bytes": "De tekst van {_attribute} is te lang: het mag niet groter zijn dan {_max} bytes, inclusief opmaak.",
     "max_digits": "Het veld {_attribute} mag niet langer zijn dan {_max} cijfers.",
     "mimes": "Het veld {_attribute} moet een bestand zijn van het type: {_values}.",
     "mimetypes": "Het veld {_attribute} moet een bestand zijn van het type: {_values}.",
@@ -3805,6 +3943,7 @@
     "not_in": "Het geselecteerde veld {_attribute} is ongeldig.",
     "not_regex": "De opmaak van het veld {_attribute} is ongeldig.",
     "numeric": "Het veld {_attribute} moet een getal bevatten.",
+    "page_link": "Het veld {_attribute} moet een http-adres of https-adres zijn, of een pagina van de site die begint met / (bijvoorbeeld /cgu).",
     "password": {
       "letters": "Het veld {_attribute} moet ten minste één letter bevatten.",
       "mixed": "Het veld {_attribute} moet ten minste één hoofdletter en één kleine letter bevatten.",
@@ -3821,6 +3960,8 @@
     "prohibited_if": "Het veld {_attribute} is verboden als {_other} is ingesteld op {_value}.",
     "prohibited_unless": "Het veld {_attribute} is verboden, tenzij {_other} een van de waarden van {_values} is.",
     "prohibits": "Het veld {_attribute} verbiedt {_other} om aanwezig te zijn.",
+    "public_http_url": "Het veld {_attribute} moet een openbaar http- of https-adres zijn (private, lokale en lokale linkadressen worden niet geaccepteerd).",
+    "public_smtp_host": "Het veld {_attribute} moet een publieke server aangeven (private, lokale en lokale linkadressen worden niet ondersteund).",
     "regex": "De opmaak van het veld {_attribute} is ongeldig.",
     "required": "Het veld {_attribute} is verplicht.",
     "required_array_keys": "Het veld {_attribute} moet de volgende gegevens bevatten: {_values}.",

@@ -51,6 +51,7 @@
   "staff_permissions": "Разрешения на персонала",
   "manage_api_keys": "Използване на API ключове",
   "manage_subdomains_hosts": "Управление на хостинг поддомейни",
+  "manage_domain_tlds": "Управление на разширенията на областите",
   "manage_update": "Обновяване на CLIENTXCMS",
   "manage_backups": "Управление на защитата",
   "subusers": {

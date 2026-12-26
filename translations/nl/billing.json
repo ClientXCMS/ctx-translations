@@ -11,10 +11,23 @@
       "success": "De factureringsinstellingen zijn succesvol opgeslagen.",
       "webhookoncheckout": "Webhook bij het afrekenen",
       "tax": "Btw-beheer",
+      "vat_rates": {
+        "country": "Land (code van twee letters)",
+        "rate": "Het percentage (in %)",
+        "from": "Datum van effect",
+        "source": "bron",
+        "unlisted": "Percentage van andere landen (in %)",
+        "unlisted_help": "Het geldt voor klanten uit een land dat niet op de tarieflijst staat, bijvoorbeeld buiten de Europese Unie. Voer 0 in om deze klanten geen btw in rekening te brengen.",
+        "in_force": "Huidige tarieven per land",
+        "corrections": "Een tarief corrigeren of toevoegen",
+        "corrections_help": "Voor hetzelfde land is het tarief met de meest recente inwerkingtreding van toepassing vanaf de aangegeven dag. Leeg een lijn om deze te verwijderen. Registreer om nieuwe lijn te krijgen. Al gecreëerde facturen behouden hun tarief.",
+        "field_of_line": "{_field}, lijn {_line}"
+      },
       "fields": {
         "store_vat_enabled": "Btw activeren",
         "customermustbeconfirmed": "De klant moet worden bevestigd om te bestellen",
         "toslink": "Link naar de algemene verkoopsvoorwaarden",
+        "toslink_other": "De link van de algemene gebruiksvoorwaarden, weergegeven bij de inschrijving, wordt geregeld op de pagina:",
         "invoice_prefix": "Voorvoegsel van de factuur",
         "billing_mode": "Wijze van facturering",
         "billing_modes": {
@@ -30,9 +43,10 @@
           "delete": "Verwijderen",
           "cancel": "Annuleren"
         },
-        "vat_default_country": "Standaardland voor btw",
+        "store_fixed_vat_rate": "Vaste btw tarief (in %)",
         "rates": {
           "title": "Btw-tarief",
+          "help": "De regels zijn van toepassing in deze volgorde: het eigen tarief van de klant (metadata vat_percent), zijn vrijstelling (metadata vat_disabled), het vaste tarief en vervolgens het tarief van zijn land.",
           "vat_rate_by_country": "Btw-tarief per land van de klant",
           "vat_rate_fixed": "Vast btw-tarief",
           "vat_rate_by_company_country": "BTW-tarief van het land van de onderneming die betaalt (anders dan het land van de klant)"

@@ -51,6 +51,7 @@
   "staff_permissions": "Machtigingen van het personeel",
   "manage_api_keys": "Beheren van API-sleutels",
   "manage_subdomains_hosts": "Beheren van de host-subdomeinen",
+  "manage_domain_tlds": "Het beheren van uitbreidingen van gebieden",
   "manage_update": "CLIENTXCMS bijwerken",
   "manage_backups": "Back-ups beheren",
   "subusers": {

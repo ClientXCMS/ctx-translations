@@ -87,9 +87,11 @@
     "extension_version_not_compatible": "Die Erweiterungsversion {_extension} ({_current}) ist nicht mit der erforderlichen Version ({_version}) kompatibel.",
     "cache_cleared": "Der Cache wurde erfolgreich geleert.",
     "enabled": "Die Erweiterung wurde erfolgreich aktiviert.",
+    "enabled_database_failed": "Die Erweiterung ist aktiviert, aber die Migration oder die Basisdaten konnten nicht angewendet werden. Überprüfen Sie die Protokolle, laden Sie die Seite neu auf und deaktivieren Sie die Erweiterung und aktivieren Sie sie erneut.",
     "disabled": "Die Erweiterung wurde erfolgreich deaktiviert.",
     "updated": "Die Erweiterung wurde erfolgreich aktualisiert.",
     "update_failed": "Die Installation oder das Update der Erweiterung ist gescheitert.",
+    "updated_database_failed": "Die Erweiterung wurde aktualisiert, aber die Migration oder die Basisdaten konnten nicht angewendet werden. Überprüfen Sie die Protokolle und starten Sie das Update erneut.",
     "uninstalled": "Die Erweiterung wurde erfolgreich deinstalliert.",
     "uninstall_must_disable_first": "Die Erweiterung muss vor der Deinstallation deaktiviert werden.",
     "uninstall_failed": "Die Demontage ist gescheitert."

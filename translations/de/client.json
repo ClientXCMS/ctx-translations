@@ -18,6 +18,7 @@
     "details": "Details zur Rechnung",
     "index": "Meine Rechnungen",
     "paymethod": "Zahlungsmethode",
+    "paymethod_other": "Andere Zahlungsmittel",
     "index_description": "Nachfolgend finden Sie eine Liste Ihrer Rechnungen.",
     "identifier": "Rechnungs-ID",
     "filters": {
@@ -43,11 +44,14 @@
       "setting_fielddescription": "Bankinformationen, die auf der Rechnung angezeigt werden sollen",
       "flash": "Bitte überweisen Sie die Zahlung auf das auf der Rechnung angegebene Bankkonto. Ihre Bestellung wird bearbeitet, sobald die Zahlung eingegangen ist."
     },
+    "amount_due": "Bleibt zu bezahlen",
     "balance": {
       "success": "Der Saldo wurde verwendet, um die Rechnung zu bezahlen.",
       "balance_addition": "Hinzufügen des Guthabens zur Rechnung",
       "balance_addition_description": "Hinzufügung von {_amount} abzgl. von der Rechnung.",
       "title": "Kredit",
+      "returned": "Stornierung der Rechnung {_number}",
+      "taken_back": "Rücknahme der Rechnung {_number}",
       "balance_not_enough": "Der Saldo reicht nicht aus, um ihn zur Rechnung hinzuzufügen.",
       "disabled": "Die Zahlung per Saldo ist deaktiviert.",
       "exceeds_total": "Der verwendete Restbetrag übersteigt den Gesamtbetrag der Rechnung.",
@@ -100,6 +104,7 @@
     "show": "Service Details",
     "upgradeservice": "Verbessern Sie den Service",
     "renewbtn": "Service erneuern",
+    "price_unavailable": "Preis nicht verfügbar",
     "managebtn": "Verwalten des Diensts",
     "manageoptions": "Service-Optionen",
     "expire_date": "Verfallsdatum",
@@ -306,6 +311,16 @@
       "already_enabled": "Die doppelte Authentifizierung ist bereits aktiviert.",
       "not_enabled": "Die doppelte Authentifizierung ist nicht aktiviert."
     },
+    "api_accesses": {
+      "title": "Zugang durch API",
+      "description": "Anwendungen, die mit Ihrem Konto verbunden sind. Widerrufen eines Zugriffs, den Sie nicht mehr verwenden: Die Anwendung muss sich erneut anmelden.",
+      "connection": "Verbindung durch API",
+      "created": "Die Schöpfung:",
+      "last_used": "Letzte Verwendung :",
+      "expires": "Endlich :",
+      "revoke": "Widerrufen",
+      "revoked": "Der Zugang wurde widerrufen."
+    },
     "changepassword": "Ihr Passwort wurde erfolgreich geändert.",
     "security_question_removed": "Die Sicherheitsfrage wurde gelöscht."
   },
@@ -394,8 +409,8 @@
     "service_suspended": "Der Dienst ist ausgesetzt",
     "power_success": "Die Aktion wurde erfolgreich durchgeführt",
     "power_error": "Beim Ausführen der Aktion ist ein Fehler aufgetreten",
-    "email_not_verified": "Ihre E-Mail-Adresse ist nicht verifiziert. &nbsp;<a href=\"{_url}\">Klicken Sie hier</a>&nbsp;, um einen neuen Verifizierungslink zu erhalten.",
-    "service_not_paid": "Die Verlängerungsrechnung ist verfügbar. &nbsp;<a href=\"{_url}\">Klicken Sie hier</a>&nbsp;, um zu bezahlen und eine Unterbrechung zu vermeiden.",
+    "email_not_verified": "Ihre E-Mail-Adresse wurde nicht überprüft. <a href=\" {_url} \">Klicken Sie hier</a> um einen neuen Überprüfungslink zu erhalten.",
+    "service_not_paid": "Die Erneuerungsrechnung ist verfügbar. <a href=\" {_url} \">Klicken Sie hier</a>, um es zu bezahlen und eine Unterbrechung zu vermeiden.",
     "email_verification_sent": "Ein neuer Bestätigungslink wurde an Ihre E-Mail-Adresse gesendet.",
     "internalerror": "Beim Anzeigen des Dienstes ist ein interner Fehler aufgetreten",
     "cannot_renew": "Dieser Service kann nicht verlängert werden",

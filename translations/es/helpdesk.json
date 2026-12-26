@@ -68,6 +68,7 @@
     "staff": "personal",
     "ticket_closed_reply": "No se puede responder a un billete cerrado.",
     "ticket_created": "Su boleto ha sido creado.",
+    "ticket_reply_too_soon": "Usted acaba de enviar un mensaje. Espere unos segundos antes de enviar otro.",
     "ticket_message_cannot_edit": "Este mensaje no puede ser modificado."
   },
   "admin": {

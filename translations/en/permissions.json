@@ -51,6 +51,7 @@
   "staff_permissions": "Staff permissions",
   "manage_api_keys": "Manage API keys",
   "manage_subdomains_hosts": "Manage the host subdomains",
+  "manage_domain_tlds": "Managing Domain Extensions",
   "manage_update": "Update CLIENTXCMS",
   "manage_backups": "Manage backups",
   "subusers": {

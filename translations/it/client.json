@@ -18,6 +18,7 @@
     "details": "Dettagli della fattura",
     "index": "Le mie fatture",
     "paymethod": "Metodo di pagamento",
+    "paymethod_other": "Altri modi di pagamento",
     "index_description": "Di seguito è riportato un elenco delle tue fatture.",
     "identifier": "ID fattura",
     "filters": {
@@ -43,11 +44,14 @@
       "setting_fielddescription": "Informazioni bancarie da visualizzare in fattura",
       "flash": "Si prega di effettuare il pagamento sul conto bancario indicato sulla fattura. Il tuo ordine verrà elaborato una volta ricevuto il pagamento."
     },
+    "amount_due": "Rimane a pagare",
     "balance": {
       "success": "Il saldo è stato utilizzato per pagare la fattura.",
       "balance_addition": "Aggiunta di saldo alla fattura",
       "balance_addition_description": "Aggiunta di {_amount} dedotto dalla fattura.",
       "title": "Credito",
+      "returned": "cancellazione della fattura {_number}",
+      "taken_back": "il recupero del credito della fattura {_number}",
       "balance_not_enough": "Il saldo non è sufficiente per aggiungerlo alla fattura.",
       "disabled": "Il pagamento per saldo è disattivato.",
       "exceeds_total": "L'importo del saldo utilizzato supera il totale della fattura.",
@@ -100,6 +104,7 @@
     "show": "Dettagli del servizio",
     "upgradeservice": "Migliora il servizio",
     "renewbtn": "Rinnova il servizio",
+    "price_unavailable": "Prezzo non disponibile",
     "managebtn": "Gestisci il servizio",
     "manageoptions": "Opzioni di servizio",
     "expire_date": "Data di scadenza",
@@ -306,6 +311,16 @@
       "already_enabled": "La doppia autenticazione è già attivata.",
       "not_enabled": "La doppia autenticazione non è attivata."
     },
+    "api_accesses": {
+      "title": "Accesso tramite API",
+      "description": "Applicazioni connesse al tuo account. Revoca un accesso che non usi più: l'applicazione dovrà riconnettersi.",
+      "connection": "Connessione tramite API",
+      "created": "La creazione :",
+      "last_used": "Ultimo utilizzo :",
+      "expires": "Fine di:",
+      "revoke": "Revocare",
+      "revoked": "L’accesso è stato revocato."
+    },
     "changepassword": "La password è stata modificata con successo.",
     "security_question_removed": "La questione della sicurezza è stata eliminata."
   },
@@ -394,8 +409,8 @@
     "service_suspended": "Il servizio è sospeso",
     "power_success": "L'azione è stata portata a termine con successo",
     "power_error": "Si è verificato un errore durante l'esecuzione dell'azione",
-    "email_not_verified": "Il tuo indirizzo email non è stato verificato. &nbsp;<a href=\"{_url}\">Clicca qui</a>&nbsp; per ricevere un nuovo link di verifica.",
-    "service_not_paid": "La fattura di rinnovo è disponibile. &nbsp;<a href=\"{_url}\">Clicca qui</a>&nbsp; per pagare ed evitare interruzioni.",
+    "email_not_verified": "Il tuo indirizzo email non è stato verificato. <a href=\" {_url} \">Clicca qui</a> per ricevere un nuovo link di verifica.",
+    "service_not_paid": "La fattura di rinnovo è disponibile. <a href=\" {_url} \">Clicca qui</a> per pagarla e evitare interruzioni.",
     "email_verification_sent": "Un nuovo link di verifica è stato inviato al tuo indirizzo e-mail.",
     "internalerror": "Si è verificato un errore interno durante la visualizzazione del servizio",
     "cannot_renew": "Questo servizio non può essere rinnovato",

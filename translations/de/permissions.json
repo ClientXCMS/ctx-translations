@@ -51,6 +51,7 @@
   "staff_permissions": "Berechtigungen für Mitarbeiter",
   "manage_api_keys": "API-Schlüssel verwalten",
   "manage_subdomains_hosts": "Verwalten der Host-Subdomains",
+  "manage_domain_tlds": "Verwalten von Domain-Erweiterungen",
   "manage_update": "CLIENTXCMS aktualisieren",
   "manage_backups": "Sicherungen verwalten",
   "subusers": {

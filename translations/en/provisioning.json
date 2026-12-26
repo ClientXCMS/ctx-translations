@@ -58,6 +58,7 @@
   "www_root": "Website root directory",
   "ip_addresses": "IP addresses",
   "unlimited": "Unlimited",
+  "no_end_date": "No end date",
   "traffic": "Traffic",
   "active_services": "Active services",
   "domains": "Domains",
@@ -309,6 +310,9 @@
       "type": "Server Type",
       "credentials_required": "To change the address or host name of that server, enter the ID and password again: those saved are never sent to another destination.",
       "target_not_allowed": "This address cannot be tested: the machine itself, local link and reserved addresses are rejected.",
+      "certificate_not_verified": "The panel certificate could not be verified ( {_reason} ). Install a recognized certificate, or accept an unchecked certificate in the server sheet.",
+      "accept_unverified_certificate": "Accept an unchecked certificate",
+      "accept_unverified_certificate_help": "Only check if the panel uses a self-signed certificate: its identity is then no longer checked. A module that does not yet use the core HTTP client may not take this choice into account.",
       "show": {
         "title": "Server Sheet {_name}",
         "subheading": "Here is the information related to this server created on {_date}"
@@ -369,14 +373,21 @@
         "enable_expiration_success": "Auto-expiration and its notifications have been re-enabled."
       },
       "title": "Services",
+      "server_errors": {
+        "title": "Services to Repeat",
+        "filter": "Error of the server",
+        "option": "Return to Team"
+      },
       "add_days": "Add days",
       "sub_days": "Subtract days",
       "tab_not_found": "Unable to find the tab",
       "add_days_question": "How many days do you want to add?",
       "sub_days_question": "How many days do you want to subtract?",
+      "invalid_days": "The number of days must be a whole number greater than zero.",
       "invalid_product_type": "Invalid service type. You requested a product of type {_product} and selected a type {_type}. Please choose the same type.",
       "expired": "This service has expired or has ended.",
       "delete_failed": "Unable to delete the service on the server: {_error}",
+      "delete_refused": "Service saved, its server refuses to finish it: {_error}. To delete it anyway, finish it first from its sheet.",
       "imported": "Successfully imported service",
       "pricing_custom": "The price must be set manually for this service. You can modify it later.",
       "pricing_custom2": "The price is set manually for this service. This allows the authorization of billing cycles or not.",
@@ -392,6 +403,7 @@
         "new": "Create a new service",
         "tabs_label": "Form of Creation of the Service",
         "created": "The service has been successfully created",
+        "not_delivered": "The service was created, but its delivery failed: {_error}",
         "created_pending": "The service has been created. It remains in waiting until it is delivered by a member of the team authorized to deliver the services."
       },
       "show": {
@@ -402,6 +414,7 @@
         "description_help": "You can add a description for this service. It will be visible to the client in their space.",
         "notes_help": "You can add a note for this service. It will not be visible to the client.",
         "title": "Service sheet {_name}",
+        "customer_locked": "The customer of a service does not change from the date of its registration.",
         "max_renewals": "Maximum renewals",
         "activate_requires_delivery": "Only a member of the team authorized to deliver the services can pass a service to the active state.",
         "subheading": "Here is the information related to the {_owner} service created on {_date}",
@@ -417,7 +430,24 @@
         "btn2": "Issue the invoice",
         "remove": "Withdraw invoice",
         "removed": "The invoice has been successfully withdrawn",
-        "fromexistinginvoice": "Add to an existing pending invoice"
+        "no_price": "This service does not have prices in {_currency}, its currency. Enter the price of the service, or that of its product in that currency.",
+        "cancelled": "This service is cancelled or will be. Restore it before charging its renewal.",
+        "fromexistinginvoice": "Add to an existing pending invoice",
+        "refused": {
+          "title": "Renewal refused by the server",
+          "help": "The client paid and the expiration date was forwarded here, but the server did not apply the renewal.Restart calls the server again, without new invoice and without changing the expiration date.",
+          "reason": "Last reply the {_date}, renewal pending: {_count}. Motive: {_error}",
+          "retry": "Restart the renewal",
+          "retried": "The waitress applied the request.",
+          "failed": "The server rejected: {_error}",
+          "none": "Nothing to do for this service.",
+          "end_date_title": "Date of expiration refused by the server",
+          "end_date_help": "The expiration date entered is saved here, but the server has not applied it. Restart sends it back, without changing it.",
+          "end_date_reason": "Last reply the {_date}. Motive: {_error}",
+          "end_date_retry": "Return the date to the server",
+          "end_date_saved": "The expiration date is saved, but the server rejected it: {_error}",
+          "in_progress": "A resumption is already underway for this service."
+        }
       },
       "configoptions": {
         "btn": "Service Options",
@@ -427,6 +457,7 @@
       "upgrade": {
         "btn": "Service Improvement",
         "success": "The service has been successfully improved.",
+        "failed": "The service was not improved: {_error}",
         "makeupgrade": "Improve service",
         "upgrade_type": "Enhancement Type",
         "upgrade_types": {
@@ -539,6 +570,7 @@
       "use_owndomain": "Use an existing domain"
     },
     "configoptions_services": {
+      "no_price": "The option “{_option}” has no prices in {_currency}, the service currency.",
       "title": "Service configuration options",
       "subheading": "Define the additional options available for your customers' services, including customizations and provisioning modules.",
       "show": {

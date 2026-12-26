@@ -18,6 +18,7 @@
     "details": "Factuurgegevens",
     "index": "Mijn facturen",
     "paymethod": "Betalingsmethode",
+    "paymethod_other": "Andere betaalmethode",
     "index_description": "Hieronder vindt u een lijst van uw facturen.",
     "identifier": "Factuur-ID",
     "filters": {
@@ -43,11 +44,14 @@
       "setting_fielddescription": "Bankgegevens die op de factuur moeten worden weergegeven",
       "flash": "Gelieve de betaling over te maken op de bankrekening die op de factuur staat vermeld. Uw bestelling wordt verwerkt zodra de betaling is ontvangen."
     },
+    "amount_due": "Nog te betalen",
     "balance": {
       "success": "Het saldo is gebruikt om de factuur te betalen.",
       "balance_addition": "Toevoegen van saldo aan de factuur",
       "balance_addition_description": "Toevoeging van {_amount} afgetrokken van de factuur.",
       "title": "Krediet",
+      "returned": "annulering van de factuur {_number}",
+      "taken_back": "de terugname van de factuur krediet {_number}",
       "balance_not_enough": "Het saldo is niet voldoende om het aan de factuur toe te voegen.",
       "disabled": "Betaling per saldo is uitgeschakeld.",
       "exceeds_total": "Het gebruikte saldo overschrijdt het totaal van de factuur.",
@@ -100,6 +104,7 @@
     "show": "Service Details",
     "upgradeservice": "Verbeter de service",
     "renewbtn": "Service verlengen",
+    "price_unavailable": "Prijs niet beschikbaar",
     "managebtn": "Beheer de service",
     "manageoptions": "Service opties",
     "expire_date": "Vervaldatum",
@@ -306,6 +311,16 @@
       "already_enabled": "De dubbele authenticatie is al geactiveerd.",
       "not_enabled": "De dubbele authenticatie is niet geactiveerd."
     },
+    "api_accesses": {
+      "title": "Toegang via API",
+      "description": "Apps die verbonden zijn met uw account. Herroep een toegang die u niet langer gebruikt: de app moet opnieuw inloggen.",
+      "connection": "Verbinding via API",
+      "created": "De creatie :",
+      "last_used": "Laatste gebruik:",
+      "expires": "Het einde:",
+      "revoke": "herroepen",
+      "revoked": "De toegang is ingetrokken."
+    },
     "changepassword": "Uw wachtwoord is met succes gewijzigd.",
     "security_question_removed": "De kwestie van veiligheid is verwijderd."
   },
@@ -394,8 +409,8 @@
     "service_suspended": "De dienst is opgeschort",
     "power_success": "De actie is succesvol uitgevoerd",
     "power_error": "Er is een fout opgetreden tijdens het uitvoeren van de actie",
-    "email_not_verified": "Uw e-mailadres is niet geverifieerd. &nbsp;<a href=\"{_url}\">Klik hier</a>&nbsp; om een nieuwe verificatielink te ontvangen.",
-    "service_not_paid": "De verlengingsfactuur is beschikbaar. &nbsp;<a href=\"{_url}\">Klik hier</a>&nbsp; om ervoor te betalen en een onderbreking te voorkomen.",
+    "email_not_verified": "Uw e-mailadres is niet geverifieerd. <a href=\" {_url} \">Klik hier</a> om een nieuwe verificatielink te ontvangen.",
+    "service_not_paid": "De vernieuwingsfactuur is beschikbaar. <a href=\" {_url} \">Klik hier</a> om te betalen en een onderbreking te voorkomen.",
     "email_verification_sent": "Er is een nieuwe verificatielink naar uw e-mailadres gestuurd.",
     "internalerror": "Er is een interne fout opgetreden tijdens het weergeven van de service",
     "cannot_renew": "Deze service kan niet worden verlengd",

@@ -18,6 +18,7 @@
     "details": "Invoice Details",
     "index": "My Invoices",
     "paymethod": "Payment method",
+    "paymethod_other": "Other means of payment",
     "index_description": "Below is a list of your invoices.",
     "identifier": "Invoice ID",
     "filters": {
@@ -43,11 +44,14 @@
       "setting_fielddescription": "Bank information to display on the invoice",
       "flash": "Please make the payment to the bank account indicated on the invoice. Your order will be processed once payment is received."
     },
+    "amount_due": "remains to pay",
     "balance": {
       "success": "The balance was used to pay the bill.",
       "balance_addition": "Addition of balance to the invoice",
       "balance_addition_description": "Addition of {_amount} deducted from the invoice.",
       "title": "Credit",
+      "returned": "cancellation of the {_number} invoice",
+      "taken_back": "Recovery of credit from {_number}",
       "balance_not_enough": "The balance is not enough to add it to the invoice.",
       "disabled": "Payment by balance is deactivated.",
       "exceeds_total": "The amount of the balance used exceeds the total invoice.",
@@ -100,6 +104,7 @@
     "show": "Service Details",
     "upgradeservice": "Improve service",
     "renewbtn": "Renew Service",
+    "price_unavailable": "Price not available",
     "managebtn": "Manage the service",
     "manageoptions": "Service Options",
     "expire_date": "Expiration Date",
@@ -306,6 +311,16 @@
       "already_enabled": "Double authentication is already activated.",
       "not_enabled": "Double authentication is not activated."
     },
+    "api_accesses": {
+      "title": "Access by API",
+      "description": "Applications connected to your account. Revoke access that you no longer use: the app will need to log in again.",
+      "connection": "Connection with API",
+      "created": "The Creation :",
+      "last_used": "The last use:",
+      "expires": "Finally :",
+      "revoke": "revoked",
+      "revoked": "Access has been revoked."
+    },
     "changepassword": "Your password has been successfully changed.",
     "security_question_removed": "The security issue has been removed."
   },
@@ -393,8 +408,8 @@
     "service_suspended": "The service is suspended",
     "power_success": "The action was successfully carried out",
     "power_error": "An error occurred while performing the action",
-    "email_not_verified": "Your email address is not verified. &nbsp;<a href=\"{_url}\">Click here</a>&nbsp; to receive a new verification link.",
-    "service_not_paid": "The renewal invoice is available. &nbsp;<a href=\"{_url}\">Click here</a>&nbsp; to pay for it and avoid an interruption.",
+    "email_not_verified": "Your email address is not verified. <a href=\" {_url} \">Click here</a> to receive a new verification link.",
+    "service_not_paid": "The renewal bill is available. <a href=\" {_url} \">Click here</a> to pay it and avoid interruption.",
     "email_verification_sent": "A new verification link has been sent to your email address.",
     "internalerror": "An internal error occurred while viewing the service",
     "cannot_renew": "This service cannot be renewed",

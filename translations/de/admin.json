@@ -9,6 +9,7 @@
   },
   "locales": {
     "translations_saved": "Die Übersetzungen wurden erfolgreich aufgenommen.",
+    "setting_not_translatable": "Die Einstellung „{_setting}“ wird nicht übersetzt.",
     "subheading": "Übersetzung",
     "title": "Sprachen",
     "changedefaulthelp": "Sie können die Standardsprache in den globalen Einstellungen ändern.",
@@ -64,6 +65,7 @@
     "title": "API-Schlüssel",
     "subheading": "Verwalten Sie alle Ihre CLIENTXCMS-API-Schlüssel.",
     "last_used": "Letzte Verwendung",
+    "expired": "Ablauf der {_date}",
     "is_admin": "Administratorberechtigung",
     "admin_help": "Die API-Schlüssel für Administratoren haben Zugriff auf alle Funktionen des Systems.",
     "create": {
@@ -104,9 +106,12 @@
     "subheading": "Willkommen auf dem Admin-Dashboard",
     "monthly_usage": "Kumulierter Verbrauch des Monats",
     "notification_error": "In den letzten 24 Stunden ist beim Senden von E-Mails ein Fehler aufgetreten. Fehler: {_message}",
+    "stripe_webhook_secret": "Das Stripe Webhook-Geheimnis fehlt oder hat seinen Beispielwert beibehalten. Stripe-Zahlungen werden nicht automatisch bestätigt, solange Ihr Stripe-Konto nicht in den Gateway-Einstellungen gespeichert ist.",
     "cron_never_executed": "Der Taskplaner scheint nie ausgeführt worden zu sein. Überprüfen Sie die Cron-Job-Konfiguration.",
     "cron_inactive_since": "Der Aufgabenplaner antwortet ab dem {_date} nicht mehr. Überprüfen Sie, ob die cron-Aufgabe jede Minute ausgeführt wird.",
     "cron_task_failed": "Die geplante Aufgabe „{_task}“ hat den {_date} versagt. Fehler: {_message}",
+    "provider_removals_abandoned": "Die gelöschten Kontodaten konnten bei einem Zahlungsanbieter ( {_count} ) nicht entfernt werden: {_items}. Entfernen Sie sie aus dem Anbieterbereich und starten Sie dann \"php artisan payments {_retry} -removals --done=number\".",
+    "provider_removals_account": "Konto {_id}",
     "queue_worker_inactive": "Der Warteschlangenarbeiter hat seit mehr als 5 Minuten nicht geantwortet.",
     "queue_jobs_blocked": "{_count} Aufgabe(s) warten auf ihre Ausführung seit mehr als 15 Minuten.",
     "queue_jobs_reserved": "{_count} Aufgabe(s) werden von einem Worker für zu lange reserviert.",
@@ -454,6 +459,10 @@
   },
   "credit_notes": {
     "title": "Vermögenswerte",
+    "credit_note": "haben",
+    "issued": "Emis",
+    "date": "Datum der Emission",
+    "refund_for_invoice": "Auf der Rechnung haben {_number}",
     "issue_credit_note": "Einen Kredit ausstellen",
     "select_invoice": "Wählen Sie eine Rechnung aus",
     "no_invoices": "Für diesen Kunden wurden keine Rechnungen gefunden",
@@ -489,7 +498,10 @@
       "complete": "Als bezahlt markieren",
       "refund": "Als erstattet markieren",
       "cancel": "Als storniert markieren",
-      "fail": "Als fehlgeschlagen markieren"
+      "fail": "Als fehlgeschlagen markieren",
+      "not_deletable": "Nur eine Rechnung, die in Verzögerung ist oder abgesagt wurde und nie ausgestellt wurde, kann gelöscht werden.",
+      "credit_spent": "Der Kunde hat bereits einen Teil des Kredits dieser Rechnung ausgegeben. Öffnen Sie die Rechnung, um den betreffenden Betrag zu sehen, bevor Sie sie zurückzahlen oder stornieren.",
+      "already_done": "Die Rechnung ist bereits in diesem Zustand"
     },
     "export": {
       "btn": "Exporteur",
@@ -497,7 +509,8 @@
       "subheading": "Rechnungen im CSV-, XLSX- oder PDF-Format exportieren",
       "format": "Format",
       "date_to": "Enddatum",
-      "date_from": "Startdatum"
+      "date_from": "Startdatum",
+      "too_many": "Dieser Export überschreitet {_max} Rechnungen, die Grenze dieses Formats. Bitte reduzieren Sie die Zeit oder fügen Sie einen Filter hinzu."
     },
     "filters": {
       "date_from": "Seitdem erstellte Rechnungen",
@@ -510,6 +523,9 @@
     "deliveredsuccess": "Das Produkt wurde erfolgreich ausgeliefert",
     "deliveryqueued": "Die Produktlieferung wurde erfolgreich in die Warteschlange gestellt",
     "not_deliverable": "Nur ein Artikel einer bezahlten Rechnung, nicht geliefert, nicht storniert oder zurückerstattet, kann geliefert werden",
+    "credit_taken_back": "Diese Rechnung hat das Guthaben des Kunden gutgeschrieben: Rückzahlung oder Stornierung wird {_amount} auf diesem Guthaben zurückerhalten.",
+    "credit_already_spent": "{_amount} wurden bereits ausgegeben und werden nicht wieder aufgenommen: Das Guthaben wird nie negativ, und dieser Betrag wird in der Rechnungsverlauf bleiben.",
+    "not_cancellable": "Nur ein Artikel einer bezahlten Rechnung kann storniert werden.Vor der Bezahlung entfernen Sie die Zeile aus der Schleife oder stornieren Sie die Rechnung und erstellen Sie sie ohne diesen Artikel neu",
     "not_delivered": "Der Artikel wurde nicht geliefert: Sein Typ wird durch keine Erweiterungen unterstützt, oder eine andere Lieferung ist bereits im Gange",
     "notified": "Der Kunde wurde benachrichtigt",
     "regenerate_pdf": "PDF regenerieren",
@@ -537,6 +553,10 @@
       "not_in_draft": "Die Rechnung liegt nicht in Entwürfen vor",
       "empty": "Dieser Rechnung wurden keine Artikel hinzugefügt",
       "set_in_draft": "Die Rechnung kann nun bearbeitet werden.",
+      "other_customer": "Dieser Service gehört einem anderen Kunden als dem der Rechnung.",
+      "closed": "Diese Rechnung kann nicht mehr geändert werden: Es können keine Dienstleistungen hinzugefügt werden.",
+      "partly_paid": "Dieser Service ist auf der Rechnung # {_id}, die bereits teilweise bezahlt wurde. Diese Rechnung muss vollständig bezahlt werden, bevor der Service zu einem anderen hinzugefügt wird.",
+      "renewal_pending": "Dieser Service hat bereits eine Erneuerung auf der Rechnung # {_id}. Beenden Sie oder stornieren Sie diese Erneuerung, bevor Sie eine weitere hinzufügen.",
       "invoiceserviceinfo": "Für diesen Service steht eine vorhandene Rechnung zur Verfügung. Wenn Sie dieses Produkt hinzufügen, wird die Rechnung #{_id} storniert.",
       "not_in_pending": "Die Rechnung ist nicht abzuwarten."
     },
@@ -574,6 +594,12 @@
           "draft_invoice": "Rechnungsentwurf",
           "send_invoice": "Rechnung gesendet",
           "paid_invoice": "Zahlung bestätigt",
+          "extra_payment": "Bezahlung zusätzlich erhalten, zu erstatten",
+          "balance_returned": "Abrechnung auf dem Kredit des Kunden",
+          "credit_taken_back": "Kredit der Rechnung auf das Guthaben des Kunden zurückgenommen",
+          "cancelled_service_renewed": "Bezahlte Erneuerung für stornierte Dienstleistung: zu erstatten oder wiederherzustellen",
+          "renewal_dropped": "Erneuerung bezahlt, aber nicht angewendet, der Service ist beendet: zu erstatten",
+          "partial_payment": "Teilzahlung erhalten, der Rest ist noch zu zahlen",
           "failed_invoice": "Zahlung fehlgeschlagen",
           "pending_invoice": "Zahlung ausstehend",
           "add_line": "Position hinzugefügt",
@@ -605,6 +631,7 @@
     "payinvoicedescription": "Belasten Sie die Rechnung von einer Kundenquelle, um die Rechnung zu bezahlen.",
     "regenerated_pdf_success": "Die PDF-Rechnung wurde erfolgreich wiederhergestellt.",
     "edit_not_pending": "Nur wartende Rechnungen können geändert werden.",
+    "issued_field_locked": "Diese Rechnung wird ausgestellt: Dieses Feld ändert sich nicht mehr. Erstellen Sie eine Rechnung, um sie zu korrigieren.",
     "notify_not_pending": "Nur wartende Rechnungen können benachrichtigt werden.",
     "notify_sent": "Die Benachrichtigung wurde gesendet."
   },
@@ -663,6 +690,7 @@
   },
   "settings": {
     "title": "Parameter",
+    "page_link_help": "Eine vollständige Adresse oder eine Seite der Website (Beispiel: /cgu).",
     "core": {
       "title": "Allgemeine Einstellungen",
       "description": "Allgemeine Parameter von CLIENTXCMS (Name, Adresse, Logo, Favicon, Mail)",
@@ -697,11 +725,13 @@
         "title": "Globale Einstellungen",
         "success": "Die Einstellungen im Kundenbereich wurden erfolgreich gespeichert.",
         "description": "Einstellungen für den Kundenbereich",
+        "timezone_pending": "{_saved} wurde gespeichert, wurde aber nie angewendet, die Anwendung verwendet {_current}. Um es anzuwenden, wählen Sie es aus der Liste und dann speichern.",
         "fields": {
           "app_name": "Name des Kundenbereichs",
           "app_env": "Kundenbereich Umwelt",
           "app_debug": "Debug-Modus",
           "app_timezone": "Zeitzone",
+          "app_timezone_help": "Zonenwechsel verschiebt das Lesen von bereits gespeicherten Datumsangaben wie Fälligkeiten und Rechnungen. Sie werden nicht konvertiert.",
           "app_address": "Adresse des Kundenbereichs (auf Rechnungen verfügbar)",
           "app_logo": "Logo des Kundenbereichs",
           "app_favicon": "Kundenbereich Favicon",
@@ -716,6 +746,7 @@
         "title": "Sicherheitseinstellungen",
         "description": "Sicherheitseinstellungen im Kundenbereich",
         "auth": "Authentifizierung",
+        "registration": "Registrierung",
         "password_levels": {
           "compatibility": "Kompatibilität – mindestens 8 Zeichen",
           "standard": "Standard – 12 Zeichen, Großbuchstaben, Kleinbuchstaben und Zahlen",
@@ -749,6 +780,21 @@
             "ovh_sender": "OVHcloud-Absender"
           }
         },
+        "mfa": {
+          "title": "Grenzen der doppelten Authentifizierung",
+          "fields": {
+            "mfa_email_max_attempts": "Test mit Code per E-Mail gesendet",
+            "mfa_email_max_cycles": "Ausgelaufene E-Mail-Codes vor dem Versandunterbrechen",
+            "mfa_email_cooldown_minutes": "Pause von E-Mails (in Minuten)",
+            "mfa_email_code_ttl_minutes": "Gültigkeit eines per E-Mail gesendeten Codes (in Minuten)",
+            "mfa_device_max_attempts": "Tests mit der App oder einem Notrufcode vor dem Sperren",
+            "mfa_device_lock_minutes": "Laufzeit der Sperrung (in Minuten)",
+            "mfa_sms_daily_cap": "Maximale Anzahl von SMS pro Konto und pro Tag (0: kein Versand)",
+            "mfa_sms_code_ttl_minutes": "Gültigkeit eines per SMS gesendeten Codes (in Minuten)",
+            "mfa_trusted_devices_max": "Maximale Anzahl vertrauenswürdiger Geräte pro Konto (0: keine)",
+            "trust_device_days": "Zuverlässige Lebensdauer eines Geräts (in Tagen)"
+          }
+        },
         "fields": {
           "admin_prefix": "Präfix für die Verwaltung",
           "hash_driver": "Hash-Treiber",
@@ -760,6 +806,7 @@
           "gdpr_purge_inactive_days": "Anzahl der Tage, bevor inaktive Clients gelöscht werden",
           "register_toslink": "Link zu den Allgemeinen Nutzungsbedingungen zur Registrierung",
           "register_toslink_help": "Wenn eingegeben, wird ein obligatorisches Kontrollkästchen mit diesem Link im Registrierungsformular angezeigt.",
+          "register_toslink_other": "Der Link zu den allgemeinen Verkaufsbedingungen, der bei der Zahlung angezeigt wird, ist auf der Seite geregelt:",
           "allow_registration": "Registrierung zulassen",
           "allow_api_registration": "Registrierung über die Client-API zulassen",
           "allow_api_registration_help": "Keine Wirkung, solange die Client-API in den API-Einstellungen deaktiviert ist.",
@@ -772,7 +819,11 @@
           "passkeys_enabled": "Autorisieren Sie Zugriffsschlüssel für Kunden",
           "banned_emails_help": "Durch Kommas getrennt (z. B. mailinator.com, yopmail.com, exemple@example.com)",
           "hash_driver_help": "/!\\ Die alten Passwörter sind nicht mit dem neuen Treiber kompatibel. Sie müssen die Benutzerpasswörter zurücksetzen.",
-          "gdpr_purge_inactive_days_help": "Anzahl der Tage der Inaktivität vor der Löschung der Kundendaten (DSGVO)."
+          "gdpr_purge_inactive_days_help": "Anzahl der Tage der Inaktivität vor der Löschung der Kundendaten (DSGVO).",
+          "gdpr_purge_scheduled": "Entfernen Sie jede Nacht inaktive Kundenkonten",
+          "gdpr_purge_scheduled_help": "Jeder Kunde wird 30, 7 und 1 Tage im Voraus per E-Mail benachrichtigt, und eine Anmeldung löscht die Löschung. Ein Konto mit einer bezahlten Rechnung, einer wartenden Rechnung oder einem laufenden Service wird beibehalten.",
+          "purge_deleted_records": "Endgültig löschen gelöschter Elemente",
+          "purge_deleted_records_help": "{_years} Jahre nach der Löschung werden Tickets, Dateien und Dienste gelöscht, und ehemalige Teammitglieder verlieren ihre Identität."
         },
         "success": "Die Sicherheitseinstellungen wurden erfolgreich gespeichert."
       }
@@ -806,6 +857,11 @@
         "square": {
           "location_help": "Square-Standort-ID (im Developer Dashboard zu finden)",
           "webhook_help": "Signatur zur Validierung der Webhooks (optional)"
+        },
+        "paypal": {
+          "refused_sandbox": "PayPal lehnt diese IDs im Sandbox-Modus ab. Nichts wurde gespeichert: Überprüfen Sie die Client-ID, das Geheimnis und den gewählten Modus.",
+          "refused_live": "PayPal lehnt diese IDs im realen Modus ab. Nichts wurde gespeichert: Überprüfen Sie die Client-ID, das Geheimnis und den gewählten Modus.",
+          "unavailable": "PayPal konnte diese IDs nicht überprüfen. Nichts wurde gespeichert: Versuchen Sie es in wenigen Minuten erneut."
         },
         "success": "Die Gateway-Konfiguration wurde erfolgreich gespeichert."
       }
@@ -888,11 +944,16 @@
     "updated": "Die Informationen wurden erfolgreich aktualisiert.",
     "updated_elements": "Die {_counts}-Elemente wurden erfolgreich aktualisiert.",
     "no_items_selected": "Keine Artikel ausgewählt",
+    "mass_action_summary": "Aktualisierte Elemente: {_updated}, abgelehnte Elemente: {_refused}.",
     "mass_action_failed": "Element Nr. {_id} unverändert: {_message}",
     "mass_action_unknown_reason": "Unbekannter Grund"
   },
   "create": "Schaffen",
   "blanktochange": "Lassen Sie das Feld leer, damit Sie sich nicht ändern",
+  "secret": {
+    "saved": "Ein Wert wird gespeichert. Lassen Sie ihn leer, um ihn zu speichern.",
+    "clear": "Löschen des registrierten Wertes"
+  },
   "toggle_password_visibility": "Das Passwort anzeigen oder verbergen",
   "blanktonolimit": "Lassen Sie das Feld leer, um es nicht einzuschränken",
   "updatedetails": "Details zum Update",

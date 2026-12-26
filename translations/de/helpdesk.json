@@ -68,6 +68,7 @@
     "staff": "Persönlich",
     "ticket_closed_reply": "Es ist nicht möglich, auf ein geschlossenes Ticket zu antworten.",
     "ticket_created": "Ihr Ticket wurde erstellt.",
+    "ticket_reply_too_soon": "Sie haben gerade eine Nachricht gesendet. Warten Sie ein paar Sekunden, bevor Sie eine weitere senden.",
     "ticket_message_cannot_edit": "Diese Nachricht kann nicht geändert werden."
   },
   "admin": {

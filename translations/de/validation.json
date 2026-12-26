@@ -82,6 +82,7 @@
     "numeric": "Der Wert von {_attribute} darf nicht größer als {_max} sein.",
     "string": "Der Text in {_attribute} darf nicht mehr als {_max} Zeichen enthalten."
   },
+  "max_bytes": "Der Text von {_attribute} ist zu lang: Er darf {_max}-Bytes nicht überschreiten, einschließlich Formatierung.",
   "max_digits": "Das Feld {_attribute} darf nicht länger als {_max} Ziffern sein.",
   "mimes": "Das Feld {_attribute} muss eine Datei des folgenden Typs sein: {_values}.",
   "mimetypes": "Das Feld {_attribute} muss eine Datei des folgenden Typs sein: {_values}.",
@@ -101,6 +102,7 @@
   "not_in": "Das ausgewählte Feld {_attribute} ist ungültig.",
   "not_regex": "Das Format des Felds {_attribute} ist ungültig.",
   "numeric": "Das Feld {_attribute} muss eine Zahl enthalten.",
+  "page_link": "Das Feld {_attribute} muss eine http- oder https-Adresse oder eine Seite der Website sein, die mit / beginnt (Beispiel: /cgu).",
   "password": {
     "letters": "Das Feld {_attribute} muss mindestens einen Buchstaben enthalten.",
     "mixed": "Das Feld {_attribute} muss mindestens einen Großbuchstaben und einen Kleinbuchstaben enthalten.",
@@ -117,6 +119,8 @@
   "prohibited_if": "Das Feld {_attribute} ist nicht zulässig, wenn {_other} auf {_value} festgelegt ist.",
   "prohibited_unless": "Das Feld {_attribute} ist nicht zulässig, es sei denn, {_other} ist einer der {_values}-Werte.",
   "prohibits": "Das Feld {_attribute} verhindert, dass {_other} vorhanden ist.",
+  "public_http_url": "Das Feld {_attribute} muss eine öffentliche http- oder https-Adresse sein (private, lokale und lokale Links werden nicht unterstützt).",
+  "public_smtp_host": "Das Feld {_attribute} sollte einen öffentlichen Server bezeichnen (private, lokale und lokale Linkadressen werden nicht unterstützt).",
   "regex": "Das Format des Felds {_attribute} ist ungültig.",
   "required": "Das Feld {_attribute} ist erforderlich.",
   "required_array_keys": "Das Feld {_attribute} muss Einträge enthalten für: {_values}.",

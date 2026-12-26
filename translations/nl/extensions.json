@@ -87,9 +87,11 @@
     "extension_version_not_compatible": "De extensieversie {_extension} ({_current}) is niet compatibel met de vereiste versie ({_version}).",
     "cache_cleared": "De cache is gewist.",
     "enabled": "De extensie is succesvol geactiveerd.",
+    "enabled_database_failed": "De extensie is ingeschakeld, maar de migratie of de basisgegevens konden niet worden toegepast. Bekijk de logboeken, laad de pagina opnieuw op en schakel de extensie uit en activeer deze opnieuw.",
     "disabled": "De extensie is succesvol uitgeschakeld.",
     "updated": "De extensie is succesvol bijgewerkt.",
     "update_failed": "De installatie of update van de extensie is mislukt.",
+    "updated_database_failed": "De extensie werd bijgewerkt, maar de migratie of de basisgegevens konden niet worden toegepast.",
     "uninstalled": "De extensie is succesvol verwijderd.",
     "uninstall_must_disable_first": "De extensie moet worden uitgeschakeld voordat deze kan worden verwijderd.",
     "uninstall_failed": "De ontmanteling is mislukt."
