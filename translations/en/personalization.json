@@ -276,7 +276,8 @@
         "light": "Bright",
         "dark": "Dark",
         "both": "Both"
-      }
+      },
+      "theme_default_mode": "Default theme (when both are allowed)"
     }
   }
 }

@@ -2889,7 +2889,8 @@
           "light": "Duidelijk",
           "dark": "Donker",
           "both": "Beide"
-        }
+        },
+        "theme_default_mode": "Standaardthema (wanneer beide zijn toegestaan)"
       }
     }
   },

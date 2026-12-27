@@ -276,7 +276,8 @@
         "light": "Hell",
         "dark": "Dunkel",
         "both": "Beide"
-      }
+      },
+      "theme_default_mode": "Standard-Design (wenn beide erlaubt sind)"
     }
   }
 }
