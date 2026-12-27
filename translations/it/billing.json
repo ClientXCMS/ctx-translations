@@ -1,4 +1,10 @@
 {
+  "service_nature": {
+    "label": "Natura del servizio",
+    "online": "Servizio online",
+    "human": "Prestito garantito da una persona",
+    "help": "IVA di un privato all'estero: quella del suo paese per un servizio online (nessuna al di fuori dell'Unione europea), quella del tuo negozio per una prestazione (problema, installazione, formazione)."
+  },
   "admin": {
     "upgrades": {
       "title": "Miglioramenti del servizio",

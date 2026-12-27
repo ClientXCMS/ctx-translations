@@ -1,4 +1,10 @@
 {
+  "service_nature": {
+    "label": "naturaleza del servicio",
+    "online": "Servicio en línea",
+    "human": "Prestaciones aseguradas por una persona",
+    "help": "IVA de un particular en el extranjero: el de su país para un servicio en línea (ninguno fuera de la Unión Europea), el de su tienda para una prestación (resolución de problemas, instalación, formación)."
+  },
   "admin": {
     "upgrades": {
       "title": "Mejoras en el servicio",

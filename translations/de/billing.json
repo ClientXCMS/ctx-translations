@@ -1,4 +1,10 @@
 {
+  "service_nature": {
+    "label": "Natur des Dienstes",
+    "online": "Service online",
+    "human": "Leistung von einer Person gewährt",
+    "help": "Mehrwertsteuer eines Einzelnen im Ausland: die des Landes für einen Online-Dienst (keine außerhalb der Europäischen Union), die Ihres Shops für eine Leistung (Lösung, Installation, Ausbildung)."
+  },
   "admin": {
     "upgrades": {
       "title": "Service-Verbesserungen",

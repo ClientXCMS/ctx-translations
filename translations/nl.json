@@ -1169,6 +1169,12 @@
     }
   },
   "lang.fr.billing": {
+    "service_nature": {
+      "label": "De aard van de service",
+      "online": "Service online",
+      "human": "Verzekerd door een persoon",
+      "help": "BTW van een particulier in het buitenland: die van zijn land voor een online dienst (geen buiten de Europese Unie), die van uw winkel voor een dienst (problemen oplossen, installeren, opleidingen)."
+    },
     "admin": {
       "upgrades": {
         "title": "Verbeteringen in de service",

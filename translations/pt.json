@@ -1169,6 +1169,12 @@
     }
   },
   "lang.fr.billing": {
+    "service_nature": {
+      "label": "Natureza do Serviço",
+      "online": "Serviço on-line",
+      "human": "Prestação assegurada por uma pessoa",
+      "help": "IVA de um particular no estrangeiro: o do seu país para um serviço on-line (nenhum fora da União Europeia), o da sua loja para uma prestação (resolução de problemas, instalação, treinamento)."
+    },
     "admin": {
       "upgrades": {
         "title": "Melhorias de serviço",
