@@ -1054,6 +1054,12 @@
     }
   },
   "lang.fr.billing": {
+    "service_nature": {
+      "label": "Nature of Service",
+      "online": "Service on line",
+      "human": "Provision provided by one person",
+      "help": "VAT of an individual abroad: that of his or her country for an online service (no outside the European Union), that of your store for a service (discovery, installation, training)."
+    },
     "admin": {
       "upgrades": {
         "title": "Service Improvements",

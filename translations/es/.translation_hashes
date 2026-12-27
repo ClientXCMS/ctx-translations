@@ -880,7 +880,11 @@
     "admin.subscriptions.title": "3485b0384f9eb2fd9c66281d0cf49328cda16ccef01fbc45c6cf5125f0eda1dd",
     "admin.title": "54e2980e6d2f726fbbb20d86c8813c4d70a4d21d21c22562b17b39c40cc1e57a",
     "admin.upgrades.description": "085421e02435b7ec67f293434d06ab650b111f9c208a11f6d0ec084cdcd3aa69",
-    "admin.upgrades.title": "4f21a18d3ffa9e820f2f74ed1a5d19698299d7254bec953553bf148fb16cae45"
+    "admin.upgrades.title": "4f21a18d3ffa9e820f2f74ed1a5d19698299d7254bec953553bf148fb16cae45",
+    "service_nature.help": "772b4158e816181326b43160ec19dc311ff5047219f2c493c5ec5628f8bcb0e1",
+    "service_nature.human": "88a43848ba54e8a56e01c7f3993a97094f22ad8d26081420242318ad078c8b81",
+    "service_nature.label": "99bbe8e1ea8915e05a7a18ca67362cf16d90b4cf669da28e9a4a74c82c9e4dc1",
+    "service_nature.online": "8e81e86594e267de9e8ce913b5c456a018c925cb7c4304dc14fabb181dd45b26"
   },
   "client": {
     "alerts.account_blocked": "cb0ed64bc20d41eda1f07b3ee95da81f273955d2df1dedfaa2f53106a7e78c3c",
