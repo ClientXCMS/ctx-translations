@@ -37,6 +37,7 @@
       "service_unsuspended": "Service {_id} not suspended",
       "invoice_paid": "Invoice {_id} paid",
       "service_renewed": "Service {_id} renewed",
+      "service_renewal_unpriced": "{_id} unchargeable service: no fee for its periodicity",
       "other": "Other",
       "service_expired": "Service {_id} expired",
       "extension_enabled": "{_extension} extension enabled",
@@ -534,6 +535,7 @@
       "choose_invoice": "Please select an invoice to issue a credit note",
       "reason": "Reason to have it",
       "amount_exceeds_remaining": "The amount of the credit cannot exceed the remaining amount of the invoice ({_remaining})",
+      "invoice_not_paid": "A have credits the customer’s balance: it can only be issued on a paid invoice.",
       "subheading": "Here is the list of all system assets",
       "fund_reason": "Have issued for a customer background addition: {_number}",
       "created_success": "The credit note has been successfully issued",
@@ -554,7 +556,7 @@
         "total": "Total including tax",
         "by_currency": "Detail by currency"
       },
-      "delete_balance_warning": "Deleting a credit does not modify the customer's balance.",
+      "delete_balance_warning": "The removal of an owning does not change the customer’s balance and the amount of the owning cannot be credited again.",
       "amount": "amount",
       "deleted_success": "The {_number} has been successfully removed."
     },
@@ -659,7 +661,7 @@
             "draft_invoice": "Invoice drafted",
             "send_invoice": "Invoice sent",
             "paid_invoice": "Payment confirmed",
-            "extra_payment": "Payment received, to be refunded",
+            "extra_payment": "Payment received while the invoice is already paid, cancelled or without object: to be refunded or processed by hand",
             "balance_returned": "Accounts on the customer’s credit",
             "credit_taken_back": "Credit of the invoice recovered on the client's balance",
             "cancelled_service_renewed": "Renewal paid for cancelled service: to be refunded, or service to be restored",
@@ -670,7 +672,11 @@
             "add_line": "Line added",
             "remove_line": "Line removed",
             "delete_invoice": "Invoice deleted",
-            "update_balance": "Balance updated"
+            "update_balance": "Balance updated",
+            "outdated_invoice": "Unobject invoice: the service has been renewed, improved, refactored or terminated since. If it remains open, refactor its other lines and then cancel it.",
+            "payment_mismatch": "Payment received but not applied (sum or currency other than the invoice, modified since): to be refunded or processed by hand",
+            "payment_unconfirmed": "Payment held by the gateway (current verification): to be checked at home, then validated or cancelled by hand",
+            "delivery_refused": "Pay Line Not Delivered: The service has ended. Reactivate it and then deliver the line, or refund the customer"
           }
         },
         "fulfillment": {
@@ -766,7 +772,12 @@
           "from_address": "Shipping address",
           "from_name": "Shipment Name",
           "greeting": "Greeting at the beginning of the email",
-          "domain": "Customer area domain",
+          "domain": "Address of site",
+          "domain_help": "All links on the site follow this address as soon as you register.With a false address, no one can log in anymore, even to the administration.",
+          "domain_confirmation": "Confirm the new website address",
+          "domain_confirmation_help": "It can only be filled in if the address changes.",
+          "domain_invalid": "The site address must be complete, for example https://client.exemple.com.",
+          "domain_unconfirmed": "New address: Enter it a second time in the confirmation field, or reset {_address}.",
           "salutation": "End of email greeting",
           "test": {
             "btn": "Test the connection",
@@ -1001,7 +1012,10 @@
       "editwarning": "Be careful, modifying or deleting metadata can have consequences on the system. Please be sure of what you are doing.",
       "updated": "Metadatas was successfully updated.",
       "model_not_found": "The element is not found.",
-      "invalid_key": "A new key can only contain tiny letters without accent, numbers and the _ character."
+      "invalid_key": "A new key can only contain tiny letters without accent, numbers and the _ character.",
+      "invalid_key_full_admin": "A new key can only contain letters without accent, numbers, spaces and common signs, with no spaces at the end.",
+      "write_only": "To set or replace {_keys}, add a line with that key and the new value. To remove the value, add the line without value.",
+      "protected_keys": "Protected, unregistered keys: {_keys}. Other metadata has been updated."
     },
     "flash": {
       "created": "Successfully created item.",
@@ -1280,6 +1294,11 @@
       "pay_with_balance": "Pay part of the bill with the balance",
       "pay": "Pay the invoice",
       "invoice_not_payable": "This invoice cannot be paid",
+      "outdated": "This bill no longer corresponds to your service, modified or terminated since: it can no longer be paid. Request a new renewal or improvement from the service page, or contact us.",
+      "service_being_paid": "A payment is ongoing on this service’s {_number} invoice. Wait for confirmation before continuing.",
+      "service_on_shared_invoice": "This service is already charged with other items on the {_number} invoice. Please adjust this invoice or contact us.",
+      "payment_not_applied": "Your payment has been received, but it could not be applied to this invoice.Our team is aware of this and will process it: do not pay a second time.",
+      "payment_pending": "The invoice will be marked as paid as soon as it is confirmed.",
       "thank": "Thank you for your payment",
       "thankmessage": "If you have any questions, please do not hesitate to contact us.",
       "details": "Invoice Details",
@@ -3386,7 +3405,7 @@
         "address": "IP address",
         "port": "Port",
         "type": "Server Type",
-        "credentials_required": "To change the address or host name of that server, enter the ID and password again: those saved are never sent to another destination.",
+        "credentials_required": "To change the address, host name, port, or type of that server, enter the ID and password again: those saved are never sent to another destination.",
         "target_not_allowed": "This address cannot be tested: the machine itself, local link and reserved addresses are rejected.",
         "certificate_not_verified": "The panel certificate could not be verified ( {_reason} ). Install a recognized certificate, or accept an unchecked certificate in the server sheet.",
         "accept_unverified_certificate": "Accept an unchecked certificate",
@@ -3453,7 +3472,7 @@
         "title": "Services",
         "server_errors": {
           "title": "Services to Repeat",
-          "filter": "Error of the server",
+          "filter": "followed",
           "option": "Return to Team"
         },
         "add_days": "Add days",
@@ -3508,7 +3527,11 @@
           "btn2": "Issue the invoice",
           "remove": "Withdraw invoice",
           "removed": "The invoice has been successfully withdrawn",
-          "no_price": "This service does not have prices in {_currency}, its currency. Enter the price of the service, or that of its product in that currency.",
+          "no_price_title": "Renewal Impossible Without Tariffs",
+          "no_price": "No tariffs in {_currency} for the “{_period}” periodicity: no renewal bills are created.",
+          "no_price_help": "Enter the price for this service, or its product if the service has no price for it. Enter 0 for a free renewal.",
+          "no_price_domain_help": "Find out the price of your domain extension.",
+          "no_price_upgrade_help": "A paid improvement awaits delivery: find out the price on the new product, “{_product}”.",
           "cancelled": "This service is cancelled or will be. Restore it before charging its renewal.",
           "fromexistinginvoice": "Add to an existing pending invoice",
           "refused": {
@@ -3552,7 +3575,8 @@
           "in_queue": "Service delivery is already in the queue",
           "reinstall": "The service will be delivered again",
           "not_pending": "The service is not waiting for delivery",
-          "not_delivered": "The service has not yet been delivered: it cannot be reactivated."
+          "not_delivered": "The service has not yet been delivered: it cannot be reactivated.",
+          "terminated": "{_id} service is completed: reactivate it before delivering this line, or refund the customer."
         },
         "suspend": {
           "btn": "Suspend",
@@ -3779,7 +3803,8 @@
       "added": "This product has been added to your shopping cart",
       "quantity_changed": "Quantity has been changed",
       "already_ordered": "You have already ordered a {_product} service",
-      "validation_failed": "The validation of the basket failed."
+      "validation_failed": "The validation of the basket failed.",
+      "options_single_unit": "A product with a paid option is ordered to the unit. Reduce the amount to 1 to add the option."
     },
     "checkout": {
       "title": "Order",

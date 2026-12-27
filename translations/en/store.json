@@ -28,7 +28,8 @@
     "added": "This product has been added to your shopping cart",
     "quantity_changed": "Quantity has been changed",
     "already_ordered": "You have already ordered a {_product} service",
-    "validation_failed": "The validation of the basket failed."
+    "validation_failed": "The validation of the basket failed.",
+    "options_single_unit": "A product with a paid option is ordered to the unit. Reduce the amount to 1 to add the option."
   },
   "checkout": {
     "title": "Order",

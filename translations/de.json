@@ -37,6 +37,7 @@
       "service_unsuspended": "Dienst {_id} nicht angehalten",
       "invoice_paid": "Rechnung {_id} bezahlt",
       "service_renewed": "Service {_id} erneuert",
+      "service_renewal_unpriced": "Service {_id} nicht berechnet: keine Gebühren für seine Periodizität",
       "other": "Andere",
       "service_expired": "Dienst {_id} abgelaufen",
       "extension_enabled": "{_extension}-Erweiterung aktiviert",
@@ -534,6 +535,7 @@
       "choose_invoice": "Bitte wählen Sie eine Rechnung aus, um eine Gutschrift auszustellen",
       "reason": "Grund, es zu haben",
       "amount_exceeds_remaining": "Der Betrag der Gutschrift darf den Restbetrag der Rechnung nicht überschreiten ({_remaining})",
+      "invoice_not_paid": "Ein Vermögen kreditiert das Guthaben des Kunden: Es kann nur auf einer bezahlten Rechnung ausgestellt werden.",
       "subheading": "Hier ist die Liste aller Assets des Systems",
       "fund_reason": "Ausgegeben haben für einen Kundengrundzusatz: {_number}",
       "created_success": "Die Gutschrift wurde erfolgreich ausgestellt",
@@ -554,7 +556,7 @@
         "total": "Gesamtsumme inklusive Steuern",
         "by_currency": "Detailliert nach Währung"
       },
-      "delete_balance_warning": "Durch das Löschen einer Gutschrift ändert sich nicht das Guthaben des Kunden.",
+      "delete_balance_warning": "Die Löschung einer Habe ändert nicht das Guthaben des Kunden und der Betrag kann nicht wieder gutgeschrieben werden.",
       "amount": "Betrag",
       "deleted_success": "Das haben {_number} wurde erfolgreich entfernt."
     },
@@ -659,7 +661,7 @@
             "draft_invoice": "Rechnungsentwurf",
             "send_invoice": "Rechnung gesendet",
             "paid_invoice": "Zahlung bestätigt",
-            "extra_payment": "Bezahlung zusätzlich erhalten, zu erstatten",
+            "extra_payment": "Zahlung erhalten, während die Rechnung bereits bezahlt, storniert oder ohne Gegenstand ist: zurückzuzahlen oder manuell zu verarbeiten",
             "balance_returned": "Abrechnung auf dem Kredit des Kunden",
             "credit_taken_back": "Kredit der Rechnung auf das Guthaben des Kunden zurückgenommen",
             "cancelled_service_renewed": "Bezahlte Erneuerung für stornierte Dienstleistung: zu erstatten oder wiederherzustellen",
@@ -670,7 +672,11 @@
             "add_line": "Position hinzugefügt",
             "remove_line": "Position entfernt",
             "delete_invoice": "Rechnung gelöscht",
-            "update_balance": "Guthaben aktualisiert"
+            "update_balance": "Guthaben aktualisiert",
+            "outdated_invoice": "Rechnung ohne Gegenstand: Der Service wurde seitdem erneuert, verbessert, überarbeitet oder beendet.",
+            "payment_mismatch": "Eingegangene, aber nicht angewendete Zahlung (ein anderer Betrag oder Währung als die Rechnung, seitdem geändert): zurückzuzahlen oder manuell zu verarbeiten",
+            "payment_unconfirmed": "Zahlung, die von der Gateway zurückgehalten wird (Prüfung im Gange): zu Hause zu überprüfen und dann manuell zu validieren oder zu stornieren",
+            "delivery_refused": "Nicht gelieferte bezahlte Linie: Der Service ist abgeschlossen. Aktivieren Sie ihn erneut und liefern Sie die Linie oder erstatten Sie den Kunden"
           }
         },
         "fulfillment": {
@@ -766,7 +772,12 @@
           "from_address": "Lieferadresse",
           "from_name": "Name der Sendung",
           "greeting": "Begrüßung am Anfang der E-Mail",
-          "domain": "Bereich Kundenbereich",
+          "domain": "Adresse der Website",
+          "domain_help": "Alle Links auf der Website folgen dieser Adresse nach der Registrierung. Mit einer falschen Adresse kann sich niemand mehr anmelden, auch nicht bei der Verwaltung.",
+          "domain_confirmation": "Bestätigen Sie die neue Adresse der Website",
+          "domain_confirmation_help": "Nur ausfüllen, wenn sich die Adresse ändert.",
+          "domain_invalid": "Die Website-Adresse muss vollständig sein, zum Beispiel https://client.exemple.com.",
+          "domain_unconfirmed": "Neue Adresse: Geben Sie sie erneut in das Bestätigungsfeld ein oder geben Sie {_address} ein.",
           "salutation": "Ende der E-Mail-Begrüßung",
           "test": {
             "btn": "Testen der Verbindung",
@@ -1001,7 +1012,10 @@
       "editwarning": "Seien Sie vorsichtig, das Ändern oder Löschen von Metadaten kann Folgen für das System haben. Bitte seien Sie sich sicher, was Sie tun.",
       "updated": "Die Metadaten wurden erfolgreich aktualisiert.",
       "model_not_found": "Das Element ist nicht zu finden.",
-      "invalid_key": "Ein neuer Schlüssel kann nur kleine Buchstaben ohne Akzent, Zahlen und das Zeichen _ enthalten."
+      "invalid_key": "Ein neuer Schlüssel kann nur kleine Buchstaben ohne Akzent, Zahlen und das Zeichen _ enthalten.",
+      "invalid_key_full_admin": "Ein neuer Schlüssel kann nur Buchstaben ohne Akzent, Zahlen, Leerzeichen und allgemeine Zeichen enthalten, ohne Lücke am Ende.",
+      "write_only": "Um {_keys} zu definieren oder zu ersetzen, fügen Sie eine Zeile mit diesem Schlüssel und dem neuen Wert hinzu. Um den Wert zu entfernen, fügen Sie die Zeile ohne Wert hinzu. Der gespeicherte Wert wird nie angezeigt.",
+      "protected_keys": "Geschützte, nicht gespeicherte Schlüssel: {_keys}. Die anderen Metadaten wurden aktualisiert."
     },
     "flash": {
       "created": "Element erfolgreich erstellt.",
@@ -1280,6 +1294,11 @@
       "pay_with_balance": "Zahlen Sie einen Teil der Rechnung mit dem Restbetrag",
       "pay": "Bezahlen Sie die Rechnung",
       "invoice_not_payable": "Diese Rechnung kann nicht bezahlt werden",
+      "outdated": "Diese Rechnung entspricht nicht mehr Ihrem Service, der seitdem geändert oder beendet wurde: Sie kann nicht mehr bezahlt werden.Bitte beantragen Sie eine weitere Verlängerung oder Verbesserung auf der Service-Seite oder kontaktieren Sie uns.",
+      "service_being_paid": "Eine Zahlung erfolgt auf der Rechnung {_number} dieses Dienstes. Warten Sie auf seine Bestätigung, bevor Sie fortfahren.",
+      "service_on_shared_invoice": "Dieser Service wird bereits mit anderen Artikeln auf der Rechnung {_number} in Rechnung gestellt.",
+      "payment_not_applied": "Ihre Zahlung wurde empfangen, konnte aber nicht auf diese Rechnung angewendet werden. Unser Team ist darüber informiert und wird dies bearbeiten: zahlen Sie nicht ein zweites Mal.",
+      "payment_pending": "Die Rechnung wird als bezahlt gekennzeichnet, sobald sie bestätigt wird.",
       "thank": "Vielen Dank für Ihre Zahlung",
       "thankmessage": "Wenn Sie Fragen haben, zögern Sie bitte nicht, uns zu kontaktieren.",
       "details": "Details zur Rechnung",
@@ -3387,7 +3406,7 @@
         "address": "IP-Adresse",
         "port": "Port",
         "type": "Server-Typ",
-        "credentials_required": "Um die Adresse oder den Hostname dieses Servers zu ändern, geben Sie die Kennung und das Passwort erneut ein: Die gespeicherten Daten werden niemals an einen anderen Zielort gesendet.",
+        "credentials_required": "Um die Adresse, den Hostname, den Port oder den Typ dieses Servers zu ändern, geben Sie die Kennung und das Passwort erneut ein: Die gespeicherten Daten werden niemals an ein anderes Ziel gesendet.",
         "target_not_allowed": "Diese Adresse kann nicht getestet werden: Die Adresse des Geräts selbst, die lokale Verbindung und die reservierte Adresse werden abgelehnt.",
         "certificate_not_verified": "Das Panel-Zertifikat konnte nicht überprüft werden ( {_reason} ). Installieren Sie ein anerkanntes Zertifikat oder akzeptieren Sie ein nicht überprüftes Zertifikat in der Serverkarte.",
         "accept_unverified_certificate": "Akzeptieren eines nicht überprüften Zertifikats",
@@ -3454,7 +3473,7 @@
         "title": "Dienste",
         "server_errors": {
           "title": "Dienstleistungen wieder aufzunehmen",
-          "filter": "Fehler des Kellners",
+          "filter": "Folgen",
           "option": "Zurück zum Team"
         },
         "add_days": "Tage hinzufügen",
@@ -3509,7 +3528,11 @@
           "btn2": "Stellen Sie die Rechnung aus",
           "remove": "Rechnung zurückziehen",
           "removed": "Die Rechnung wurde erfolgreich zurückgezogen",
-          "no_price": "Dieser Service hat keine Preise in {_currency}, seine Währung. Geben Sie den Preis des Dienstes oder des Produkts in dieser Währung ein.",
+          "no_price_title": "Erneuerung unmöglich ohne Tarif",
+          "no_price": "Kein Tarif in {_currency} für die Periodizität „{_period}“: Es wird keine Verlängerungsrechnung erstellt.",
+          "no_price_help": "Geben Sie den Preis für diesen Service oder sein Produkt an, wenn der Service keinen Preis hat. Geben Sie 0 ein, um eine kostenlose Verlängerung zu erhalten.",
+          "no_price_domain_help": "Geben Sie den Preis für die Erneuerung Ihrer Domain-Erweiterung an.",
+          "no_price_upgrade_help": "Eine bezahlte Verbesserung wartet auf Lieferung: Informieren Sie sich über den Preis für das neue Produkt, „{_product}“.",
           "cancelled": "Dieser Service ist abgesagt oder wird es sein. Wiederherstellen Sie ihn, bevor Sie die Verlängerung in Rechnung stellen.",
           "fromexistinginvoice": "Zu einer vorhandenen ausstehenden Rechnung hinzufügen",
           "refused": {
@@ -3553,7 +3576,8 @@
           "in_queue": "Die Servicelieferung befindet sich bereits in der Warteschlange",
           "reinstall": "Der Service wird erneut erbracht",
           "not_pending": "Der Service wartet nicht auf die Lieferung",
-          "not_delivered": "Der Service wurde noch nicht geliefert: Er kann nicht wieder aktiviert werden."
+          "not_delivered": "Der Service wurde noch nicht geliefert: Er kann nicht wieder aktiviert werden.",
+          "terminated": "Der {_id}-Service ist abgeschlossen: Aktivieren Sie ihn erneut, bevor Sie diese Linie liefern, oder erstatten Sie dem Kunden."
         },
         "suspend": {
           "btn": "Hängen",
@@ -3780,7 +3804,8 @@
       "added": "Dieses Produkt wurde in den Warenkorb gelegt",
       "quantity_changed": "Menge wurde geändert",
       "already_ordered": "Sie haben bereits einen {_product}-Service bestellt",
-      "validation_failed": "Die Validierung des Korbs ist gescheitert."
+      "validation_failed": "Die Validierung des Korbs ist gescheitert.",
+      "options_single_unit": "Ein Produkt mit einer bezahlten Option wird auf die Einheit bestellt. Reduzieren Sie die Menge auf 1 um die Option hinzuzufügen."
     },
     "checkout": {
       "title": "Bestellung",

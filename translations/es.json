@@ -37,6 +37,7 @@
       "service_unsuspended": "Servicio {_id} no suspendido",
       "invoice_paid": "Factura {_id} pagada",
       "service_renewed": "Servicio {_id} renovado",
+      "service_renewal_unpriced": "Servicio {_id} no facturado: no hay tarifas para su periodicidad",
       "other": "Otro",
       "service_expired": "Servicio {_id} expirado",
       "extension_enabled": "{_extension} extensión habilitada",
@@ -534,6 +535,7 @@
       "choose_invoice": "Seleccione una factura para emitir una nota de crédito",
       "reason": "Razón para tenerlo",
       "amount_exceeds_remaining": "El monto del crédito no puede exceder el monto restante de la factura ({_remaining})",
+      "invoice_not_paid": "Un haber acredita el saldo del cliente: sólo puede ser emitido sobre una factura pagada.",
       "subheading": "Aquí está la lista de todos los activos del sistema.",
       "fund_reason": "Tener emitido para una adición de fondo al cliente: {_number}",
       "created_success": "La nota de crédito ha sido emitida exitosamente.",
@@ -554,7 +556,7 @@
         "total": "Total incluyendo impuestos",
         "by_currency": "Detalle por moneda"
       },
-      "delete_balance_warning": "Eliminar un crédito no modifica el saldo del cliente.",
+      "delete_balance_warning": "La eliminación de una obligación no cambia el saldo del cliente y su importe no podrá ser devuelto de nuevo.",
       "amount": "Cuantía",
       "deleted_success": "El {_number} ha sido eliminado con éxito."
     },
@@ -659,7 +661,7 @@
             "draft_invoice": "Factura en borrador",
             "send_invoice": "Factura enviada",
             "paid_invoice": "Pago confirmado",
-            "extra_payment": "Pago recibido, a devolver",
+            "extra_payment": "Pago recibido mientras la factura ya está pagada, cancelada o sin objeto: a reembolsar o a procesar a mano",
             "balance_returned": "Contabilidad en el crédito del cliente",
             "credit_taken_back": "Crédito de la factura recuperado en el saldo del cliente",
             "cancelled_service_renewed": "Renovación pagada por un servicio cancelado: a reembolsar, o servicio a restaurar",
@@ -670,7 +672,11 @@
             "add_line": "Línea añadida",
             "remove_line": "Línea eliminada",
             "delete_invoice": "Factura eliminada",
-            "update_balance": "Saldo actualizado"
+            "update_balance": "Saldo actualizado",
+            "outdated_invoice": "Factura sin objeto: el servicio ha sido renovado, mejorado, refactorizado o terminado desde entonces. Si sigue abierto, refactoriza sus otras líneas y luego cancela",
+            "payment_mismatch": "Pago recibido pero no aplicado (importe o moneda diferente a la factura, modificado desde entonces): a reembolsar o a procesar a mano",
+            "payment_unconfirmed": "Pago retenido por la pasarela (verificación en curso): a comprobar en su domicilio, luego a validar o a cancelar a mano",
+            "delivery_refused": "Líneas pagadas no entregadas: el servicio se ha terminado. Reactivarlo y luego entregar la línea, o reembolsar al cliente"
           }
         },
         "fulfillment": {
@@ -766,7 +772,12 @@
           "from_address": "Dirección de envío",
           "from_name": "Nombre del envío",
           "greeting": "Saludo al principio del correo electrónico",
-          "domain": "Área de Clientes",
+          "domain": "Dirección del sitio",
+          "domain_help": "Todos los enlaces del sitio siguen esta dirección desde el registro. Con una dirección falsa, ya nadie puede conectarse, incluso a la administración.",
+          "domain_confirmation": "Confirmar la nueva dirección del sitio",
+          "domain_confirmation_help": "Sólo se debe rellenar si la dirección cambia.",
+          "domain_invalid": "La dirección del sitio debe ser completa, por ejemplo https://client.exemple.com.",
+          "domain_unconfirmed": "Nueva dirección: Introduzca la dirección una segunda vez en el campo de confirmación, o devuelva {_address}.",
           "salutation": "Fin del saludo por correo electrónico",
           "test": {
             "btn": "Probar la conexión",
@@ -1001,7 +1012,10 @@
       "editwarning": "Tenga cuidado, modificar o eliminar metadatos puede tener consecuencias en el sistema. Por favor, asegúrese de lo que está haciendo.",
       "updated": "Los metadatos se han actualizado correctamente.",
       "model_not_found": "El elemento no se encuentra.",
-      "invalid_key": "Una nueva clave sólo puede contener letras minúsculas sin acento, números y el _."
+      "invalid_key": "Una nueva clave sólo puede contener letras minúsculas sin acento, números y el _.",
+      "invalid_key_full_admin": "Una nueva clave sólo puede contener letras sin acento, números, espacios y signos comunes, sin espacio en el final.",
+      "write_only": "Para definir o reemplazar {_keys}, agrega una línea con esta clave y el nuevo valor. Para eliminar el valor, agrega la línea sin valor. El valor guardado nunca se muestra.",
+      "protected_keys": "Claves protegidas, no guardadas: {_keys}. Los demás metadatos se han actualizado."
     },
     "flash": {
       "created": "Elemento creado con éxito.",
@@ -1280,6 +1294,11 @@
       "pay_with_balance": "Pagar una parte de la factura con el saldo",
       "pay": "Pagar la cuenta",
       "invoice_not_payable": "Esta factura no se puede pagar",
+      "outdated": "Esta factura ya no corresponde a su servicio, modificado o terminado desde entonces: ya no se puede pagar. Solicite una nueva renovación o mejora desde la página del servicio, o contacta con nosotros.",
+      "service_being_paid": "Un pago está en curso en la factura {_number} de este servicio. Espere su confirmación antes de continuar.",
+      "service_on_shared_invoice": "Este servicio ya se factura con otros artículos en la factura {_number}. Ajuste esta factura o contacta con nosotros.",
+      "payment_not_applied": "Su pago ha sido recibido, pero no ha podido ser aplicado a esta factura. Nuestro equipo está informado y lo procesará: no pague una segunda vez.",
+      "payment_pending": "La factura será marcada como pagada tan pronto como sea confirmada.",
       "thank": "¡Gracias por su pago",
       "thankmessage": "Si tiene alguna pregunta, no dude en ponerse en contacto con nosotros.",
       "details": "Detalles de la factura",
@@ -3387,7 +3406,7 @@
         "address": "Dirección IP",
         "port": "Puerto",
         "type": "Tipo de servidor",
-        "credentials_required": "Para cambiar la dirección o el nombre de host de este servidor, introduzca de nuevo el identificador y la contraseña: los almacenados nunca se envían a otro destino.",
+        "credentials_required": "Para cambiar la dirección, el nombre de host, el puerto o el tipo de servidor, introduzca de nuevo el identificador y la contraseña: los almacenados nunca se envían a otro destino.",
         "target_not_allowed": "Esta dirección no puede ser probada: se rechazan las direcciones de la propia máquina, el enlace local y las reservadas.",
         "certificate_not_verified": "El certificado del panel no pudo ser verificado ( {_reason} ). Instale un certificado reconocido, o acepte un certificado no verificado en la ficha del servidor.",
         "accept_unverified_certificate": "Aceptar un certificado no verificado",
@@ -3454,7 +3473,7 @@
         "title": "Servicios",
         "server_errors": {
           "title": "Servicios a reanudar",
-          "filter": "Errores del servidor",
+          "filter": "Siguiente",
           "option": "A reanudar por el equipo"
         },
         "add_days": "Agregar días",
@@ -3509,7 +3528,11 @@
           "btn2": "Emitir la factura",
           "remove": "Retirar factura",
           "removed": "La factura se ha retirado con éxito",
-          "no_price": "Este servicio no tiene precios en {_currency}, su moneda. Introduce el precio del servicio, o el de su producto en esa moneda.",
+          "no_price_title": "Renovación imposible sin tarifas",
+          "no_price": "No hay tarifas en {_currency} para la periodicidad «{_period}»: no se crea factura de renovación.",
+          "no_price_help": "Introduzca la tarifa de este servicio o de su producto si el servicio no tiene tarifa. Introduzca 0 para una renovación gratuita.",
+          "no_price_domain_help": "Consulte la tarifa de renovación de su extensión de dominio.",
+          "no_price_upgrade_help": "Una mejora pagada está a la espera de su entrega: indique el precio del nuevo producto, “{_product}”.",
           "cancelled": "Este servicio está cancelado o va a serlo. Restablecelo antes de cobrar su renovación.",
           "fromexistinginvoice": "Añadir a una factura pendiente existente",
           "refused": {
@@ -3553,7 +3576,8 @@
           "in_queue": "La entrega del servicio ya está en cola",
           "reinstall": "El servicio se volverá a prestar",
           "not_pending": "El servicio no está a la espera de la entrega",
-          "not_delivered": "El servicio aún no ha sido entregado: no puede ser reactivado."
+          "not_delivered": "El servicio aún no ha sido entregado: no puede ser reactivado.",
+          "terminated": "El servicio {_id} ha terminado: reactivarlo antes de entregar esta línea, o reembolsar al cliente."
         },
         "suspend": {
           "btn": "Colgar",
@@ -3780,7 +3804,8 @@
       "added": "Este producto ha sido añadido a tu cesta de la compra",
       "quantity_changed": "La cantidad ha sido cambiada",
       "already_ordered": "Ya ha solicitado un servicio {_product}",
-      "validation_failed": "La validación de la cesta fracasó."
+      "validation_failed": "La validación de la cesta fracasó.",
+      "options_single_unit": "Un producto con una opción de pago se ordena a la unidad. Reduce la cantidad a 1 para agregar la opción."
     },
     "checkout": {
       "title": "Orden",

@@ -308,7 +308,7 @@
       "address": "Endereço IP",
       "port": "Porta",
       "type": "Tipo de servidor",
-      "credentials_required": "Para alterar o endereço ou o nome do host deste servidor, insira novamente o ID e a senha: os registados nunca serão enviados para outro destino.",
+      "credentials_required": "Para alterar o endereço, o nome do host, a porta ou o tipo desse servidor, insira novamente o ID e a senha: os registados nunca serão enviados para outro destino.",
       "target_not_allowed": "Este endereço não pode ser testado: os endereços da própria máquina, ligação local e reservados são rejeitados.",
       "certificate_not_verified": "O certificado do painel não pôde ser verificado ( {_reason} ). Instale um certificado reconhecido ou aceite um certificado não verificado na ficha do servidor.",
       "accept_unverified_certificate": "Aceitar um certificado não verificado",
@@ -375,7 +375,7 @@
       "title": "Serviços",
       "server_errors": {
         "title": "Serviços a retomar",
-        "filter": "Erro do Servidor",
+        "filter": "Seguindo",
         "option": "Para recomeçar pela equipe"
       },
       "add_days": "Adicionar dias",
@@ -430,7 +430,11 @@
         "btn2": "Emita a fatura",
         "remove": "Retirar fatura",
         "removed": "A fatura foi retirada com sucesso",
-        "no_price": "Este serviço não tem preços em {_currency}, sua moeda. Indique o preço do serviço, ou o de seu produto, nessa moeda.",
+        "no_price_title": "Renovação impossível sem tarifa",
+        "no_price": "Não há tarifa {_currency} para a periodicidade “{_period}”: não é criada nenhuma fatura de renovação.",
+        "no_price_help": "Por favor, indique a tarifa para este serviço, ou para o seu produto, se o serviço não tiver tarifa para ele.",
+        "no_price_domain_help": "Confira a tarifa de renovação do seu domínio.",
+        "no_price_upgrade_help": "Uma melhoria paga está à espera de ser entregue: consulte a tarifa do novo produto, “{_product}”.",
         "cancelled": "Este serviço está cancelado ou será cancelado. Recupere-o antes de cobrar pela renovação.",
         "fromexistinginvoice": "Adicionar a uma fatura pendente existente",
         "refused": {
@@ -474,7 +478,8 @@
         "in_queue": "A entrega do serviço já está na fila de espera",
         "reinstall": "O serviço será entregue novamente",
         "not_pending": "O serviço não está aguardando entrega",
-        "not_delivered": "O serviço ainda não foi entregue: não pode ser reativado."
+        "not_delivered": "O serviço ainda não foi entregue: não pode ser reativado.",
+        "terminated": "O serviço {_id} terminou: reative-o antes de entregar esta linha, ou devolva ao cliente."
       },
       "suspend": {
         "btn": "Pendurar",

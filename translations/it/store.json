@@ -28,7 +28,8 @@
     "added": "Questo prodotto è stato aggiunto al carrello",
     "quantity_changed": "La quantità è stata modificata",
     "already_ordered": "Hai già ordinato un servizio {_product}",
-    "validation_failed": "La convalida del carrello è fallita."
+    "validation_failed": "La convalida del carrello è fallita.",
+    "options_single_unit": "Un prodotto con un'opzione a pagamento viene ordinato all'unità. Riduci la quantità a 1 per aggiungere l'opzione."
   },
   "checkout": {
     "title": "Ordine",

@@ -37,6 +37,7 @@
       "service_unsuspended": "Service {_id} niet opgeschort",
       "invoice_paid": "Factuur {_id} betaald",
       "service_renewed": "Service {_id} vernieuwd",
+      "service_renewal_unpriced": "Service {_id} niet in rekening gebracht: geen tarieven voor periodiciteit",
       "other": "Ander",
       "service_expired": "Dienst {_id} verlopen",
       "extension_enabled": "{_extension} extensie ingeschakeld",
@@ -534,6 +535,7 @@
       "choose_invoice": "Selecteer een factuur om een ​​creditnota uit te geven",
       "reason": "Reden om het te hebben",
       "amount_exceeds_remaining": "Het bedrag van het tegoed kan niet hoger zijn dan het resterende bedrag van de factuur ({_remaining})",
+      "invoice_not_paid": "Het saldo van de klant kan alleen worden uitgegeven op een betaalde factuur.",
       "subheading": "Hier is de lijst met alle systeemactiva",
       "fund_reason": "Uitgegeven voor een achtergrondtoevoeging aan de klant: {_number}",
       "created_success": "De creditnota is succesvol uitgegeven",
@@ -554,7 +556,7 @@
         "total": "Totaal inclusief belasting",
         "by_currency": "Detail per valuta"
       },
-      "delete_balance_warning": "Het verwijderen van een tegoed heeft geen invloed op het saldo van de klant.",
+      "delete_balance_warning": "Het verwijderen van een hebben verandert niet het saldo van de klant en het bedrag kan niet opnieuw worden gecrediteerd.",
       "amount": "bedrag",
       "deleted_success": "Het hebben van {_number} is met succes verwijderd."
     },
@@ -659,7 +661,7 @@
             "draft_invoice": "Factuur in concept",
             "send_invoice": "Factuur verzonden",
             "paid_invoice": "Betaling bevestigd",
-            "extra_payment": "Extra betaald, terug te betalen",
+            "extra_payment": "Betaling ontvangen terwijl de factuur al is betaald, geannuleerd of zonder voorwerp: terug te betalen of handmatig te verwerken",
             "balance_returned": "Afrekening op het krediet van de klant",
             "credit_taken_back": "Credit van de factuur overgenomen op het saldo van de klant",
             "cancelled_service_renewed": "Betaalde verlenging voor een geannuleerde dienst: terug te betalen, of service te herstellen",
@@ -670,7 +672,11 @@
             "add_line": "Regel toegevoegd",
             "remove_line": "Regel verwijderd",
             "delete_invoice": "Factuur verwijderd",
-            "update_balance": "Saldo bijgewerkt"
+            "update_balance": "Saldo bijgewerkt",
+            "outdated_invoice": "Factuur zonder voorwerp: de service is verlengd, verbeterd, vernieuwd of beëindigd sindsdien.",
+            "payment_mismatch": "Betaling ontvangen maar niet toegepast (betaling of valuta anders dan de factuur, gewijzigd sindsdien): terug te betalen of handmatig te verwerken",
+            "payment_unconfirmed": "Betaling vastgehouden door de gateway (controle in gang): te controleren bij de gateway en vervolgens handmatig te valideren of te annuleren",
+            "delivery_refused": "Niet geleverde betaalde lijn: de service is beëindigd. activeer de lijn opnieuw en lever de lijn of betaal de klant terug"
           }
         },
         "fulfillment": {
@@ -766,7 +772,12 @@
           "from_address": "Verzendadres",
           "from_name": "Naam zending",
           "greeting": "Begroeting aan het begin van de e-mail",
-          "domain": "Gebied voor klanten",
+          "domain": "Adres van de site",
+          "domain_help": "Alle links op de site volgen dit adres vanaf het moment van registratie. Met een vals adres kan niemand meer inloggen, zelfs niet bij de administratie.",
+          "domain_confirmation": "Het nieuwe adres van de site bevestigen",
+          "domain_confirmation_help": "Alleen in te vullen als het adres verandert.",
+          "domain_invalid": "Het adres van de site moet volledig zijn, bijvoorbeeld https://client.exemple.com.",
+          "domain_unconfirmed": "Nieuw adres: voer het opnieuw in in het bevestigingsveld of geef {_address} terug.",
           "salutation": "Einde van e-mail begroeting",
           "test": {
             "btn": "Test de verbinding",
@@ -1001,7 +1012,10 @@
       "editwarning": "Wees voorzichtig, het wijzigen of verwijderen van metadata kan gevolgen hebben voor het systeem. Wees alsjeblieft zeker van wat je doet.",
       "updated": "De metadata is bijgewerkt.",
       "model_not_found": "Het element is niet te vinden.",
-      "invalid_key": "Een nieuwe sleutel mag alleen kleine letters zonder accent, cijfers en het teken _ bevatten."
+      "invalid_key": "Een nieuwe sleutel mag alleen kleine letters zonder accent, cijfers en het teken _ bevatten.",
+      "invalid_key_full_admin": "Een nieuwe sleutel mag alleen letters zonder accent, getallen, ruimtes en algemene tekens bevatten, zonder ruimte aan het einde.",
+      "write_only": "Als u {_keys} wilt instellen of vervangen, voegt u een regel toe met deze sleutel en de nieuwe waarde. Om de waarde te verwijderen, voegt u de regel zonder waarde toe.",
+      "protected_keys": "Beschermde, niet geregistreerde sleutels: {_keys}. Andere metagegevens zijn bijgewerkt."
     },
     "flash": {
       "created": "Succesvol aangemaakt item.",
@@ -1280,6 +1294,11 @@
       "pay_with_balance": "Een deel van de factuur betalen met het saldo",
       "pay": "Betaal de rekening",
       "invoice_not_payable": "Deze factuur kan niet betaald worden",
+      "outdated": "Deze factuur komt niet meer overeen met uw service, die sindsdien is gewijzigd of beëindigd: deze kan niet meer worden betaald. Vraag een nieuwe vernieuwing of verbetering op de service pagina of neem contact met ons op.",
+      "service_being_paid": "Een betaling is gaande op de {_number}-factuur van deze service. Wacht totdat deze wordt bevestigd voordat u verder gaat.",
+      "service_on_shared_invoice": "Deze service wordt al in rekening gebracht met andere artikelen op de factuur {_number}. Reguleer deze factuur of neem contact met ons op.",
+      "payment_not_applied": "Uw betaling is ontvangen, maar kan niet worden toegepast op deze factuur.Ons team is hiervan op de hoogte en zal dit verwerken: betaalt niet opnieuw.",
+      "payment_pending": "De factuur wordt gemarkeerd als betaald zodra deze is bevestigd.",
       "thank": "Bedankt voor uw betaling",
       "thankmessage": "Als u vragen heeft, aarzel dan niet om contact met ons op te nemen.",
       "details": "Factuurgegevens",
@@ -3387,7 +3406,7 @@
         "address": "IP-adres",
         "port": "Poort",
         "type": "Server Type",
-        "credentials_required": "Als u het adres of de hostnaam van deze server wilt wijzigen, voert u de ID en het wachtwoord opnieuw in: de opgeslagen gegevens worden nooit naar een andere bestemming gestuurd.",
+        "credentials_required": "Als u het adres, de hostnaam, de poort of het type van deze server wilt wijzigen, voert u de ID en het wachtwoord opnieuw in: de opgeslagen gegevens worden nooit naar een andere bestemming verzonden.",
         "target_not_allowed": "Dit adres kan niet worden getest: het adres van de machine zelf, de lokale link en de gereserveerde adressen worden geweigerd.",
         "certificate_not_verified": "Het certificaat van het paneel kon niet worden geverifieerd ( {_reason} ). Installeer een erkend certificaat of accepteer een niet-geverifieerd certificaat in de serverkaart.",
         "accept_unverified_certificate": "Een niet-gecontroleerd certificaat accepteren",
@@ -3454,7 +3473,7 @@
         "title": "Diensten",
         "server_errors": {
           "title": "Diensten te hervatten",
-          "filter": "Fout van de serveerster",
+          "filter": "volgen",
           "option": "Terug naar het team"
         },
         "add_days": "Dagen toevoegen",
@@ -3509,7 +3528,11 @@
           "btn2": "De factuur uitreiken",
           "remove": "Factuur intrekken",
           "removed": "De factuur is succesvol ingetrokken",
-          "no_price": "Deze service heeft geen prijzen in {_currency}, zijn valuta. Vermeld de prijs van de service, of die van zijn product in die valuta.",
+          "no_price_title": "Vernieuwing onmogelijk zonder tarief",
+          "no_price": "Geen {_currency} tarief voor de “{_period}”-periodiciteit: er wordt geen vernieuwingsfactuur gemaakt.",
+          "no_price_help": "Vermeld het tarief voor deze service, of het product als de service geen tarief heeft.",
+          "no_price_domain_help": "Informeer over de vernieuwingskosten van uw domein.",
+          "no_price_upgrade_help": "Een betaalde verbetering wacht op levering: informatie over het tarief op het nieuwe product, “{_product}”.",
           "cancelled": "Deze service is geannuleerd of zal worden geannuleerd. Herstel deze voordat u de vernieuwing in rekening brengt.",
           "fromexistinginvoice": "Toevoegen aan een bestaande openstaande factuur",
           "refused": {
@@ -3553,7 +3576,8 @@
           "in_queue": "De levering van de service staat al in de wachtrij",
           "reinstall": "De service wordt opnieuw geleverd",
           "not_pending": "De service wacht niet op levering",
-          "not_delivered": "De service is nog niet geleverd: deze kan niet opnieuw worden geactiveerd."
+          "not_delivered": "De service is nog niet geleverd: deze kan niet opnieuw worden geactiveerd.",
+          "terminated": "{_id}-service is voltooid: activeer het opnieuw voordat u deze lijn levert, of betaal de klant terug."
         },
         "suspend": {
           "btn": "Hangen",
@@ -3780,7 +3804,8 @@
       "added": "Dit product is toegevoegd aan uw winkelwagen",
       "quantity_changed": "Aantal is gewijzigd",
       "already_ordered": "U heeft al een {_product} service besteld",
-      "validation_failed": "De validatie van het mandje is mislukt."
+      "validation_failed": "De validatie van het mandje is mislukt.",
+      "options_single_unit": "Een product met een betaalde optie wordt besteld naar de eenheid. Verminder de hoeveelheid tot 1 om de optie toe te voegen."
     },
     "checkout": {
       "title": "Bevelen",

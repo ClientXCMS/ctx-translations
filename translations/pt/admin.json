@@ -469,6 +469,7 @@
     "choose_invoice": "Selecione uma fatura para emitir uma nota de crédito",
     "reason": "Razão para tê-lo",
     "amount_exceeds_remaining": "O valor do crédito não pode exceder o valor restante da fatura ({_remaining})",
+    "invoice_not_paid": "Um ter acredita o saldo do cliente: ele só pode ser emitido em uma fatura paga.",
     "subheading": "Aqui está a lista de todos os ativos do sistema",
     "fund_reason": "Ter emitido para uma adição de fundo ao cliente: {_number}",
     "created_success": "A nota de crédito foi emitida com sucesso",
@@ -489,7 +490,7 @@
       "total": "Total incluindo impostos",
       "by_currency": "Detalhe por moeda"
     },
-    "delete_balance_warning": "A exclusão de um crédito não modifica o saldo do cliente.",
+    "delete_balance_warning": "A eliminação de um ter não altera o saldo do cliente e o seu montante não poderá ser creditado novamente.",
     "amount": "Quantidade",
     "deleted_success": "O {_number} foi removido com sucesso."
   },
@@ -594,7 +595,7 @@
           "draft_invoice": "Fatura em rascunho",
           "send_invoice": "Fatura enviada",
           "paid_invoice": "Pagamento confirmado",
-          "extra_payment": "Pagamento recebido adicional, a ser reembolsado",
+          "extra_payment": "Pagamento recebido quando a fatura já foi paga, cancelada ou sem objeto: a reembolsar ou a processar manualmente",
           "balance_returned": "Contabilidade no crédito do cliente",
           "credit_taken_back": "Crédito da fatura retomado sobre o saldo do cliente",
           "cancelled_service_renewed": "Renovação paga por serviço cancelado: a ser reembolsado, ou serviço a ser restaurado",
@@ -605,7 +606,11 @@
           "add_line": "Linha adicionada",
           "remove_line": "Linha removida",
           "delete_invoice": "Fatura eliminada",
-          "update_balance": "Saldo atualizado"
+          "update_balance": "Saldo atualizado",
+          "outdated_invoice": "Fatura sem objeto: o serviço foi renovado, melhorado, refaturado ou encerrado desde então.",
+          "payment_mismatch": "Pagamento recebido mas não aplicado (importe ou moeda diferente da fatura, alterado desde então): a ser reembolsado ou processado manualmente",
+          "payment_unconfirmed": "Pagamento retido pela passarela (verificação em andamento): a verificar em casa e, em seguida, a validar ou a cancelar manualmente",
+          "delivery_refused": "Linha paga não entregue: o serviço terminou. Reative-o e, em seguida, entregue a linha, ou reembolse o cliente"
         }
       },
       "fulfillment": {
@@ -701,7 +706,12 @@
         "from_address": "Endereço de entrega",
         "from_name": "Nome da Remessa",
         "greeting": "Saudação no início do e-mail",
-        "domain": "Área do Cliente Área",
+        "domain": "Endereço do site",
+        "domain_help": "Todos os links do site seguem esse endereço desde o registro. Com um endereço falso, ninguém mais pode entrar, mesmo na administração.",
+        "domain_confirmation": "Confirmar o novo endereço do site",
+        "domain_confirmation_help": "Só pode ser preenchido se o endereço mudar.",
+        "domain_invalid": "O endereço do site deve ser completo, por exemplo, https://client.exemple.com.",
+        "domain_unconfirmed": "Novo endereço: digite-o novamente no campo de confirmação, ou digite {_address} novamente.",
         "salutation": "Fim da saudação de e-mail",
         "test": {
           "btn": "Teste a conexão",
@@ -936,7 +946,10 @@
     "editwarning": "Tenha cuidado, modificar ou excluir metadados pode ter consequências no sistema. Por favor, tenha certeza do que você está fazendo.",
     "updated": "Os metadados foram atualizados com êxito.",
     "model_not_found": "O elemento não é encontrado.",
-    "invalid_key": "Uma nova chave pode conter apenas letras minúsculas sem acento, números e _."
+    "invalid_key": "Uma nova chave pode conter apenas letras minúsculas sem acento, números e _.",
+    "invalid_key_full_admin": "Uma nova chave pode conter apenas letras sem acento, números, espaços e caracteres comuns, sem espaços no final.",
+    "write_only": "Para definir ou substituir {_keys}, adicione uma linha com essa chave e o novo valor. Para remover o valor, adicione a linha sem valor.",
+    "protected_keys": "Chaves protegidas, não salvas: {_keys}. Outros metadados foram atualizados."
   },
   "flash": {
     "created": "Item criado com sucesso.",

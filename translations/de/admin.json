@@ -469,6 +469,7 @@
     "choose_invoice": "Bitte wählen Sie eine Rechnung aus, um eine Gutschrift auszustellen",
     "reason": "Grund, es zu haben",
     "amount_exceeds_remaining": "Der Betrag der Gutschrift darf den Restbetrag der Rechnung nicht überschreiten ({_remaining})",
+    "invoice_not_paid": "Ein Vermögen kreditiert das Guthaben des Kunden: Es kann nur auf einer bezahlten Rechnung ausgestellt werden.",
     "subheading": "Hier ist die Liste aller Assets des Systems",
     "fund_reason": "Ausgegeben haben für einen Kundengrundzusatz: {_number}",
     "created_success": "Die Gutschrift wurde erfolgreich ausgestellt",
@@ -489,7 +490,7 @@
       "total": "Gesamtsumme inklusive Steuern",
       "by_currency": "Detailliert nach Währung"
     },
-    "delete_balance_warning": "Durch das Löschen einer Gutschrift ändert sich nicht das Guthaben des Kunden.",
+    "delete_balance_warning": "Die Löschung einer Habe ändert nicht das Guthaben des Kunden und der Betrag kann nicht wieder gutgeschrieben werden.",
     "amount": "Betrag",
     "deleted_success": "Das haben {_number} wurde erfolgreich entfernt."
   },
@@ -594,7 +595,7 @@
           "draft_invoice": "Rechnungsentwurf",
           "send_invoice": "Rechnung gesendet",
           "paid_invoice": "Zahlung bestätigt",
-          "extra_payment": "Bezahlung zusätzlich erhalten, zu erstatten",
+          "extra_payment": "Zahlung erhalten, während die Rechnung bereits bezahlt, storniert oder ohne Gegenstand ist: zurückzuzahlen oder manuell zu verarbeiten",
           "balance_returned": "Abrechnung auf dem Kredit des Kunden",
           "credit_taken_back": "Kredit der Rechnung auf das Guthaben des Kunden zurückgenommen",
           "cancelled_service_renewed": "Bezahlte Erneuerung für stornierte Dienstleistung: zu erstatten oder wiederherzustellen",
@@ -605,7 +606,11 @@
           "add_line": "Position hinzugefügt",
           "remove_line": "Position entfernt",
           "delete_invoice": "Rechnung gelöscht",
-          "update_balance": "Guthaben aktualisiert"
+          "update_balance": "Guthaben aktualisiert",
+          "outdated_invoice": "Rechnung ohne Gegenstand: Der Service wurde seitdem erneuert, verbessert, überarbeitet oder beendet.",
+          "payment_mismatch": "Eingegangene, aber nicht angewendete Zahlung (ein anderer Betrag oder Währung als die Rechnung, seitdem geändert): zurückzuzahlen oder manuell zu verarbeiten",
+          "payment_unconfirmed": "Zahlung, die von der Gateway zurückgehalten wird (Prüfung im Gange): zu Hause zu überprüfen und dann manuell zu validieren oder zu stornieren",
+          "delivery_refused": "Nicht gelieferte bezahlte Linie: Der Service ist abgeschlossen. Aktivieren Sie ihn erneut und liefern Sie die Linie oder erstatten Sie den Kunden"
         }
       },
       "fulfillment": {
@@ -701,7 +706,12 @@
         "from_address": "Lieferadresse",
         "from_name": "Name der Sendung",
         "greeting": "Begrüßung am Anfang der E-Mail",
-        "domain": "Bereich Kundenbereich",
+        "domain": "Adresse der Website",
+        "domain_help": "Alle Links auf der Website folgen dieser Adresse nach der Registrierung. Mit einer falschen Adresse kann sich niemand mehr anmelden, auch nicht bei der Verwaltung.",
+        "domain_confirmation": "Bestätigen Sie die neue Adresse der Website",
+        "domain_confirmation_help": "Nur ausfüllen, wenn sich die Adresse ändert.",
+        "domain_invalid": "Die Website-Adresse muss vollständig sein, zum Beispiel https://client.exemple.com.",
+        "domain_unconfirmed": "Neue Adresse: Geben Sie sie erneut in das Bestätigungsfeld ein oder geben Sie {_address} ein.",
         "salutation": "Ende der E-Mail-Begrüßung",
         "test": {
           "btn": "Testen der Verbindung",
@@ -936,7 +946,10 @@
     "editwarning": "Seien Sie vorsichtig, das Ändern oder Löschen von Metadaten kann Folgen für das System haben. Bitte seien Sie sich sicher, was Sie tun.",
     "updated": "Die Metadaten wurden erfolgreich aktualisiert.",
     "model_not_found": "Das Element ist nicht zu finden.",
-    "invalid_key": "Ein neuer Schlüssel kann nur kleine Buchstaben ohne Akzent, Zahlen und das Zeichen _ enthalten."
+    "invalid_key": "Ein neuer Schlüssel kann nur kleine Buchstaben ohne Akzent, Zahlen und das Zeichen _ enthalten.",
+    "invalid_key_full_admin": "Ein neuer Schlüssel kann nur Buchstaben ohne Akzent, Zahlen, Leerzeichen und allgemeine Zeichen enthalten, ohne Lücke am Ende.",
+    "write_only": "Um {_keys} zu definieren oder zu ersetzen, fügen Sie eine Zeile mit diesem Schlüssel und dem neuen Wert hinzu. Um den Wert zu entfernen, fügen Sie die Zeile ohne Wert hinzu. Der gespeicherte Wert wird nie angezeigt.",
+    "protected_keys": "Geschützte, nicht gespeicherte Schlüssel: {_keys}. Die anderen Metadaten wurden aktualisiert."
   },
   "flash": {
     "created": "Element erfolgreich erstellt.",

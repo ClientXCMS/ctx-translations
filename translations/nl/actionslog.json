@@ -30,6 +30,7 @@
     "service_unsuspended": "Service {_id} niet opgeschort",
     "invoice_paid": "Factuur {_id} betaald",
     "service_renewed": "Service {_id} vernieuwd",
+    "service_renewal_unpriced": "Service {_id} niet in rekening gebracht: geen tarieven voor periodiciteit",
     "other": "Ander",
     "service_expired": "Dienst {_id} verlopen",
     "extension_enabled": "{_extension} extensie ingeschakeld",

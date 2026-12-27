@@ -28,7 +28,8 @@
     "added": "Este produto foi adicionado ao seu carrinho de compras",
     "quantity_changed": "A quantidade foi alterada",
     "already_ordered": "Você já solicitou um serviço {_product}",
-    "validation_failed": "A validação da cesta falhou."
+    "validation_failed": "A validação da cesta falhou.",
+    "options_single_unit": "Um produto com uma opção paga é encomendado para a unidade. Reduza a quantidade para 1 para adicionar a opção."
   },
   "checkout": {
     "title": "Ordem",

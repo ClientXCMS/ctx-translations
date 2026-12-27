@@ -308,7 +308,7 @@
       "address": "Indirizzo IP",
       "port": "Porto",
       "type": "Tipo di server",
-      "credentials_required": "Per cambiare l'indirizzo o il nome dell'host di questo server, inserisci nuovamente l'ID e la password: quelli registrati non vengono mai inviati a un'altra destinazione.",
+      "credentials_required": "Per modificare l'indirizzo, il nome dell'host, la porta o il tipo di server, inserisci nuovamente l'ID e la password: i dati salvati non verranno mai inviati a un'altra destinazione.",
       "target_not_allowed": "Questo indirizzo non può essere testato: gli indirizzi della macchina stessa, collegamento locale e riservati vengono rifiutati. Un indirizzo di rete privata rimane accettato.",
       "certificate_not_verified": "Il certificato del pannello non è stato verificato ( {_reason} ). Installa un certificato riconosciuto o accetta un certificato non verificato nella scheda del server.",
       "accept_unverified_certificate": "Accettare un certificato non verificato",
@@ -375,7 +375,7 @@
       "title": "Servizi",
       "server_errors": {
         "title": "Servizi da riprendere",
-        "filter": "Errore del Servitore",
+        "filter": "Seguire",
         "option": "A riprendere dal team"
       },
       "add_days": "Aggiungi giorni",
@@ -430,7 +430,11 @@
         "btn2": "Emettere la fattura",
         "remove": "Prelievo fattura",
         "removed": "La fattura è stata ritirata con successo",
-        "no_price": "Questo servizio non ha prezzi in {_currency}, la sua valuta. Inserisci il prezzo del servizio, o quello del suo prodotto, in quella valuta.",
+        "no_price_title": "Rinnovo impossibile senza tariffe",
+        "no_price": "Nessuna tariffa {_currency} per la periodicità \"{_period}\": non viene creata alcuna fattura di rinnovo.",
+        "no_price_help": "Inserisci la tariffa per questo servizio o per il suo prodotto se il servizio non ha una tariffa.",
+        "no_price_domain_help": "Scopri le tariffe per il rinnovo del tuo dominio.",
+        "no_price_upgrade_help": "Un miglioramento a pagamento è in attesa di consegna: indicare il prezzo del nuovo prodotto, “{_product}”.",
         "cancelled": "Questo servizio è annullato o sarà annullato. Ripristinalo prima di pagare per il rinnovo.",
         "fromexistinginvoice": "Aggiungere a una fattura in sospeso esistente",
         "refused": {
@@ -474,7 +478,8 @@
         "in_queue": "La consegna del servizio è già in coda",
         "reinstall": "Il servizio verrà nuovamente erogato",
         "not_pending": "Il servizio non è in attesa di consegna",
-        "not_delivered": "Il servizio non è ancora stato consegnato: non può essere riattivato."
+        "not_delivered": "Il servizio non è ancora stato consegnato: non può essere riattivato.",
+        "terminated": "Il servizio n. {_id} è terminato: riattivalo prima di consegnare questa linea, o rimborsare il cliente."
       },
       "suspend": {
         "btn": "Appendere",

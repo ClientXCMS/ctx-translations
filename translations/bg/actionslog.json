@@ -30,6 +30,7 @@
     "service_unsuspended": "{_id} Непрекъснато обслужване",
     "invoice_paid": "фактура {_id} платена",
     "service_renewed": "{_id} Обновен сервиз",
+    "service_renewal_unpriced": "Услуга {_id} без такса: няма такса за периодичност",
     "other": "Другият",
     "service_expired": "Услуга {_id} изтекъл",
     "extension_enabled": "Разширение {_extension} активирано",

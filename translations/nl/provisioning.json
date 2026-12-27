@@ -308,7 +308,7 @@
       "address": "IP-adres",
       "port": "Poort",
       "type": "Server Type",
-      "credentials_required": "Als u het adres of de hostnaam van deze server wilt wijzigen, voert u de ID en het wachtwoord opnieuw in: de opgeslagen gegevens worden nooit naar een andere bestemming gestuurd.",
+      "credentials_required": "Als u het adres, de hostnaam, de poort of het type van deze server wilt wijzigen, voert u de ID en het wachtwoord opnieuw in: de opgeslagen gegevens worden nooit naar een andere bestemming verzonden.",
       "target_not_allowed": "Dit adres kan niet worden getest: het adres van de machine zelf, de lokale link en de gereserveerde adressen worden geweigerd.",
       "certificate_not_verified": "Het certificaat van het paneel kon niet worden geverifieerd ( {_reason} ). Installeer een erkend certificaat of accepteer een niet-geverifieerd certificaat in de serverkaart.",
       "accept_unverified_certificate": "Een niet-gecontroleerd certificaat accepteren",
@@ -375,7 +375,7 @@
       "title": "Diensten",
       "server_errors": {
         "title": "Diensten te hervatten",
-        "filter": "Fout van de serveerster",
+        "filter": "volgen",
         "option": "Terug naar het team"
       },
       "add_days": "Dagen toevoegen",
@@ -430,7 +430,11 @@
         "btn2": "De factuur uitreiken",
         "remove": "Factuur intrekken",
         "removed": "De factuur is succesvol ingetrokken",
-        "no_price": "Deze service heeft geen prijzen in {_currency}, zijn valuta. Vermeld de prijs van de service, of die van zijn product in die valuta.",
+        "no_price_title": "Vernieuwing onmogelijk zonder tarief",
+        "no_price": "Geen {_currency} tarief voor de “{_period}”-periodiciteit: er wordt geen vernieuwingsfactuur gemaakt.",
+        "no_price_help": "Vermeld het tarief voor deze service, of het product als de service geen tarief heeft.",
+        "no_price_domain_help": "Informeer over de vernieuwingskosten van uw domein.",
+        "no_price_upgrade_help": "Een betaalde verbetering wacht op levering: informatie over het tarief op het nieuwe product, “{_product}”.",
         "cancelled": "Deze service is geannuleerd of zal worden geannuleerd. Herstel deze voordat u de vernieuwing in rekening brengt.",
         "fromexistinginvoice": "Toevoegen aan een bestaande openstaande factuur",
         "refused": {
@@ -474,7 +478,8 @@
         "in_queue": "De levering van de service staat al in de wachtrij",
         "reinstall": "De service wordt opnieuw geleverd",
         "not_pending": "De service wacht niet op levering",
-        "not_delivered": "De service is nog niet geleverd: deze kan niet opnieuw worden geactiveerd."
+        "not_delivered": "De service is nog niet geleverd: deze kan niet opnieuw worden geactiveerd.",
+        "terminated": "{_id}-service is voltooid: activeer het opnieuw voordat u deze lijn levert, of betaal de klant terug."
       },
       "suspend": {
         "btn": "Hangen",

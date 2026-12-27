@@ -28,7 +28,8 @@
     "added": "Dit product is toegevoegd aan uw winkelwagen",
     "quantity_changed": "Aantal is gewijzigd",
     "already_ordered": "U heeft al een {_product} service besteld",
-    "validation_failed": "De validatie van het mandje is mislukt."
+    "validation_failed": "De validatie van het mandje is mislukt.",
+    "options_single_unit": "Een product met een betaalde optie wordt besteld naar de eenheid. Verminder de hoeveelheid tot 1 om de optie toe te voegen."
   },
   "checkout": {
     "title": "Bevelen",

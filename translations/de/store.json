@@ -28,7 +28,8 @@
     "added": "Dieses Produkt wurde in den Warenkorb gelegt",
     "quantity_changed": "Menge wurde geändert",
     "already_ordered": "Sie haben bereits einen {_product}-Service bestellt",
-    "validation_failed": "Die Validierung des Korbs ist gescheitert."
+    "validation_failed": "Die Validierung des Korbs ist gescheitert.",
+    "options_single_unit": "Ein Produkt mit einer bezahlten Option wird auf die Einheit bestellt. Reduzieren Sie die Menge auf 1 um die Option hinzuzufügen."
   },
   "checkout": {
     "title": "Bestellung",

@@ -30,6 +30,7 @@
     "service_unsuspended": "Serviço {_id} não suspenso",
     "invoice_paid": "Fatura {_id} paga",
     "service_renewed": "Serviço {_id} renovado",
+    "service_renewal_unpriced": "Serviço {_id} não cobrado: nenhuma taxa para a sua periodicidade",
     "other": "Outro",
     "service_expired": "Serviço {_id} expirou",
     "extension_enabled": "Extensão {_extension} habilitada",

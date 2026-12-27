@@ -30,6 +30,7 @@
     "service_unsuspended": "Dienst {_id} nicht angehalten",
     "invoice_paid": "Rechnung {_id} bezahlt",
     "service_renewed": "Service {_id} erneuert",
+    "service_renewal_unpriced": "Service {_id} nicht berechnet: keine Gebühren für seine Periodizität",
     "other": "Andere",
     "service_expired": "Dienst {_id} abgelaufen",
     "extension_enabled": "{_extension}-Erweiterung aktiviert",

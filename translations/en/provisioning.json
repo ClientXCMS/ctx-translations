@@ -308,7 +308,7 @@
       "address": "IP address",
       "port": "Port",
       "type": "Server Type",
-      "credentials_required": "To change the address or host name of that server, enter the ID and password again: those saved are never sent to another destination.",
+      "credentials_required": "To change the address, host name, port, or type of that server, enter the ID and password again: those saved are never sent to another destination.",
       "target_not_allowed": "This address cannot be tested: the machine itself, local link and reserved addresses are rejected.",
       "certificate_not_verified": "The panel certificate could not be verified ( {_reason} ). Install a recognized certificate, or accept an unchecked certificate in the server sheet.",
       "accept_unverified_certificate": "Accept an unchecked certificate",
@@ -375,7 +375,7 @@
       "title": "Services",
       "server_errors": {
         "title": "Services to Repeat",
-        "filter": "Error of the server",
+        "filter": "followed",
         "option": "Return to Team"
       },
       "add_days": "Add days",
@@ -430,7 +430,11 @@
         "btn2": "Issue the invoice",
         "remove": "Withdraw invoice",
         "removed": "The invoice has been successfully withdrawn",
-        "no_price": "This service does not have prices in {_currency}, its currency. Enter the price of the service, or that of its product in that currency.",
+        "no_price_title": "Renewal Impossible Without Tariffs",
+        "no_price": "No tariffs in {_currency} for the “{_period}” periodicity: no renewal bills are created.",
+        "no_price_help": "Enter the price for this service, or its product if the service has no price for it. Enter 0 for a free renewal.",
+        "no_price_domain_help": "Find out the price of your domain extension.",
+        "no_price_upgrade_help": "A paid improvement awaits delivery: find out the price on the new product, “{_product}”.",
         "cancelled": "This service is cancelled or will be. Restore it before charging its renewal.",
         "fromexistinginvoice": "Add to an existing pending invoice",
         "refused": {
@@ -474,7 +478,8 @@
         "in_queue": "Service delivery is already in the queue",
         "reinstall": "The service will be delivered again",
         "not_pending": "The service is not waiting for delivery",
-        "not_delivered": "The service has not yet been delivered: it cannot be reactivated."
+        "not_delivered": "The service has not yet been delivered: it cannot be reactivated.",
+        "terminated": "{_id} service is completed: reactivate it before delivering this line, or refund the customer."
       },
       "suspend": {
         "btn": "Suspend",

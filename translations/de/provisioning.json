@@ -308,7 +308,7 @@
       "address": "IP-Adresse",
       "port": "Port",
       "type": "Server-Typ",
-      "credentials_required": "Um die Adresse oder den Hostname dieses Servers zu ändern, geben Sie die Kennung und das Passwort erneut ein: Die gespeicherten Daten werden niemals an einen anderen Zielort gesendet.",
+      "credentials_required": "Um die Adresse, den Hostname, den Port oder den Typ dieses Servers zu ändern, geben Sie die Kennung und das Passwort erneut ein: Die gespeicherten Daten werden niemals an ein anderes Ziel gesendet.",
       "target_not_allowed": "Diese Adresse kann nicht getestet werden: Die Adresse des Geräts selbst, die lokale Verbindung und die reservierte Adresse werden abgelehnt.",
       "certificate_not_verified": "Das Panel-Zertifikat konnte nicht überprüft werden ( {_reason} ). Installieren Sie ein anerkanntes Zertifikat oder akzeptieren Sie ein nicht überprüftes Zertifikat in der Serverkarte.",
       "accept_unverified_certificate": "Akzeptieren eines nicht überprüften Zertifikats",
@@ -375,7 +375,7 @@
       "title": "Dienste",
       "server_errors": {
         "title": "Dienstleistungen wieder aufzunehmen",
-        "filter": "Fehler des Kellners",
+        "filter": "Folgen",
         "option": "Zurück zum Team"
       },
       "add_days": "Tage hinzufügen",
@@ -430,7 +430,11 @@
         "btn2": "Stellen Sie die Rechnung aus",
         "remove": "Rechnung zurückziehen",
         "removed": "Die Rechnung wurde erfolgreich zurückgezogen",
-        "no_price": "Dieser Service hat keine Preise in {_currency}, seine Währung. Geben Sie den Preis des Dienstes oder des Produkts in dieser Währung ein.",
+        "no_price_title": "Erneuerung unmöglich ohne Tarif",
+        "no_price": "Kein Tarif in {_currency} für die Periodizität „{_period}“: Es wird keine Verlängerungsrechnung erstellt.",
+        "no_price_help": "Geben Sie den Preis für diesen Service oder sein Produkt an, wenn der Service keinen Preis hat. Geben Sie 0 ein, um eine kostenlose Verlängerung zu erhalten.",
+        "no_price_domain_help": "Geben Sie den Preis für die Erneuerung Ihrer Domain-Erweiterung an.",
+        "no_price_upgrade_help": "Eine bezahlte Verbesserung wartet auf Lieferung: Informieren Sie sich über den Preis für das neue Produkt, „{_product}“.",
         "cancelled": "Dieser Service ist abgesagt oder wird es sein. Wiederherstellen Sie ihn, bevor Sie die Verlängerung in Rechnung stellen.",
         "fromexistinginvoice": "Zu einer vorhandenen ausstehenden Rechnung hinzufügen",
         "refused": {
@@ -474,7 +478,8 @@
         "in_queue": "Die Servicelieferung befindet sich bereits in der Warteschlange",
         "reinstall": "Der Service wird erneut erbracht",
         "not_pending": "Der Service wartet nicht auf die Lieferung",
-        "not_delivered": "Der Service wurde noch nicht geliefert: Er kann nicht wieder aktiviert werden."
+        "not_delivered": "Der Service wurde noch nicht geliefert: Er kann nicht wieder aktiviert werden.",
+        "terminated": "Der {_id}-Service ist abgeschlossen: Aktivieren Sie ihn erneut, bevor Sie diese Linie liefern, oder erstatten Sie dem Kunden."
       },
       "suspend": {
         "btn": "Hängen",

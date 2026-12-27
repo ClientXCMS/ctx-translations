@@ -469,6 +469,7 @@
     "choose_invoice": "Seleziona una fattura per emettere una nota di credito",
     "reason": "Motivo per averlo",
     "amount_exceeds_remaining": "L'importo del credito non può superare l'importo residuo della fattura ({_remaining})",
+    "invoice_not_paid": "Un aver accredita il saldo del cliente: può essere emesso solo su una fattura pagata.",
     "subheading": "Ecco l'elenco di tutti gli asset del sistema",
     "fund_reason": "Avere emesso per un aggiunta di fondo al cliente: {_number}",
     "created_success": "La nota di credito è stata emessa con successo",
@@ -489,7 +490,7 @@
       "total": "Totale IVA inclusa",
       "by_currency": "Dettaglio per valuta"
     },
-    "delete_balance_warning": "L'eliminazione di un credito non modifica il saldo del cliente.",
+    "delete_balance_warning": "La cancellazione di un'avere non modifica il saldo del cliente e il suo importo non potrà essere nuovamente accreditato.",
     "amount": "Quantità",
     "deleted_success": "Avere {_number} è stato eliminato con successo."
   },
@@ -594,7 +595,7 @@
           "draft_invoice": "Fattura in bozza",
           "send_invoice": "Fattura inviata",
           "paid_invoice": "Pagamento confermato",
-          "extra_payment": "Pagamento ricevuto in più, da rimborsare",
+          "extra_payment": "Pagamento ricevuto mentre la fattura è già pagata, cancellata o senza oggetto: da rimborsare o da elaborare a mano",
           "balance_returned": "Contabilità sul credito del cliente",
           "credit_taken_back": "Credito della fattura recuperato sul saldo del cliente",
           "cancelled_service_renewed": "Rinnovo pagato per un servizio cancellato: da rimborsare, o servizio da ripristinare",
@@ -605,7 +606,11 @@
           "add_line": "Riga aggiunta",
           "remove_line": "Riga rimossa",
           "delete_invoice": "Fattura eliminata",
-          "update_balance": "Saldo aggiornato"
+          "update_balance": "Saldo aggiornato",
+          "outdated_invoice": "Fattura senza oggetto: il servizio è stato rinnovato, migliorato, ricostruito o terminato da allora. Se rimane aperto, ricostruisci le altre linee e cancellalo",
+          "payment_mismatch": "Pagamento ricevuto ma non applicato (importo o valuta diversa dalla fattura, modificata da allora): da rimborsare o da elaborare a mano",
+          "payment_unconfirmed": "Pagamento trattenuto dalla passerella (verificazione in corso): da controllare a casa, quindi da convalidare o annullare a mano",
+          "delivery_refused": "Linea pagata non consegnata: il servizio è finito. riattivalo e poi consegnare la linea, o rimborsare il cliente"
         }
       },
       "fulfillment": {
@@ -701,7 +706,11 @@
         "from_address": "Indirizzo di spedizione",
         "from_name": "Nome della spedizione",
         "greeting": "Saluto all'inizio dell'email",
-        "domain": "Area Clienti",
+        "domain": "Indirizzo del sito",
+        "domain_help": "Tutti i link del sito seguono questo indirizzo al momento della registrazione. Con un indirizzo falso, nessuno può più accedere, nemmeno all'amministrazione.",
+        "domain_confirmation": "Confermare il nuovo indirizzo del sito",
+        "domain_confirmation_help": "Completare solo se l'indirizzo cambia.",
+        "domain_invalid": "L'indirizzo del sito deve essere completo, ad esempio https://client.exemple.com.",
         "salutation": "Fine del saluto via e-mail",
         "test": {
           "btn": "Verifica la connessione",
@@ -936,7 +945,10 @@
     "editwarning": "Attenzione, la modifica o l'eliminazione dei metadati può avere conseguenze sul sistema. Per favore, sii sicuro di quello che stai facendo.",
     "updated": "I metadati sono stati aggiornati correttamente.",
     "model_not_found": "L’elemento non è trovato.",
-    "invalid_key": "Una nuova chiave può contenere solo lettere minuscole senza accento, numeri e _."
+    "invalid_key": "Una nuova chiave può contenere solo lettere minuscole senza accento, numeri e _.",
+    "invalid_key_full_admin": "Una nuova chiave può contenere solo lettere senza accento, numeri, spazi e segni comuni, senza spazio alla fine.",
+    "write_only": "Per impostare o sostituire {_keys}, aggiungi una riga con questa chiave e il nuovo valore. Per rimuovere il valore, aggiungi la riga senza valore. Il valore salvato non viene mai visualizzato.",
+    "protected_keys": "chiavi protette, non registrate: {_keys}. Gli altri metadati sono stati aggiornati."
   },
   "flash": {
     "created": "Elemento creato correttamente.",
