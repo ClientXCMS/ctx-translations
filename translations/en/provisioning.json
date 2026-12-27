@@ -512,7 +512,8 @@
         "reason": "Reason for cancellation",
         "success": "The service was successfully cancelled",
         "delivery": "Cancel the delivery of the service",
-        "pending": "The service is pending delivery. If you cancel, it will not be delivered."
+        "pending": "The service is pending delivery. If you cancel, it will not be delivered.",
+        "paid_invoice": "The {_number} bill remains paid: the refund of the customer or having it remains to be done."
       },
       "uncancel": {
         "success": "The service has been successfully restored"

@@ -501,7 +501,7 @@
       "cancel": "Als storniert markieren",
       "fail": "Als fehlgeschlagen markieren",
       "not_deletable": "Nur eine Rechnung, die in Verzögerung ist oder abgesagt wurde und nie ausgestellt wurde, kann gelöscht werden.",
-      "credit_spent": "Der Kunde hat bereits einen Teil des Kredits dieser Rechnung ausgegeben. Öffnen Sie die Rechnung, um den betreffenden Betrag zu sehen, bevor Sie sie zurückzahlen oder stornieren.",
+      "credit_spent": "Der Kunde hat bereits einen Teil des Kredits dieser Rechnung ausgegeben. Öffnen Sie die Rechnung, um den betreffenden Betrag zu sehen, bevor Sie sie zurückzahlen, stornieren oder als fehlgeschlagen markieren.",
       "already_done": "Die Rechnung ist bereits in diesem Zustand"
     },
     "export": {
@@ -524,7 +524,7 @@
     "deliveredsuccess": "Das Produkt wurde erfolgreich ausgeliefert",
     "deliveryqueued": "Die Produktlieferung wurde erfolgreich in die Warteschlange gestellt",
     "not_deliverable": "Nur ein Artikel einer bezahlten Rechnung, nicht geliefert, nicht storniert oder zurückerstattet, kann geliefert werden",
-    "credit_taken_back": "Diese Rechnung hat das Guthaben des Kunden gutgeschrieben: Rückzahlung oder Stornierung wird {_amount} auf diesem Guthaben zurückerhalten.",
+    "credit_taken_back": "Diese Rechnung hat das Guthaben des Kunden gutgeschrieben: Rückzahlung, Stornierung oder fehlgeschlagene Markierung übernimmt {_amount} auf diesem Guthaben.",
     "credit_already_spent": "{_amount} wurden bereits ausgegeben und werden nicht wieder aufgenommen: Das Guthaben wird nie negativ, und dieser Betrag wird in der Rechnungsverlauf bleiben.",
     "not_cancellable": "Nur ein Artikel einer bezahlten Rechnung kann storniert werden.Vor der Bezahlung entfernen Sie die Zeile aus der Schleife oder stornieren Sie die Rechnung und erstellen Sie sie ohne diesen Artikel neu",
     "not_delivered": "Der Artikel wurde nicht geliefert: Sein Typ wird durch keine Erweiterungen unterstützt, oder eine andere Lieferung ist bereits im Gange",
@@ -597,6 +597,7 @@
           "paid_invoice": "Zahlung bestätigt",
           "extra_payment": "Zahlung erhalten, während die Rechnung bereits bezahlt, storniert oder ohne Gegenstand ist: zurückzuzahlen oder manuell zu verarbeiten",
           "balance_returned": "Abrechnung auf dem Kredit des Kunden",
+          "credit_given": "Rechnungskredit, der dem Guthaben des Kunden hinzugefügt wird",
           "credit_taken_back": "Kredit der Rechnung auf das Guthaben des Kunden zurückgenommen",
           "cancelled_service_renewed": "Bezahlte Erneuerung für stornierte Dienstleistung: zu erstatten oder wiederherzustellen",
           "renewal_dropped": "Erneuerung bezahlt, aber nicht angewendet, der Service ist beendet: zu erstatten",

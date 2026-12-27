@@ -501,7 +501,7 @@
             "cancel": "Marquer comme annulé",
             "fail": "Marquer comme échoué",
             "not_deletable": "seule une facture en brouillon, en attente ou annulée, et jamais émise, peut être supprimée",
-            "credit_spent": "le client a déjà dépensé une partie du crédit de cette facture. Ouvrez la facture pour voir le montant concerné avant de la rembourser ou de l'annuler.",
+            "credit_spent": "le client a déjà dépensé une partie du crédit de cette facture. Ouvrez la facture pour voir le montant concerné avant de la rembourser, de l'annuler ou de la marquer échouée.",
             "already_done": "la facture est déjà dans cet état"
         },
         "export": {
@@ -524,7 +524,7 @@
         "deliveredsuccess": "Le produit a été livré avec succès",
         "deliveryqueued": "La livraison du produit a été mise en file d'attente avec succès",
         "not_deliverable": "Seul un article d'une facture payée, ni livré, ni annulé, ni remboursé, peut être livré",
-        "credit_taken_back": "Cette facture a crédité le solde du client : la rembourser ou l'annuler reprendra {_amount} sur ce solde.",
+        "credit_taken_back": "Cette facture a crédité le solde du client : la rembourser, l'annuler ou la marquer échouée reprendra {_amount} sur ce solde.",
         "credit_already_spent": "{_amount} ont déjà été dépensés et ne seront pas repris : le solde ne devient jamais négatif, et ce montant restera noté dans l'historique de la facture.",
         "not_cancellable": "Seul un article d'une facture payée peut être annulé. Avant le paiement, supprimez la ligne du brouillon, ou annulez la facture et refaites-la sans cet article",
         "not_delivered": "L'article n'a pas été livré : son type n'est pris en charge par aucune extension, ou une autre livraison est déjà en cours",
@@ -597,6 +597,7 @@
                     "paid_invoice": "Paiement confirmé",
                     "extra_payment": "Paiement reçu alors que la facture est déjà payée, annulée ou sans objet : à rembourser ou à traiter à la main",
                     "balance_returned": "Acompte rendu sur le crédit du client",
+                    "credit_given": "Crédit de la facture ajouté au solde du client",
                     "credit_taken_back": "Crédit de la facture repris sur le solde du client",
                     "cancelled_service_renewed": "Renouvellement payé pour un service annulé : à rembourser, ou service à rétablir",
                     "renewal_dropped": "Renouvellement payé mais non appliqué, le service est terminé : à rembourser",

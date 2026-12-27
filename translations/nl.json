@@ -567,7 +567,7 @@
         "cancel": "Markeren als geannuleerd",
         "fail": "Markeren als mislukt",
         "not_deletable": "Alleen een factuur in afwachting of geannuleerd en nooit uitgegeven, kan worden verwijderd.",
-        "credit_spent": "de klant heeft al een deel van het krediet van deze factuur besteed. Open de factuur om het betrokken bedrag te bekijken voordat u het terugbetaalt of annuleert.",
+        "credit_spent": "de klant heeft al een deel van het krediet van deze factuur uitgegeven. Open de factuur om het betrokken bedrag te bekijken voordat u het terugbetalen, annuleren of mislukt markeren.",
         "already_done": "De factuur staat al in deze staat."
       },
       "export": {
@@ -590,7 +590,7 @@
       "deliveredsuccess": "Het product is succesvol afgeleverd",
       "deliveryqueued": "De levering van het product is succesvol in de wachtrij geplaatst",
       "not_deliverable": "Alleen een artikel van een betaalde factuur, niet geleverd, niet geannuleerd of niet terugbetaald, kan worden geleverd",
-      "credit_taken_back": "Deze factuur heeft het saldo van de klant gecrediteerd: het terugbetalen of annuleren ervan zal {_amount} op dit saldo opnemen.",
+      "credit_taken_back": "Deze factuur heeft het saldo van de klant gecrediteerd: het terugbetalen, annuleren of niet-markeren van het saldo zal {_amount} op dit saldo opnemen.",
       "credit_already_spent": "{_amount} zijn al uitgegeven en zullen niet worden teruggenomen: het saldo wordt nooit negatief en dit bedrag zal in de factuurgeschiedenis worden opgenomen.",
       "not_cancellable": "Alleen een item van een betaalde factuur kan worden geannuleerd. Voordat u betaalt, verwijder de lijn van de schroef of annuleer de factuur en maak deze opnieuw zonder dit item",
       "not_delivered": "Het artikel is niet geleverd: zijn type wordt niet ondersteund door enige uitbreiding, of een andere levering is al gaande",
@@ -663,6 +663,7 @@
             "paid_invoice": "Betaling bevestigd",
             "extra_payment": "Betaling ontvangen terwijl de factuur al is betaald, geannuleerd of zonder voorwerp: terug te betalen of handmatig te verwerken",
             "balance_returned": "Afrekening op het krediet van de klant",
+            "credit_given": "Factuurkrediet toegevoegd aan het saldo van de klant",
             "credit_taken_back": "Credit van de factuur overgenomen op het saldo van de klant",
             "cancelled_service_renewed": "Betaalde verlenging voor een geannuleerde dienst: terug te betalen, of service te herstellen",
             "renewal_dropped": "Verlenging betaald maar niet toegepast, de dienst is beëindigd: terug te betalen",
@@ -3610,7 +3611,8 @@
           "reason": "Reden van annulering",
           "success": "De dienst is succesvol geannuleerd",
           "delivery": "Annuleer de levering van de service",
-          "pending": "De service is in afwachting van levering. Als u annuleert, wordt het niet geleverd."
+          "pending": "De service is in afwachting van levering. Als u annuleert, wordt het niet geleverd.",
+          "paid_invoice": "De factuur {_number} blijft betaald: de terugbetaling van de klant of het hebben ervan is nog te doen."
         },
         "uncancel": {
           "success": "De service is met succes hersteld"
@@ -3818,6 +3820,7 @@
       "gateway_not_found": "Betaalmethode niet gevonden",
       "email_must_be_verified": "U moet uw account bevestigen om een bestelling te plaatsen",
       "wrong_payment": "Er is iets misgegaan met uw betaling",
+      "total_changed": "Het bedrag van de factuur is veranderd sinds de betaling is geopend: er is niets in rekening gebracht.",
       "success": "Uw bestelling is succesvol geplaatst",
       "choose_payment_method": "Opgeslagen betaalmethoden",
       "payment_method_not_found": "Betalingsmethode niet gevonden",
@@ -3844,7 +3847,8 @@
       "summary_description": "Controleer uw bestelling",
       "billing": "Facturering",
       "recurring_payment": "Terugkerende betaling",
-      "onetime_payment": "Eenmalige betaling"
+      "onetime_payment": "Eenmalige betaling",
+      "password_kept": "Een wachtwoord is al opgeslagen. Laat het veld leeg om het te bewaren."
     },
     "mustpopular": "Populairst",
     "qty": "Hoeveelheid",

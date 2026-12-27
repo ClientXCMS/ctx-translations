@@ -512,7 +512,8 @@
         "reason": "Reden van annulering",
         "success": "De dienst is succesvol geannuleerd",
         "delivery": "Annuleer de levering van de service",
-        "pending": "De service is in afwachting van levering. Als u annuleert, wordt het niet geleverd."
+        "pending": "De service is in afwachting van levering. Als u annuleert, wordt het niet geleverd.",
+        "paid_invoice": "De factuur {_number} blijft betaald: de terugbetaling van de klant of het hebben ervan is nog te doen."
       },
       "uncancel": {
         "success": "De service is met succes hersteld"

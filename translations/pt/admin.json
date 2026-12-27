@@ -501,7 +501,7 @@
       "cancel": "Marcar como Cancelado",
       "fail": "Marcar como reprovado",
       "not_deletable": "Apenas uma fatura pendente, em espera ou cancelada, e nunca emitida, pode ser excluída.",
-      "credit_spent": "o cliente já gastou parte do crédito desta fatura. Abra a fatura para ver o valor relevante antes de reembolsá-la ou cancelá-la.",
+      "credit_spent": "o cliente já gastou parte do crédito desta fatura. Abra a fatura para ver o valor relevante antes de reembolsá-la, cancelá-la ou marcá-la como falhada.",
       "already_done": "A conta já está nesse estado."
     },
     "export": {
@@ -524,7 +524,7 @@
     "deliveredsuccess": "O produto foi entregue com sucesso",
     "deliveryqueued": "A entrega do produto foi colocada na fila de espera com sucesso",
     "not_deliverable": "Apenas um item de uma fatura paga, não entregue, cancelado ou reembolsado, pode ser entregue",
-    "credit_taken_back": "Esta fatura creditou o saldo do cliente: reembolsá-lo ou cancelá-lo assumirá {_amount} sobre esse saldo.",
+    "credit_taken_back": "Esta fatura creditou o saldo do cliente: reembolsá-lo, cancelá-lo ou marcá-lo falhado retomará {_amount} sobre esse saldo.",
     "credit_already_spent": "{_amount} já foram gastos e não serão recuperados: o saldo nunca se torna negativo, e esse montante permanecerá registrado no histórico da fatura.",
     "not_cancellable": "Apenas um item de uma fatura paga pode ser cancelado. Antes do pagamento, remova a linha do rascunho, ou cancele a fatura e faça-a novamente sem esse item",
     "not_delivered": "O item não foi entregue: seu tipo não é suportado por qualquer extensão, ou outra entrega já está em andamento",
@@ -597,6 +597,7 @@
           "paid_invoice": "Pagamento confirmado",
           "extra_payment": "Pagamento recebido quando a fatura já foi paga, cancelada ou sem objeto: a reembolsar ou a processar manualmente",
           "balance_returned": "Contabilidade no crédito do cliente",
+          "credit_given": "Crédito da fatura adicionado ao saldo do cliente",
           "credit_taken_back": "Crédito da fatura retomado sobre o saldo do cliente",
           "cancelled_service_renewed": "Renovação paga por serviço cancelado: a ser reembolsado, ou serviço a ser restaurado",
           "renewal_dropped": "Renovação paga, mas não aplicada, o serviço terminou: a ser reembolsado",

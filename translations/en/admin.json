@@ -501,7 +501,7 @@
       "cancel": "Mark as Cancelled",
       "fail": "Mark as Failed",
       "not_deletable": "Only an invoice in default, pending or cancelled, and never issued, can be deleted.",
-      "credit_spent": "the customer has already spent part of the credit on this invoice. Open the invoice to see the amount concerned before refunding or canceling it.",
+      "credit_spent": "the customer has already spent a portion of the credit on this invoice. Open the invoice to see the amount concerned before refunding it, canceling it, or marking it failed.",
       "already_done": "The bill is already in this state."
     },
     "export": {
@@ -524,7 +524,7 @@
     "deliveredsuccess": "The product was successfully delivered",
     "deliveryqueued": "Product delivery has been queued successfully",
     "not_deliverable": "Only an item of a paid invoice, not delivered, not cancelled or refunded, can be delivered.",
-    "credit_taken_back": "This invoice has credited the customer’s balance: refunding or cancelling it will take {_amount} on that balance.",
+    "credit_taken_back": "This invoice has credited the customer’s balance: reimbursement, cancellation or failed marking will take {_amount} on that balance.",
     "credit_already_spent": "{_amount} have already been spent and will not be recovered: the balance never becomes negative, and this amount will remain recorded in the invoice history.",
     "not_cancellable": "Only one item of a paid invoice can be cancelled.Before paying, remove the line from the blender, or cancel the invoice and rewrite it without this item",
     "not_delivered": "The item has not been delivered: its type is not supported by any extension, or another delivery is already underway",
@@ -597,6 +597,7 @@
           "paid_invoice": "Payment confirmed",
           "extra_payment": "Payment received while the invoice is already paid, cancelled or without object: to be refunded or processed by hand",
           "balance_returned": "Accounts on the customer’s credit",
+          "credit_given": "Account Credit Added to Customer’s Balance",
           "credit_taken_back": "Credit of the invoice recovered on the client's balance",
           "cancelled_service_renewed": "Renewal paid for cancelled service: to be refunded, or service to be restored",
           "renewal_dropped": "Renewal paid but not applied, service ended: to be refunded",

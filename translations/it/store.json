@@ -42,6 +42,7 @@
     "gateway_not_found": "Metodo di pagamento non trovato",
     "email_must_be_verified": "Devi confermare il tuo account per effettuare un ordine",
     "wrong_payment": "Si è verificato un problema con il pagamento",
+    "total_changed": "L'importo della fattura è cambiato dall'apertura del pagamento: non è stato richiesto nulla. Riavvia il pagamento per pagare il nuovo importo.",
     "success": "Il tuo ordine è stato effettuato con successo",
     "choose_payment_method": "Metodi di pagamento registrati",
     "payment_method_not_found": "Metodo di pagamento non trovato",
@@ -68,7 +69,8 @@
     "summary_description": "Controlla il tuo ordine",
     "billing": "Fatturazione",
     "recurring_payment": "Pagamento ricorrente",
-    "onetime_payment": "Pagamento una tantum"
+    "onetime_payment": "Pagamento una tantum",
+    "password_kept": "Una password è già registrata. Lascia il campo vuoto per tenerlo."
   },
   "mustpopular": "I più popolari",
   "qty": "Quantità",

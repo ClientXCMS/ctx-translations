@@ -42,6 +42,7 @@
     "gateway_not_found": "Método de pago no encontrado",
     "email_must_be_verified": "Debe confirmar su cuenta para realizar un pedido",
     "wrong_payment": "Algo salió mal con su pago",
+    "total_changed": "El importe de la factura ha cambiado desde que se abrió el pago: no se ha cobrado nada. Reinicie el pago para pagar el nuevo importe.",
     "success": "Su pedido ha sido realizado con éxito",
     "choose_payment_method": "Medios de pago registrados",
     "payment_method_not_found": "Método de pago no encontrado",
@@ -68,7 +69,8 @@
     "summary_description": "Revisa tu pedido",
     "billing": "Facturación",
     "recurring_payment": "Pago recurrente",
-    "onetime_payment": "Pago único"
+    "onetime_payment": "Pago único",
+    "password_kept": "Una contraseña ya está registrada. Deja el campo vacío para mantenerlo."
   },
   "mustpopular": "Lo más popular",
   "qty": "Cantidad",

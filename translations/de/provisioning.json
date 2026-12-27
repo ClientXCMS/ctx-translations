@@ -512,7 +512,8 @@
         "reason": "Grund für die Stornierung",
         "success": "Der Dienst wurde erfolgreich gekündigt",
         "delivery": "Lieferung des Dienstes stornieren",
-        "pending": "Der Service wartet auf die Lieferung. Wenn Sie stornieren, wird er nicht geliefert."
+        "pending": "Der Service wartet auf die Lieferung. Wenn Sie stornieren, wird er nicht geliefert.",
+        "paid_invoice": "Die Rechnung {_number} bleibt bezahlt: die Rückerstattung des Kunden oder die Rückerstattung des Kunden."
       },
       "uncancel": {
         "success": "Der Dienst wurde erfolgreich wiederhergestellt"

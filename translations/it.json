@@ -567,7 +567,7 @@
         "cancel": "Contrassegna come annullato",
         "fail": "Contrassegna come non riuscito",
         "not_deletable": "Solo una fattura in sospeso, in attesa o cancellata, e mai emessa, può essere cancellata",
-        "credit_spent": "il cliente ha già speso una parte del credito di questa fattura. Apri la fattura per vedere l'importo in questione prima di rimborsarla o cancellarla.",
+        "credit_spent": "il cliente ha già speso una parte del credito di questa fattura. Apri la fattura per vedere l'importo interessato prima di rimborsarla, cancellarla o contrassegnarla fallita.",
         "already_done": "La fattura è già in questo stato."
       },
       "export": {
@@ -590,7 +590,7 @@
       "deliveredsuccess": "Il prodotto è stato consegnato con successo",
       "deliveryqueued": "La consegna del prodotto è stata messa in coda con successo",
       "not_deliverable": "Solo un articolo di una fattura pagata, non consegnato, annullato o rimborsato, può essere consegnato",
-      "credit_taken_back": "Questa fattura ha accreditato il saldo del cliente: rimborsarlo o cancellarlo prenderà {_amount} su questo saldo.",
+      "credit_taken_back": "Questa fattura ha accreditato il saldo del cliente: il rimborso, la cancellazione o la marcatura fallita riprenderà {_amount} su questo saldo.",
       "credit_already_spent": "{_amount} sono già stati spesi e non saranno ripristinati: il saldo non diventa mai negativo, e questo importo rimarrà registrato nella cronologia della fattura.",
       "not_cancellable": "Solo un articolo di una fattura pagata può essere annullato. Prima del pagamento, rimuovere la riga dalla scatola, o annullare la fattura e riprodurla senza questo articolo",
       "not_delivered": "L'articolo non è stato consegnato: il suo tipo non è supportato da alcuna estensione, o un'altra consegna è già in corso",
@@ -663,6 +663,7 @@
             "paid_invoice": "Pagamento confermato",
             "extra_payment": "Pagamento ricevuto mentre la fattura è già pagata, cancellata o senza oggetto: da rimborsare o da elaborare a mano",
             "balance_returned": "Contabilità sul credito del cliente",
+            "credit_given": "Credito della fattura aggiunto al saldo del cliente",
             "credit_taken_back": "Credito della fattura recuperato sul saldo del cliente",
             "cancelled_service_renewed": "Rinnovo pagato per un servizio cancellato: da rimborsare, o servizio da ripristinare",
             "renewal_dropped": "Rinnovo pagato ma non applicato, il servizio è terminato: da rimborsare",
@@ -777,6 +778,7 @@
           "domain_confirmation": "Confermare il nuovo indirizzo del sito",
           "domain_confirmation_help": "Completare solo se l'indirizzo cambia.",
           "domain_invalid": "L'indirizzo del sito deve essere completo, ad esempio https://client.exemple.com.",
+          "domain_unconfirmed": "Nuovo indirizzo: inserisci per la seconda volta nel campo di conferma, oppure inserisci {_address}.",
           "salutation": "Fine del saluto via e-mail",
           "test": {
             "btn": "Verifica la connessione",
@@ -3609,7 +3611,8 @@
           "reason": "Motivo della cancellazione",
           "success": "Il servizio è stato annullato con successo",
           "delivery": "Annullare la consegna del servizio",
-          "pending": "Il servizio è in attesa di consegna. Se annulli, non verrà consegnato."
+          "pending": "Il servizio è in attesa di consegna. Se annulli, non verrà consegnato.",
+          "paid_invoice": "La fattura {_number} rimane pagata: il rimborso del cliente o l'avere resta da fare."
         },
         "uncancel": {
           "success": "Il servizio è stato ripristinato con successo"
@@ -3817,6 +3820,7 @@
       "gateway_not_found": "Metodo di pagamento non trovato",
       "email_must_be_verified": "Devi confermare il tuo account per effettuare un ordine",
       "wrong_payment": "Si è verificato un problema con il pagamento",
+      "total_changed": "L'importo della fattura è cambiato dall'apertura del pagamento: non è stato richiesto nulla. Riavvia il pagamento per pagare il nuovo importo.",
       "success": "Il tuo ordine è stato effettuato con successo",
       "choose_payment_method": "Metodi di pagamento registrati",
       "payment_method_not_found": "Metodo di pagamento non trovato",
@@ -3843,7 +3847,8 @@
       "summary_description": "Controlla il tuo ordine",
       "billing": "Fatturazione",
       "recurring_payment": "Pagamento ricorrente",
-      "onetime_payment": "Pagamento una tantum"
+      "onetime_payment": "Pagamento una tantum",
+      "password_kept": "Una password è già registrata. Lascia il campo vuoto per tenerlo."
     },
     "mustpopular": "I più popolari",
     "qty": "Quantità",

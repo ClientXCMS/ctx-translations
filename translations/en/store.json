@@ -42,6 +42,7 @@
     "gateway_not_found": "Payment method not found",
     "email_must_be_verified": "You must confirm your account to place an order",
     "wrong_payment": "Something went wrong with your payment",
+    "total_changed": "The amount of the invoice has changed since the opening of the payment: nothing has been collected.",
     "success": "Your order has been successfully placed.",
     "choose_payment_method": "Registered payment methods",
     "payment_method_not_found": "Payment method not found",
@@ -68,7 +69,8 @@
     "summary_description": "Check Your Order",
     "billing": "Invoicing",
     "recurring_payment": "Recurring payment",
-    "onetime_payment": "One-time payment"
+    "onetime_payment": "One-time payment",
+    "password_kept": "A password has already been saved. Leave the field empty to keep it."
   },
   "mustpopular": "Most Popular",
   "qty": "Quantity",

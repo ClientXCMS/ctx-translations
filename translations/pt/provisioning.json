@@ -512,7 +512,8 @@
         "reason": "Motivo do cancelamento",
         "success": "O serviço foi cancelado com sucesso",
         "delivery": "Cancelar a entrega do serviço",
-        "pending": "O serviço está aguardando a entrega. Se você cancelar, não será entregue."
+        "pending": "O serviço está aguardando a entrega. Se você cancelar, não será entregue.",
+        "paid_invoice": "A fatura {_number} permanece paga: o reembolso do cliente ou ter ele ainda tem que ser feito."
       },
       "uncancel": {
         "success": "O serviço foi restaurado com sucesso"
