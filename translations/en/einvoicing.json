@@ -17,10 +17,12 @@
     "vat_number_validated": "Confirmed by VIES the {_date}.",
     "vat_number_unvalidated": "Not confirmed by VIES: The number does not determine the country of the company.",
     "vat_number_invalid": "This intra-Community VAT number is not recognized by the VIES service of the European Commission. Please check it or leave the field empty.",
+    "vat_number_throttled": "Too many verified VAT numbers. Try again in {_minutes} minute(s), or leave the field empty.",
     "tax_registration_number": "Local tax identifier",
     "company_country": "Country of the Company",
     "company_country_help": "Countries with VAT applicable when this mode is enabled. Information automatically from the VAT number confirmed by VIES; choose a country to force it, or leave empty to use the country of the confirmed number, if the account number is not available.",
     "vat_applied": "Applicable VAT: {_country} ( {_rate} %)",
+    "reverse_charge": "Your invoices are issued without VAT: your company declares it itself in its country (autoliquidation).",
     "tax_subject_status": "Tax situation of the association",
     "tax_subject_status_help": "This information determines whether the transaction falls under electronic invoicing or e-reporting.",
     "tax_status_unknown": "I don't know yet",
@@ -144,5 +146,7 @@
     "credit_note": "Having issued",
     "payment": "Collection",
     "refund": "Refund"
-  }
+  },
+  "reverse_charge": "Autoliquidation: VAT due by the buyer (Articles 44 and 196 of Directive 2006/112/EC).",
+  "out_of_scope": "Provision of services located outside the European Union, not subject to EU VAT."
 }

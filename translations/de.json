@@ -1066,6 +1066,18 @@
         "success": "Die Abrechnungseinstellungen wurden erfolgreich gespeichert.",
         "webhookoncheckout": "Webhook an der Kasse",
         "tax": "Verwaltung der Mehrwertsteuer",
+        "vat_rates": {
+          "country": "Land (Zwei Buchstaben Code)",
+          "rate": "Die Rate (in Prozent)",
+          "from": "Datum der Wirkung",
+          "source": "Quelle",
+          "unlisted": "Anteil außerhalb der Europäischen Union (in %)",
+          "unlisted_help": "Für Kunden außerhalb der Europäischen Union, einschließlich des Vereinigten Königreichs und der Schweiz. Bleiben Sie leer, um keine Mehrwertsteuer zu erheben: Die höhere Mehrwertsteuer-Nummer Ihres Unternehmens muss dann die eines Mitgliedstaats sein.",
+          "in_force": "Aktuelle Rate nach Land",
+          "corrections": "Korrigieren oder Hinzufügen einer Rate",
+          "corrections_help": "Für das gleiche Land gilt der zuletzt gültige Zinssatz ab dem angegebenen Tag. Leere eine Zeile, um sie zu entfernen. Registriere, um neue Zeilen zu erhalten. Bereits erstellte Rechnungen behalten ihren Zinssatz.",
+          "field_of_line": "{_field}, Linie {_line}"
+        },
         "fields": {
           "store_vat_enabled": "Mehrwertsteuer aktivieren",
           "customermustbeconfirmed": "Der Kunde muss für die Bestellung bestätigt werden",
@@ -1085,9 +1097,10 @@
             "delete": "Löschen",
             "cancel": "Abbrechen"
           },
-          "vat_default_country": "Standardland für die Mehrwertsteuer",
+          "store_fixed_vat_rate": "Fixierter Mehrwertsteuersatz (in %)",
           "rates": {
             "title": "Mehrwertsteuersatz",
+            "help": "Die Regeln gelten in der folgenden Reihenfolge: der Eigenzinssatz des Kunden (Metadaten vat_percent), seine Steuerbefreiung (Metadaten vat_disabled), die Selbstabrechnung eines Unternehmens aus einem anderen Mitgliedstaat, dessen MwSt-Nummer bestätigt wurde, der außerhalb der Europäischen Union ermittelte Zinssatz, der festen Zinssatz und dann der Zinssatz seines Landes.",
             "vat_rate_by_country": "Mehrwertsteuersatz nach Land des Kunden",
             "vat_rate_fixed": "Fester Mehrwertsteuersatz",
             "vat_rate_by_company_country": "Mehrwertsteuersatz des Landes des bezahlenden Unternehmens (außer dem Land des Kunden)"
@@ -1642,10 +1655,12 @@
       "vat_number_validated": "Bestätigt von VIES die {_date}.",
       "vat_number_unvalidated": "Nicht bestätigt von VIES: Die Nummer bestimmt nicht das Land des Unternehmens.",
       "vat_number_invalid": "Diese Mehrwertsteuernummer innerhalb der Gemeinschaft wird von der VIES-Dienststelle der Europäischen Kommission nicht anerkannt. Bitte überprüfen Sie diese oder lassen Sie das Feld leer.",
+      "vat_number_throttled": "Zu viele überprüfte Mehrwertsteuernummern. Versuchen Sie es erneut in {_minutes} Minute(s), oder lassen Sie das Feld leer.",
       "tax_registration_number": "Identifiant fiscal local",
       "company_country": "Länder des Unternehmens",
       "company_country_help": "Länder, deren Mehrwertsteuer gilt, wenn dieser Modus aktiviert ist.Informationen werden automatisch von der von VIES bestätigten Mehrwertsteuer-Nummer angezeigt; wählen Sie ein Land aus, um es zu erzwingen, oder lassen Sie es leer, um das Land der bestätigten Nummer zu verwenden, wenn es keine Kontonummer gibt.",
       "vat_applied": "Anwendbare Mehrwertsteuer: {_country} ( {_rate} %)",
+      "reverse_charge": "Ihre Rechnungen werden ohne Mehrwertsteuer ausgestellt: Ihr Unternehmen deklariert dies selbst in seinem Land (Selbstverrechnung).",
       "tax_subject_status": "Steuerliche Situation des Vereins",
       "tax_subject_status_help": "Diese Informationen bestimmen, ob die Transaktion unter die elektronische Rechnungsstellung oder das E-Reporting fällt.",
       "tax_status_unknown": "Ich weiß es noch nicht",
@@ -1769,7 +1784,9 @@
       "credit_note": "Ausgegeben",
       "payment": "Sammlung",
       "refund": "Erstattung"
-    }
+    },
+    "reverse_charge": "Autoliquidation: Mehrwertsteuer, die vom Empfänger fällig ist (Artikel 44 und 196 der Richtlinie 2006/112/EG).",
+    "out_of_scope": "Dienstleistungen, die sich außerhalb der Europäischen Union befinden und der Mehrwertsteuer der EU nicht unterliegen."
   },
   "lang.fr.errors": {
     "common": {

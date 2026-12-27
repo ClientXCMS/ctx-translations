@@ -1066,6 +1066,18 @@
         "success": "Le impostazioni di fatturazione sono state salvate correttamente.",
         "webhookoncheckout": "Webhook al momento del pagamento",
         "tax": "Gestione IVA",
+        "vat_rates": {
+          "country": "Paese (codice a due lettere)",
+          "rate": "Il tasso (in percentuale)",
+          "from": "Data di effetto",
+          "source": "Fonte",
+          "unlisted": "Tasso al di fuori dell'Unione europea (in %)",
+          "unlisted_help": "Per i clienti al di fuori dell'Unione europea, compresi il Regno Unito e la Svizzera. Lascia vuoto per non farli pagare l'IVA: il numero IVA della tua azienda, più alto, deve essere quello di uno Stato membro. Senza questo numero, pagano il tuo tasso fisso o, in mancanza, il 20%.",
+          "in_force": "Tasso attualmente in vigore, per paese",
+          "corrections": "Correggere o aggiungere un tasso",
+          "corrections_help": "Per lo stesso paese, il tasso con la data di effetto più recente si applica, a partire dal giorno indicato. svuotare una riga per rimuoverla. Registrare per ottenere nuove linee. Le fatture già create mantengono il loro tasso.",
+          "field_of_line": "{_field}, linea {_line}"
+        },
         "fields": {
           "store_vat_enabled": "Attiva l'IVA",
           "customermustbeconfirmed": "Il cliente deve essere confermato per ordinare",
@@ -1085,9 +1097,10 @@
             "delete": "Cancellare",
             "cancel": "Annulla"
           },
-          "vat_default_country": "Paese predefinito per l'IVA",
+          "store_fixed_vat_rate": "Tasso IVA fisso (in percentuale)",
           "rates": {
             "title": "Aliquota IVA",
+            "help": "Le regole si applicano nel seguente ordine: il tasso proprio del cliente (metadati vat_percent), la sua esenzione (metadati vat_disabled), l'autoliquidazione di un'impresa di un altro Stato membro il cui numero IVA è confermato, il tasso al di fuori dell'Unione europea, il tasso fisso, poi il tasso del suo paese.",
             "vat_rate_by_country": "Aliquota IVA in base al paese del cliente",
             "vat_rate_fixed": "Aliquota IVA fissa",
             "vat_rate_by_company_country": "Tasso IVA del paese dell'impresa pagante (se non il paese del cliente)"
@@ -1642,10 +1655,12 @@
       "vat_number_validated": "Confermato da VIES il {_date}.",
       "vat_number_unvalidated": "Non confermato da VIES: il numero non determina il paese dell'azienda.",
       "vat_number_invalid": "Questo numero IVA intracomunitario non è riconosciuto dal servizio VIES della Commissione europea. Verificalo o lasciare il campo vuoto.",
+      "vat_number_throttled": "Troppi numeri IVA verificati. Riprovare in {_minutes} minuto(s), o lasciare il campo vuoto.",
       "tax_registration_number": "Identificativo fiscale locale",
       "company_country": "Paese dell'impresa",
       "company_country_help": "Paesi cui si applica l'IVA quando questa modalità è attivata. Informazioni automaticamente dal numero IVA confermato da VIES; selezionare un paese per imporre l'IVA, o lasciare vuoto per utilizzare il paese del numero confermato, a meno che non sia il paese dell'account.",
       "vat_applied": "IVA applicabile: {_country} ( {_rate} %)",
+      "reverse_charge": "Le tue fatture sono emesse senza IVA: la tua azienda la dichiara da sola nel proprio paese (autoliquidazione).",
       "tax_subject_status": "Situazione fiscale dell'associazione",
       "tax_subject_status_help": "Queste informazioni determinano se la transazione rientra nella fatturazione elettronica o nel reporting elettronico.",
       "tax_status_unknown": "Non lo so ancora",
@@ -1769,7 +1784,9 @@
       "credit_note": "Avendo rilasciato",
       "payment": "Collezione",
       "refund": "Rimborso"
-    }
+    },
+    "reverse_charge": "Autoliquidazione: IVA dovuto dal destinatario (articoli 44 e 196 della direttiva 2006/112/CE).",
+    "out_of_scope": "Prestazione di servizi situati al di fuori dell'Unione europea, non soggetti all'IVA dell'Unione."
   },
   "lang.fr.errors": {
     "common": {
