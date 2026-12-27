@@ -151,6 +151,7 @@
       "subheading": "Welcome to the Admin Dashboard",
       "monthly_usage": "Cumulative consumption of the month",
       "notification_error": "An error occurred in the last 24 hours on the sending of emails. Error: {_message}",
+      "stripe_webhook_secret": "Save the webhook secret of your Stripe account in the gateway settings: without it, Stripe payments are not automatically confirmed.",
       "cron_never_executed": "Task Scheduler never appears to have run. Check the cron job configuration.",
       "cron_inactive_since": "The Task Scheduler no longer responds from the {_date}. Check that the cron task runs every minute.",
       "cron_task_failed": "The scheduled task “{_task}” failed the {_date}. Error: {_message}",
@@ -496,12 +497,17 @@
     },
     "credit_notes": {
       "title": "Assets",
+      "credit_note": "Having",
+      "issued": "Emily",
+      "date": "Date of emission",
+      "refund_for_invoice": "Have on the bill {_number}",
       "issue_credit_note": "Issue a credit",
       "select_invoice": "Select an invoice",
       "no_invoices": "No invoices found for this customer",
       "choose_invoice": "Please select an invoice to issue a credit note",
       "reason": "Reason to have it",
       "amount_exceeds_remaining": "The amount of the credit cannot exceed the remaining amount of the invoice ({_remaining})",
+      "invoice_not_paid": "A have credits the customer’s balance: it can only be issued on a paid invoice.",
       "subheading": "Here is the list of all system assets",
       "fund_reason": "Have issued for a customer background addition: {_number}",
       "created_success": "The credit note has been successfully issued",
@@ -522,7 +528,7 @@
         "total": "Total including tax",
         "by_currency": "Detail by currency"
       },
-      "delete_balance_warning": "Deleting a credit does not modify the customer's balance.",
+      "delete_balance_warning": "The removal of an owning does not change the customer’s balance and the amount of the owning cannot be credited again.",
       "amount": "Amount",
       "deleted_success": "Credit note {_number} has been successfully deleted."
     },
@@ -614,12 +620,14 @@
             "draft_invoice": "Invoice drafted",
             "send_invoice": "Invoice sent",
             "paid_invoice": "Payment confirmed",
+            "payment_mismatch": "Payment received not applied, its amount or currency differs from the invoice: to check",
             "failed_invoice": "Payment failed",
             "pending_invoice": "Payment pending",
             "add_line": "Line added",
             "remove_line": "Line removed",
             "delete_invoice": "Invoice deleted",
-            "update_balance": "Balance updated"
+            "update_balance": "Balance updated",
+            "delivery_refused": "Pay Line Not Delivered: The service has ended. Reactivate it and then deliver the line, or refund the customer"
           }
         },
         "fulfillment": {
@@ -954,6 +962,10 @@
   "lang.fr.auth": {
     "failed": "These identifiers do not correspond to our records.",
     "password": "The password is incorrect",
+    "captcha": {
+      "invalid": "The anti-robot verification failed. Restart it, then return the form.",
+      "unavailable": "The anti-robot verification service does not respond at the moment. Try again in a few moments."
+    },
     "throttle": "Too many login attempts. Please try again in {_seconds} seconds.",
     "signed_in_as": "Logged in as",
     "login": {
@@ -1058,7 +1070,7 @@
       "label": "Nature of Service",
       "online": "Service on line",
       "human": "Provision provided by one person",
-      "help": "VAT of an individual abroad: that of his or her country for an online service (no outside the European Union), that of your store for a service (discovery, installation, training)."
+      "help": "VAT of an individual abroad: that of his or her country for an online service or distance training (no outside the European Union), that of your store for a service (discovery, installation, training on site)."
     },
     "admin": {
       "upgrades": {
@@ -1201,7 +1213,9 @@
         "title": "Credit",
         "balance_not_enough": "The balance is not enough to add it to the invoice.",
         "disabled": "Payment by balance is disabled.",
-        "exceeds_total": "The balance amount used exceeds the invoice total."
+        "exceeds_total": "The balance amount used exceeds the invoice total.",
+        "full_only": "This invoice is issued: the balance can only pay it in full.",
+        "currency_mismatch": "The balance can only pay one invoice in the currency of the store."
       },
       "credit_notes": "Assets",
       "credit_note_number": "Credit number",
@@ -2440,6 +2454,14 @@
       "detecteddomain": "Detected domain: {_domain}. Make sure that the domain exactly matches that of your license (including the subdomain if applicable).",
       "eula": "By viewing this page, you accept the terms of the CLIENTXCMS license available at clientxcms.com/eula."
     },
+    "setup_secret": {
+      "label": "Code of Service",
+      "help": "To view it, run “PHP clientxcms {_install} -secret” in the CLIENTXCMS folder on your server.",
+      "invalid": "This service code is incorrect.",
+      "command": "Code to be entered on the first page of the installation:",
+      "already_installed": "CLIENTXCMS is already installed: no commissioning code is required.",
+      "unreadable": "The implementation code could not be created or read: Make sure that both the web server and the user of the console can read and write in the CLIENTXCMS storage folder."
+    },
     "register": {
       "title": "Registration is",
       "btn": "Create the account",
@@ -2912,7 +2934,8 @@
           "light": "Bright",
           "dark": "Dark",
           "both": "Both"
-        }
+        },
+        "theme_default_mode": "Default theme (when both are allowed)"
       }
     }
   },
@@ -3223,7 +3246,7 @@
         "address": "IP address",
         "port": "Port",
         "type": "Server Type",
-        "credentials_required": "To change the address or host name of that server, enter the ID and password again: those saved are never sent to another destination.",
+        "credentials_required": "To change the address, host name, port, or type of that server, enter the ID and password again: those saved are never sent to another destination.",
         "show": {
           "title": "Server Sheet {_name}",
           "subheading": "Here is the information related to this server created on {_date}"
@@ -3328,7 +3351,17 @@
           "btn2": "Issue the invoice",
           "remove": "Withdraw invoice",
           "removed": "The invoice has been successfully withdrawn",
-          "fromexistinginvoice": "Add to an existing pending invoice"
+          "fromexistinginvoice": "Add to an existing pending invoice",
+          "refused": {
+            "title": "Renewal refused by the server",
+            "help": "The client paid and the expiration date was forwarded here, but the server did not apply the renewal.Restart calls the server again, without new invoice and without changing the expiration date.",
+            "reason": "Last reply the {_date}, renewal pending: {_count}. Motive: {_error}",
+            "retry": "Restart the renewal",
+            "retried": "The server applied the renewal.",
+            "failed": "The server refused renewal again: {_error}",
+            "none": "There is no renewal for this service.",
+            "in_progress": "A resumption is already underway for this service."
+          }
         },
         "configoptions": {
           "btn": "Service Options",
@@ -3353,7 +3386,8 @@
           "success": "The service was successfully delivered",
           "in_queue": "Service delivery is already in the queue",
           "reinstall": "The service will be delivered again",
-          "not_pending": "The service is not waiting for delivery"
+          "not_pending": "The service is not waiting for delivery",
+          "terminated": "{_id} service is completed: reactivate it before delivering this line, or refund the customer."
         },
         "suspend": {
           "btn": "Suspend",
@@ -3386,7 +3420,8 @@
           "reason": "Reason for cancellation",
           "success": "The service was successfully cancelled",
           "delivery": "Cancel the delivery of the service",
-          "pending": "The service is pending delivery. If you cancel, it will not be delivered."
+          "pending": "The service is pending delivery. If you cancel, it will not be delivered.",
+          "paid_invoice": "The {_number} bill remains paid: the refund of the customer or having it remains to be done."
         },
         "uncancel": {
           "success": "The service has been successfully restored"
@@ -3592,6 +3627,7 @@
       "gateway_not_found": "Payment method not found",
       "email_must_be_verified": "You must confirm your account to place an order",
       "wrong_payment": "Something went wrong with your payment",
+      "payment_awaiting_confirmation": "PayPal has received your payment and has yet to confirm it. Do not pay a second time: our team will settle this invoice as soon as it is confirmed.",
       "success": "Your order has been successfully placed.",
       "choose_payment_method": "Registered payment methods",
       "payment_method_not_found": "Payment method not found",
@@ -3618,7 +3654,8 @@
       "summary_description": "Check Your Order",
       "billing": "Invoicing",
       "recurring_payment": "Recurring payment",
-      "onetime_payment": "One-time payment"
+      "onetime_payment": "One-time payment",
+      "password_kept": "A password has already been saved. Leave the field empty to keep it."
     },
     "mustpopular": "Most Popular",
     "qty": "Quantity",

@@ -41,6 +41,7 @@
     "gateway_not_found": "Metodo di pagamento non trovato",
     "email_must_be_verified": "Devi confermare il tuo account per effettuare un ordine",
     "wrong_payment": "Si è verificato un problema con il pagamento",
+    "payment_awaiting_confirmation": "PayPal ha ricevuto il pagamento e deve ancora confermarlo. Non pagare una seconda volta: il nostro team pagherà la fattura una volta confermata.",
     "success": "Il tuo ordine è stato effettuato con successo",
     "choose_payment_method": "Metodi di pagamento registrati",
     "payment_method_not_found": "Metodo di pagamento non trovato",
@@ -67,7 +68,8 @@
     "summary_description": "Controlla il tuo ordine",
     "billing": "Fatturazione",
     "recurring_payment": "Pagamento ricorrente",
-    "onetime_payment": "Pagamento una tantum"
+    "onetime_payment": "Pagamento una tantum",
+    "password_kept": "Una password è già registrata. Lascia il campo vuoto per tenerlo."
   },
   "mustpopular": "I più popolari",
   "qty": "Quantità",

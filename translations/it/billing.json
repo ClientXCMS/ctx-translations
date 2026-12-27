@@ -3,7 +3,7 @@
     "label": "Natura del servizio",
     "online": "Servizio online",
     "human": "Prestito garantito da una persona",
-    "help": "IVA di un privato all'estero: quella del suo paese per un servizio online (nessuna al di fuori dell'Unione europea), quella del tuo negozio per una prestazione (problema, installazione, formazione)."
+    "help": "IVA di un privato all'estero: quella del suo paese per un servizio online o una formazione a distanza (nessuna al di fuori dell'Unione europea), quella del tuo negozio per una prestazione (risoluzione dei problemi, installazione, formazione sul posto)."
   },
   "admin": {
     "upgrades": {

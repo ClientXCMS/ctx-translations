@@ -276,7 +276,8 @@
         "light": "Brillante",
         "dark": "Oscuro",
         "both": "Ambedue"
-      }
+      },
+      "theme_default_mode": "Tema predefinito (quando entrambi sono consentiti)"
     }
   }
 }

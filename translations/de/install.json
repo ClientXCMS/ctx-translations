@@ -13,6 +13,14 @@
     "detecteddomain": "Domain erkannt: {_domain}. Vergewissern Sie sich, dass die Domain genau mit der Ihrer Lizenz übereinstimmt (einschließlich der Subdomain, falls zutreffend).",
     "eula": "Durch den Besuch dieser Seite stimmen Sie den Bedingungen der CLIENTXCMS-Lizenz zu, die unter clientxcms.com/eula verfügbar sind."
   },
+  "setup_secret": {
+    "label": "Code zur Inbetriebnahme",
+    "help": "Um es anzuzeigen, starten Sie \" php clientxcms {_install} -secret\" im CLIENTXCMS-Ordner auf Ihrem Server.",
+    "invalid": "Dieser Service Code ist falsch.",
+    "command": "Einführungscode auf der ersten Seite der Installation eingeben:",
+    "already_installed": "CLIENTXCMS ist bereits installiert: Kein Einsatzcode erforderlich.",
+    "unreadable": "Der Implementierungscode konnte nicht erstellt oder gelesen werden: Stellen Sie sicher, dass sowohl der Webserver als auch der Konsolenbenutzer in den CLIENTXCMS-Speicherordner lesen und schreiben können."
+  },
   "register": {
     "title": "Registrierung",
     "btn": "Erstellen des Kontos",

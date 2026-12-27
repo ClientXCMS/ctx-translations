@@ -41,6 +41,7 @@
     "gateway_not_found": "Betaalmethode niet gevonden",
     "email_must_be_verified": "U moet uw account bevestigen om een bestelling te plaatsen",
     "wrong_payment": "Er is iets misgegaan met uw betaling",
+    "payment_awaiting_confirmation": "PayPal heeft uw betaling ontvangen en moet deze nog bevestigen. Betaal niet opnieuw: ons team zal deze factuur na bevestiging afhandelen.",
     "success": "Uw bestelling is succesvol geplaatst",
     "choose_payment_method": "Opgeslagen betaalmethoden",
     "payment_method_not_found": "Betalingsmethode niet gevonden",
@@ -67,7 +68,8 @@
     "summary_description": "Controleer uw bestelling",
     "billing": "Facturering",
     "recurring_payment": "Terugkerende betaling",
-    "onetime_payment": "Eenmalige betaling"
+    "onetime_payment": "Eenmalige betaling",
+    "password_kept": "Een wachtwoord is al opgeslagen. Laat het veld leeg om het te bewaren."
   },
   "mustpopular": "Populairst",
   "qty": "Hoeveelheid",

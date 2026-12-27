@@ -151,6 +151,7 @@
       "subheading": "Bienvenido al panel de administración",
       "monthly_usage": "Consumo acumulado del mes",
       "notification_error": "Se ha producido un error en las últimas 24 horas en el envío de correos electrónicos. Error: {_message}",
+      "stripe_webhook_secret": "Guarde el secreto de webhook de su cuenta Stripe en la configuración de la pasarela: sin él, los pagos de Stripe no se confirman automáticamente.",
       "cron_never_executed": "El Programador de tareas nunca parece haberse ejecutado. Verifique la configuración del trabajo cron.",
       "cron_inactive_since": "El planificador de tareas ya no responde desde {_date}. Compruebe que la tarea cron se ejecuta cada minuto.",
       "cron_task_failed": "La tarea programada “{_task}” falló el {_date}. Error: {_message}",
@@ -496,12 +497,17 @@
     },
     "credit_notes": {
       "title": "Activos",
+      "credit_note": "tener",
+      "issued": "Emisión",
+      "date": "Fecha de emisión",
+      "refund_for_invoice": "Tener en la factura {_number}",
       "issue_credit_note": "Emitir un crédito",
       "select_invoice": "Seleccione una factura",
       "no_invoices": "No se encontraron facturas para este cliente.",
       "choose_invoice": "Seleccione una factura para emitir una nota de crédito",
       "reason": "Razón para tenerlo",
       "amount_exceeds_remaining": "El monto del crédito no puede exceder el monto restante de la factura ({_remaining})",
+      "invoice_not_paid": "Un haber acredita el saldo del cliente: sólo puede ser emitido sobre una factura pagada.",
       "subheading": "Aquí está la lista de todos los activos del sistema.",
       "fund_reason": "Tener emitido para una adición de fondo al cliente: {_number}",
       "created_success": "La nota de crédito ha sido emitida exitosamente.",
@@ -522,7 +528,7 @@
         "total": "Total incluyendo impuestos",
         "by_currency": "Detalle por moneda"
       },
-      "delete_balance_warning": "Eliminar un crédito no modifica el saldo del cliente.",
+      "delete_balance_warning": "La eliminación de una obligación no cambia el saldo del cliente y su importe no podrá ser devuelto de nuevo.",
       "amount": "Monto",
       "deleted_success": "La nota de crédito {_number} se ha eliminado correctamente."
     },
@@ -614,12 +620,14 @@
             "draft_invoice": "Factura en borrador",
             "send_invoice": "Factura enviada",
             "paid_invoice": "Pago confirmado",
+            "payment_mismatch": "Pago recibido no aplicado, su importe o su moneda es diferente de la factura: a verificar",
             "failed_invoice": "Pago fallido",
             "pending_invoice": "Pago pendiente",
             "add_line": "Línea añadida",
             "remove_line": "Línea eliminada",
             "delete_invoice": "Factura eliminada",
-            "update_balance": "Saldo actualizado"
+            "update_balance": "Saldo actualizado",
+            "delivery_refused": "Líneas pagadas no entregadas: el servicio se ha terminado. Reactivarlo y luego entregar la línea, o reembolsar al cliente"
           }
         },
         "fulfillment": {
@@ -954,6 +962,10 @@
   "lang.fr.auth": {
     "failed": "Estos identificadores no se corresponden con nuestros registros.",
     "password": "La contraseña es incorrecta",
+    "captcha": {
+      "invalid": "La verificación anti-robot no funcionó. Repetirla y, a continuación, devolver el formulario.",
+      "unavailable": "El servicio de verificación anti-robot no responde por el momento. Intente de nuevo en unos instantes."
+    },
     "throttle": "Demasiados intentos de inicio de sesión. Vuelva a intentarlo en {_seconds} segundos.",
     "signed_in_as": "Iniciado sesión como",
     "login": {
@@ -1058,7 +1070,7 @@
       "label": "naturaleza del servicio",
       "online": "Servicio en línea",
       "human": "Prestaciones aseguradas por una persona",
-      "help": "IVA de un particular en el extranjero: el de su país para un servicio en línea (ninguno fuera de la Unión Europea), el de su tienda para una prestación (resolución de problemas, instalación, formación)."
+      "help": "IVA de un particular en el extranjero: la de su país para un servicio en línea o formación a distancia (ninguna fuera de la Unión Europea), la de su tienda para una prestación (resolución de problemas, instalación, formación en el lugar)."
     },
     "admin": {
       "upgrades": {
@@ -1201,7 +1213,9 @@
         "title": "Crédito",
         "balance_not_enough": "El saldo no es suficiente para agregarlo a la factura.",
         "disabled": "Se inhabilita el pago por saldo.",
-        "exceeds_total": "El importe del saldo utilizado supera el total de la factura."
+        "exceeds_total": "El importe del saldo utilizado supera el total de la factura.",
+        "full_only": "Esta factura se emite: el saldo sólo puede ser pagado en su totalidad.",
+        "currency_mismatch": "El saldo sólo puede pagar una factura en la moneda de la tienda."
       },
       "credit_notes": "Activos",
       "credit_note_number": "Número de crédito",
@@ -2440,6 +2454,14 @@
       "detecteddomain": "Dominio detectado: {_domain}. Asegúrese de que el dominio coincida exactamente con el de su licencia (incluyendo el subdominio si procede).",
       "eula": "Al consultar esta página, usted acepta los términos de la licencia CLIENTXCMS disponible en clientxcms.com/eula."
     },
+    "setup_secret": {
+      "label": "Código de puesta en servicio",
+      "help": "Para visualizarlo, ejecute “php artisan clientxcms {_install} -secret” en la carpeta de CLIENTXCMS en su servidor.",
+      "invalid": "Este código de puesta en servicio es incorrecto.",
+      "command": "Código de instalación a introducir en la primera página de la instalación:",
+      "already_installed": "CLIENTXCMS ya está instalado: no se necesita ningún código de puesta en marcha.",
+      "unreadable": "No se pudo crear o leer el código de implementación: asegúrese de que el servidor web y el usuario de la consola puedan leer y escribir en la carpeta de almacenamiento de CLIENTXCMS."
+    },
     "register": {
       "title": "Inscripción",
       "btn": "Crear la cuenta",
@@ -2912,7 +2934,8 @@
           "light": "Brillante",
           "dark": "Oscuro",
           "both": "Ambos"
-        }
+        },
+        "theme_default_mode": "Temas por defecto (cuando ambos están permitidos)"
       }
     }
   },
@@ -3223,7 +3246,7 @@
         "address": "Dirección IP",
         "port": "Puerto",
         "type": "Tipo de servidor",
-        "credentials_required": "Para cambiar la dirección o el nombre de host de este servidor, introduzca de nuevo el identificador y la contraseña: los almacenados nunca se envían a otro destino.",
+        "credentials_required": "Para cambiar la dirección, el nombre de host, el puerto o el tipo de servidor, introduzca de nuevo el identificador y la contraseña: los almacenados nunca se envían a otro destino.",
         "show": {
           "title": "Server Sheet {_name}",
           "subheading": "Aquí está la información relacionada con este servidor creado en {_date}"
@@ -3328,7 +3351,17 @@
           "btn2": "Emitir la factura",
           "remove": "Retirar factura",
           "removed": "La factura se ha retirado con éxito",
-          "fromexistinginvoice": "Añadir a una factura pendiente existente"
+          "fromexistinginvoice": "Añadir a una factura pendiente existente",
+          "refused": {
+            "title": "Renovación rechazada por el servidor",
+            "help": "El cliente pagó y la fecha de caducidad se adelantó aquí, pero el servidor no aplicó la renovación. Reiniciar llama al servidor de nuevo, sin nueva factura y sin cambiar la fecha de caducidad.",
+            "reason": "Última respuesta el {_date}, actualizaciones en espera: {_count}. Motivo: {_error}",
+            "retry": "Reanudar la renovación",
+            "retried": "El servidor ha aplicado la renovación.",
+            "failed": "El servidor rechazó de nuevo la renovación: {_error}",
+            "none": "No hay renovaciones para reiniciar este servicio.",
+            "in_progress": "Ya está en marcha una reestructuración para este servicio."
+          }
         },
         "configoptions": {
           "btn": "Opciones del servicio",
@@ -3353,7 +3386,8 @@
           "success": "El servicio se prestó con éxito",
           "in_queue": "La entrega del servicio ya está en cola",
           "reinstall": "El servicio se volverá a prestar",
-          "not_pending": "El servicio no está a la espera de la entrega"
+          "not_pending": "El servicio no está a la espera de la entrega",
+          "terminated": "El servicio {_id} ha terminado: reactivarlo antes de entregar esta línea, o reembolsar al cliente."
         },
         "suspend": {
           "btn": "Colgar",
@@ -3386,7 +3420,8 @@
           "reason": "Motivo de la cancelación",
           "success": "El servicio se ha cancelado con éxito",
           "delivery": "Cancelar la entrega del servicio",
-          "pending": "El servicio está en espera de entrega. Si cancela, no se entregará."
+          "pending": "El servicio está en espera de entrega. Si cancela, no se entregará.",
+          "paid_invoice": "La factura {_number} sigue pagada: el reembolso del cliente o tenerlo queda por hacer."
         },
         "uncancel": {
           "success": "El servicio se ha restablecido con éxito"
@@ -3592,6 +3627,7 @@
       "gateway_not_found": "Método de pago no encontrado",
       "email_must_be_verified": "Debe confirmar su cuenta para realizar un pedido",
       "wrong_payment": "Algo salió mal con su pago",
+      "payment_awaiting_confirmation": "PayPal ha recibido su pago y aún tiene que confirmarlo. No pague una segunda vez: nuestro equipo pagará la factura una vez confirmada.",
       "success": "Su pedido ha sido realizado con éxito",
       "choose_payment_method": "Medios de pago registrados",
       "payment_method_not_found": "Método de pago no encontrado",
@@ -3618,7 +3654,8 @@
       "summary_description": "Revisa tu pedido",
       "billing": "Facturación",
       "recurring_payment": "Pago recurrente",
-      "onetime_payment": "Pago único"
+      "onetime_payment": "Pago único",
+      "password_kept": "Una contraseña ya está registrada. Deja el campo vacío para mantenerlo."
     },
     "mustpopular": "Lo más popular",
     "qty": "Cantidad",

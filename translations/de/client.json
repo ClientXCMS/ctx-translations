@@ -50,7 +50,9 @@
       "title": "Kredit",
       "balance_not_enough": "Der Saldo reicht nicht aus, um ihn zur Rechnung hinzuzufügen.",
       "disabled": "Die Zahlung per Restbetrag ist deaktiviert.",
-      "exceeds_total": "Der verwendete Restbetrag übersteigt den Rechnungsbetrag."
+      "exceeds_total": "Der verwendete Restbetrag übersteigt den Rechnungsbetrag.",
+      "full_only": "Diese Rechnung wird ausgestellt: Der Restbetrag kann nur vollständig bezahlt werden.",
+      "currency_mismatch": "Der Restbetrag kann nur eine Rechnung in der Währung des Shops bezahlen."
     },
     "credit_notes": "Vermögenswerte",
     "credit_note_number": "Kreditnummer",

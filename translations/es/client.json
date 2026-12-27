@@ -50,7 +50,9 @@
       "title": "Crédito",
       "balance_not_enough": "El saldo no es suficiente para agregarlo a la factura.",
       "disabled": "Se inhabilita el pago por saldo.",
-      "exceeds_total": "El importe del saldo utilizado supera el total de la factura."
+      "exceeds_total": "El importe del saldo utilizado supera el total de la factura.",
+      "full_only": "Esta factura se emite: el saldo sólo puede ser pagado en su totalidad.",
+      "currency_mismatch": "El saldo sólo puede pagar una factura en la moneda de la tienda."
     },
     "credit_notes": "Activos",
     "credit_note_number": "Número de crédito",

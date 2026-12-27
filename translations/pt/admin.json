@@ -88,6 +88,7 @@
     "subheading": "Bem-vindo ao Painel de Administração",
     "monthly_usage": "Consumo acumulado do mês",
     "notification_error": "Ocorreu um erro nas últimas 24 horas no envio de e-mails. Erro: {_message}",
+    "stripe_webhook_secret": "Salve o segredo do webhook da sua conta Stripe nas configurações do gateway: sem ele, os pagamentos Stripe não serão confirmados automaticamente.",
     "cron_never_executed": "O Agendador de tarefas nunca parece ter sido executado. Verifique a configuração do cron job.",
     "cron_inactive_since": "O Planejador de Tarefas deixa de responder a partir do {_date}. Verifique se a tarefa cron é executada a cada minuto.",
     "cron_task_failed": "A tarefa programada “{_task}” falhou no {_date}. Erro: {_message}",
@@ -433,12 +434,17 @@
   },
   "credit_notes": {
     "title": "Ativos",
+    "credit_note": "ter",
+    "issued": "emissões",
+    "date": "Data de emissão",
+    "refund_for_invoice": "Ter na fatura {_number}",
     "issue_credit_note": "Emitir um crédito",
     "select_invoice": "Selecione uma fatura",
     "no_invoices": "Nenhuma fatura encontrada para este cliente",
     "choose_invoice": "Selecione uma fatura para emitir uma nota de crédito",
     "reason": "Razão para tê-lo",
     "amount_exceeds_remaining": "O valor do crédito não pode exceder o valor restante da fatura ({_remaining})",
+    "invoice_not_paid": "Um ter acredita o saldo do cliente: ele só pode ser emitido em uma fatura paga.",
     "subheading": "Aqui está a lista de todos os ativos do sistema",
     "fund_reason": "Ter emitido para uma adição de fundo ao cliente: {_number}",
     "created_success": "A nota de crédito foi emitida com sucesso",
@@ -459,7 +465,7 @@
       "total": "Total incluindo impostos",
       "by_currency": "Detalhe por moeda"
     },
-    "delete_balance_warning": "A exclusão de um crédito não modifica o saldo do cliente.",
+    "delete_balance_warning": "A eliminação de um ter não altera o saldo do cliente e o seu montante não poderá ser creditado novamente.",
     "amount": "Valor",
     "deleted_success": "A nota de crédito {_number} foi excluída com sucesso."
   },
@@ -551,12 +557,14 @@
           "draft_invoice": "Fatura em rascunho",
           "send_invoice": "Fatura enviada",
           "paid_invoice": "Pagamento confirmado",
+          "payment_mismatch": "Pagamento recebido não aplicado, o seu montante ou a sua moeda difere da fatura: verificar",
           "failed_invoice": "Pagamento falhado",
           "pending_invoice": "Pagamento pendente",
           "add_line": "Linha adicionada",
           "remove_line": "Linha removida",
           "delete_invoice": "Fatura eliminada",
-          "update_balance": "Saldo atualizado"
+          "update_balance": "Saldo atualizado",
+          "delivery_refused": "Linha paga não entregue: o serviço terminou. Reative-o e, em seguida, entregue a linha, ou reembolse o cliente"
         }
       },
       "fulfillment": {

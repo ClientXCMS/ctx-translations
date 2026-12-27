@@ -50,7 +50,9 @@
       "title": "Krediet",
       "balance_not_enough": "Het saldo is niet voldoende om het aan de factuur toe te voegen.",
       "disabled": "Betaling per saldo is uitgeschakeld.",
-      "exceeds_total": "Het gebruikte saldo overschrijdt het factuurtotaal."
+      "exceeds_total": "Het gebruikte saldo overschrijdt het factuurtotaal.",
+      "full_only": "Deze factuur wordt uitgegeven: het saldo kan het alleen in zijn geheel betalen.",
+      "currency_mismatch": "Het saldo kan slechts één factuur in de valuta van de winkel betalen."
     },
     "credit_notes": "Activa",
     "credit_note_number": "Kredietnummer",

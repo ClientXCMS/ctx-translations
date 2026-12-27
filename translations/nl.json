@@ -151,6 +151,7 @@
       "subheading": "Welkom op het beheerdersdashboard",
       "monthly_usage": "Cumulatief verbruik van de maand",
       "notification_error": "In de afgelopen 24 uur is er een fout opgetreden bij het verzenden van e-mails. Fout: {_message}",
+      "stripe_webhook_secret": "Bewaar het webhook-geheim van je Stripe-account in de gateway-instellingen: zonder hem worden Stripe-betalingen niet automatisch bevestigd.",
       "cron_never_executed": "Taakplanner lijkt nooit te zijn uitgevoerd. Controleer de cronjob-configuratie.",
       "cron_inactive_since": "De taakplanner reageert niet meer vanaf {_date}. Controleer of de taak cron elke minuut wordt uitgevoerd.",
       "cron_task_failed": "De geplande taak “{_task}” mislukt de {_date}. Fout: {_message}",
@@ -496,12 +497,17 @@
     },
     "credit_notes": {
       "title": "Activa",
+      "credit_note": "hebben",
+      "issued": "uitgegeven",
+      "date": "Datum van uitzending",
+      "refund_for_invoice": "Heb op de factuur {_number}",
       "issue_credit_note": "Geef een krediet uit",
       "select_invoice": "Selecteer een factuur",
       "no_invoices": "Geen facturen gevonden voor deze klant",
       "choose_invoice": "Selecteer een factuur om een ​​creditnota uit te geven",
       "reason": "Reden om het te hebben",
       "amount_exceeds_remaining": "Het bedrag van het tegoed kan niet hoger zijn dan het resterende bedrag van de factuur ({_remaining})",
+      "invoice_not_paid": "Het saldo van de klant kan alleen worden uitgegeven op een betaalde factuur.",
       "subheading": "Hier is de lijst met alle systeemactiva",
       "fund_reason": "Uitgegeven voor een achtergrondtoevoeging aan de klant: {_number}",
       "created_success": "De creditnota is succesvol uitgegeven",
@@ -522,7 +528,7 @@
         "total": "Totaal inclusief belasting",
         "by_currency": "Detail per valuta"
       },
-      "delete_balance_warning": "Het verwijderen van een tegoed heeft geen invloed op het saldo van de klant.",
+      "delete_balance_warning": "Het verwijderen van een hebben verandert niet het saldo van de klant en het bedrag kan niet opnieuw worden gecrediteerd.",
       "amount": "Bedrag",
       "deleted_success": "Creditnota {_number} is succesvol verwijderd."
     },
@@ -614,12 +620,14 @@
             "draft_invoice": "Factuur in concept",
             "send_invoice": "Factuur verzonden",
             "paid_invoice": "Betaling bevestigd",
+            "payment_mismatch": "Niet toegepaste ontvangen betaling, het bedrag of de valuta verschilt van de factuur: te controleren",
             "failed_invoice": "Betaling mislukt",
             "pending_invoice": "Betaling in behandeling",
             "add_line": "Regel toegevoegd",
             "remove_line": "Regel verwijderd",
             "delete_invoice": "Factuur verwijderd",
-            "update_balance": "Saldo bijgewerkt"
+            "update_balance": "Saldo bijgewerkt",
+            "delivery_refused": "Niet geleverde betaalde lijn: de service is beëindigd. activeer de lijn opnieuw en lever de lijn of betaal de klant terug"
           }
         },
         "fulfillment": {
@@ -954,6 +962,10 @@
   "lang.fr.auth": {
     "failed": "Deze identificatiegegevens komen niet overeen met onze gegevens.",
     "password": "Het wachtwoord is onjuist",
+    "captcha": {
+      "invalid": "De anti-robot-verificatie is mislukt. Start het opnieuw en stuur het formulier terug.",
+      "unavailable": "De anti-robot verificatiedienst reageert momenteel niet. Probeer het over een paar seconden opnieuw."
+    },
     "throttle": "Te veel inlogpogingen. Probeer het over {_seconds} seconden opnieuw.",
     "signed_in_as": "Ingelogd als",
     "login": {
@@ -1058,7 +1070,7 @@
       "label": "De aard van de service",
       "online": "Service online",
       "human": "Verzekerd door een persoon",
-      "help": "BTW van een particulier in het buitenland: die van zijn land voor een online dienst (geen buiten de Europese Unie), die van uw winkel voor een dienst (problemen oplossen, installeren, opleidingen)."
+      "help": "BTW van een particulier in het buitenland: die van zijn land voor een onlinedienst of een opleiding op afstand (geen buiten de Europese Unie), die van uw winkel voor een prestatie (problemen oplossen, installeren, training ter plaatse)."
     },
     "admin": {
       "upgrades": {
@@ -1201,7 +1213,9 @@
         "title": "Krediet",
         "balance_not_enough": "Het saldo is niet voldoende om het aan de factuur toe te voegen.",
         "disabled": "Betaling per saldo is uitgeschakeld.",
-        "exceeds_total": "Het gebruikte saldo overschrijdt het factuurtotaal."
+        "exceeds_total": "Het gebruikte saldo overschrijdt het factuurtotaal.",
+        "full_only": "Deze factuur wordt uitgegeven: het saldo kan het alleen in zijn geheel betalen.",
+        "currency_mismatch": "Het saldo kan slechts één factuur in de valuta van de winkel betalen."
       },
       "credit_notes": "Activa",
       "credit_note_number": "Kredietnummer",
@@ -2440,6 +2454,14 @@
       "detecteddomain": "Gedetecteerd domein: {_domain}. Zorg ervoor dat het domein precies overeenkomt met het domein van uw licentie (inclusief het subdomein indien van toepassing).",
       "eula": "Door deze pagina te raadplegen, gaat u akkoord met de voorwaarden van de CLIENTXCMS-licentie die beschikbaar zijn op clientxcms.com/eula."
     },
+    "setup_secret": {
+      "label": "Code voor indienststelling",
+      "help": "Om het te bekijken, start u de “ClientXcms {_install} -secret” in de CLIENTXCMS-map op uw server.",
+      "invalid": "Deze code is onjuist.",
+      "command": "De installatiecode moet op de eerste pagina van de installatie worden ingevoerd:",
+      "already_installed": "CLIENTXCMS is al geïnstalleerd: er is geen installatiecode nodig.",
+      "unreadable": "De implementatiecode kon niet worden gemaakt of gelezen: zorg ervoor dat zowel de webserver als de console-gebruiker kunnen lezen en schrijven in de CLIENTXCMS-opslagmap."
+    },
     "register": {
       "title": "inschrijving",
       "btn": "Het account maken",
@@ -2912,7 +2934,8 @@
           "light": "Duidelijk",
           "dark": "Donker",
           "both": "Beide"
-        }
+        },
+        "theme_default_mode": "Standaard thema (wanneer beide zijn toegestaan)"
       }
     }
   },
@@ -3223,7 +3246,7 @@
         "address": "IP-adres",
         "port": "Poort",
         "type": "Server Type",
-        "credentials_required": "Als u het adres of de hostnaam van deze server wilt wijzigen, voert u de ID en het wachtwoord opnieuw in: de opgeslagen gegevens worden nooit naar een andere bestemming gestuurd.",
+        "credentials_required": "Als u het adres, de hostnaam, de poort of het type van deze server wilt wijzigen, voert u de ID en het wachtwoord opnieuw in: de opgeslagen gegevens worden nooit naar een andere bestemming verzonden.",
         "show": {
           "title": "Server Blad {_name}",
           "subheading": "Hier is de informatie met betrekking tot deze server gemaakt op {_date}"
@@ -3328,7 +3351,17 @@
           "btn2": "De factuur uitreiken",
           "remove": "Factuur intrekken",
           "removed": "De factuur is succesvol ingetrokken",
-          "fromexistinginvoice": "Toevoegen aan een bestaande openstaande factuur"
+          "fromexistinginvoice": "Toevoegen aan een bestaande openstaande factuur",
+          "refused": {
+            "title": "Vernieuwing door de server geweigerd",
+            "help": "De klant heeft betaald en de vervaldatum is hier voorgelegd, maar de server heeft de verlenging niet toegepast. Opnieuw opstarten roept de server op, zonder nieuwe factuur en zonder de vervaldatum te wijzigen.",
+            "reason": "Laatste reactie op {_date}, vernieuwingen in afwachting : {_count}. Motief : {_error}",
+            "retry": "De vernieuwing hervatten",
+            "retried": "De serveerster heeft de vernieuwing toegepast.",
+            "failed": "De server weigerde de verlenging opnieuw: {_error}",
+            "none": "Er is geen vernieuwing voor deze service.",
+            "in_progress": "Er is al een herstel in gang voor deze dienst."
+          }
         },
         "configoptions": {
           "btn": "Service opties",
@@ -3353,7 +3386,8 @@
           "success": "De service is succesvol opgeleverd",
           "in_queue": "De levering van de service staat al in de wachtrij",
           "reinstall": "De service wordt opnieuw geleverd",
-          "not_pending": "De service wacht niet op levering"
+          "not_pending": "De service wacht niet op levering",
+          "terminated": "{_id}-service is voltooid: activeer het opnieuw voordat u deze lijn levert, of betaal de klant terug."
         },
         "suspend": {
           "btn": "Hangen",
@@ -3386,7 +3420,8 @@
           "reason": "Reden van annulering",
           "success": "De dienst is succesvol geannuleerd",
           "delivery": "Annuleer de levering van de service",
-          "pending": "De service is in afwachting van levering. Als u annuleert, wordt het niet geleverd."
+          "pending": "De service is in afwachting van levering. Als u annuleert, wordt het niet geleverd.",
+          "paid_invoice": "De factuur {_number} blijft betaald: de terugbetaling van de klant of het hebben ervan is nog te doen."
         },
         "uncancel": {
           "success": "De service is met succes hersteld"
@@ -3592,6 +3627,7 @@
       "gateway_not_found": "Betaalmethode niet gevonden",
       "email_must_be_verified": "U moet uw account bevestigen om een bestelling te plaatsen",
       "wrong_payment": "Er is iets misgegaan met uw betaling",
+      "payment_awaiting_confirmation": "PayPal heeft uw betaling ontvangen en moet deze nog bevestigen. Betaal niet opnieuw: ons team zal deze factuur na bevestiging afhandelen.",
       "success": "Uw bestelling is succesvol geplaatst",
       "choose_payment_method": "Opgeslagen betaalmethoden",
       "payment_method_not_found": "Betalingsmethode niet gevonden",
@@ -3618,7 +3654,8 @@
       "summary_description": "Controleer uw bestelling",
       "billing": "Facturering",
       "recurring_payment": "Terugkerende betaling",
-      "onetime_payment": "Eenmalige betaling"
+      "onetime_payment": "Eenmalige betaling",
+      "password_kept": "Een wachtwoord is al opgeslagen. Laat het veld leeg om het te bewaren."
     },
     "mustpopular": "Populairst",
     "qty": "Hoeveelheid",

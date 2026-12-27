@@ -50,7 +50,9 @@
       "title": "Credit",
       "balance_not_enough": "The balance is not enough to add it to the invoice.",
       "disabled": "Payment by balance is disabled.",
-      "exceeds_total": "The balance amount used exceeds the invoice total."
+      "exceeds_total": "The balance amount used exceeds the invoice total.",
+      "full_only": "This invoice is issued: the balance can only pay it in full.",
+      "currency_mismatch": "The balance can only pay one invoice in the currency of the store."
     },
     "credit_notes": "Assets",
     "credit_note_number": "Credit number",
