@@ -148,5 +148,6 @@
     "refund": "Reembolso"
   },
   "currency_outside_report": "Factura en {_currency}, fuera del e-reporting establecido en {_report}. Declara con tu contable.",
-  "reverse_charge": "Autoliquidación: IVA debido por el adquirente (artículos 44 y 196 de la Directiva 2006/112/CE)."
+  "reverse_charge": "Autoliquidación: IVA debido por el adquirente (artículos 44 y 196 de la Directiva 2006/112/CE).",
+  "out_of_scope": "Prestación de servicios situados fuera de la Unión Europea, no sujetos al IVA de la Unión."
 }

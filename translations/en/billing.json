@@ -16,8 +16,8 @@
         "rate": "The rate (in percent)",
         "from": "Date of effect",
         "source": "Source of",
-        "unlisted": "Percentage of other countries (in %)",
-        "unlisted_help": "Applicable to customers from a country not on the list of rates, for example outside the European Union. Enter 0 to not charge VAT to these customers.",
+        "unlisted": "Out of the European Union (in %)",
+        "unlisted_help": "For customers outside the European Union, including the UK and Switzerland. Leave empty to avoid charging them VAT: your company's higher VAT number must then be that of a Member State.",
         "in_force": "Current rates by country",
         "corrections": "Correct or add a rate",
         "corrections_help": "For the same country, the rate with the most recent effective date applies, from the date indicated. Empty a line to remove it. Register to get new lines. The bills already created retain their rate.",
@@ -46,7 +46,7 @@
         "store_fixed_vat_rate": "Fixed rate of VAT (in %)",
         "rates": {
           "title": "VAT rate",
-          "help": "The rules apply in this order: the customer’s own rate (metadata vat_percent), his exemption (metadata vat_disabled), the fixed rate, then the rate of his country.",
+          "help": "The rules apply in this order: the customer’s own rate (metadata vat_percent), his exemption (metadata vat_disabled), the self-transaction of a company from another Member State whose VAT number is confirmed, the non-EU rate, the fixed rate, then the country’s rate.",
           "vat_rate_by_country": "VAT rate by customer's country",
           "vat_rate_fixed": "Fixed VAT rate",
           "vat_rate_by_company_country": "VAT rate of the country of the paying company (unless the country of the customer)"

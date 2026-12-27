@@ -148,5 +148,6 @@
     "refund": "Refund"
   },
   "currency_outside_report": "Invoice in {_currency}, excluding the e-reporting established in {_report}.",
-  "reverse_charge": "Autoliquidation: VAT due by the buyer (Articles 44 and 196 of Directive 2006/112/EC)."
+  "reverse_charge": "Autoliquidation: VAT due by the buyer (Articles 44 and 196 of Directive 2006/112/EC).",
+  "out_of_scope": "Provision of services located outside the European Union, not subject to EU VAT."
 }

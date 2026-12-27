@@ -1186,8 +1186,8 @@
           "rate": "Die Rate (in Prozent)",
           "from": "Datum der Wirkung",
           "source": "Quelle",
-          "unlisted": "Anzahl der anderen Länder (in %)",
-          "unlisted_help": "Gilt für Kunden aus Ländern, die nicht auf der Tarifliste stehen, z. B. außerhalb der Europäischen Union. Geben Sie 0 ein, um diesen Kunden keine Mehrwertsteuer zu erheben.",
+          "unlisted": "Anteil außerhalb der Europäischen Union (in %)",
+          "unlisted_help": "Für Kunden außerhalb der Europäischen Union, einschließlich des Vereinigten Königreichs und der Schweiz. Bleiben Sie leer, um keine Mehrwertsteuer zu erheben: Die höhere Mehrwertsteuer-Nummer Ihres Unternehmens muss dann die eines Mitgliedstaats sein.",
           "in_force": "Aktuelle Rate nach Land",
           "corrections": "Korrigieren oder Hinzufügen einer Rate",
           "corrections_help": "Für das gleiche Land gilt der zuletzt gültige Zinssatz ab dem angegebenen Tag. Leere eine Zeile, um sie zu entfernen. Registriere, um neue Zeilen zu erhalten. Bereits erstellte Rechnungen behalten ihren Zinssatz.",
@@ -1216,7 +1216,7 @@
           "store_fixed_vat_rate": "Fixierter Mehrwertsteuersatz (in %)",
           "rates": {
             "title": "Mehrwertsteuersatz",
-            "help": "Die Regeln gelten in dieser Reihenfolge: der eigene Zinssatz des Kunden (Metadaten vat_percent), seine Befreiung (Metadaten vat_disabled), der feste Zinssatz und dann der Zinssatz seines Landes.",
+            "help": "Die Regeln gelten in der folgenden Reihenfolge: der Eigenzinssatz des Kunden (Metadaten vat_percent), seine Steuerbefreiung (Metadaten vat_disabled), die Selbstabrechnung eines Unternehmens aus einem anderen Mitgliedstaat, dessen MwSt-Nummer bestätigt wurde, der außerhalb der Europäischen Union ermittelte Zinssatz, der festen Zinssatz und dann der Zinssatz seines Landes.",
             "vat_rate_by_country": "Mehrwertsteuersatz nach Land des Kunden",
             "vat_rate_fixed": "Fester Mehrwertsteuersatz",
             "vat_rate_by_company_country": "Mehrwertsteuersatz des Landes des bezahlenden Unternehmens (außer dem Land des Kunden)"
@@ -1922,7 +1922,8 @@
       "refund": "Erstattung"
     },
     "currency_outside_report": "Rechnung in {_currency}, ausgenommen die E-Berichterstattung in {_report}.",
-    "reverse_charge": "Autoliquidation: Mehrwertsteuer, die vom Empfänger fällig ist (Artikel 44 und 196 der Richtlinie 2006/112/EG)."
+    "reverse_charge": "Autoliquidation: Mehrwertsteuer, die vom Empfänger fällig ist (Artikel 44 und 196 der Richtlinie 2006/112/EG).",
+    "out_of_scope": "Dienstleistungen, die sich außerhalb der Europäischen Union befinden und der Mehrwertsteuer der EU nicht unterliegen."
   },
   "lang.fr.errors": {
     "common": {

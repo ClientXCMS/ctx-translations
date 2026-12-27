@@ -16,8 +16,8 @@
         "rate": "Taxa (em porcentagem)",
         "from": "Data de efeito",
         "source": "Fonte",
-        "unlisted": "Taxa de outros países (em %)",
-        "unlisted_help": "Aplica-se aos clientes de um país que não está na lista de taxas, por exemplo, fora da União Europeia. Digite 0 para não cobrar IVA a esses clientes.",
+        "unlisted": "Taxa fora da União Europeia (em %)",
+        "unlisted_help": "Para clientes fora da União Europeia, incluindo Reino Unido e Suíça. Deixe vazio para não cobrar IVA: o número de IVA da sua empresa, mais alto, deve ser o de um Estado-Membro.",
         "in_force": "Taxas em vigor hoje, por país",
         "corrections": "Corrigir ou adicionar uma taxa",
         "corrections_help": "Para um mesmo país, a taxa cuja data de entrada em vigor é a mais recente é aplicada, a partir do dia indicado. Esvazie uma linha para retirá-la. Salve para obter novas linhas. As faturas já criadas mantêm a sua taxa.",
@@ -46,7 +46,7 @@
         "store_fixed_vat_rate": "Taxa de IVA fixa (em %)",
         "rates": {
           "title": "Taxa de IVA",
-          "help": "As regras aplicam-se na seguinte ordem: a taxa de juros do cliente (metadados vat_percent), a sua isenção (metadados vat_disabled), a taxa fixa e, em seguida, a taxa do seu país.",
+          "help": "As regras aplicam-se na seguinte ordem: a taxa do cliente (metadados vat_percent), a sua isenção (metadados vat_disabled), a autoliquidação de uma empresa de outro Estado-Membro cujo número de IVA é confirmado, a taxa fora da União Europeia, a taxa fixa e, em seguida, a taxa do seu país.",
           "vat_rate_by_country": "Taxa de IVA por país do cliente",
           "vat_rate_fixed": "Taxa fixa de IVA",
           "vat_rate_by_company_country": "Taxa de IVA do país da empresa pagadora (exceto o país do cliente)"

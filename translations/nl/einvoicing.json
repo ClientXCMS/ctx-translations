@@ -148,5 +148,6 @@
     "refund": "Terugbetaling"
   },
   "currency_outside_report": "Factuur in {_currency}, uitgezonderd de e-rapportage die is vastgesteld in {_report}.",
-  "reverse_charge": "Autoliquidatie: btw verschuldigd door de afnemer (artikelen 44 en 196 van Richtlijn 2006/112/EG)."
+  "reverse_charge": "Autoliquidatie: btw verschuldigd door de afnemer (artikelen 44 en 196 van Richtlijn 2006/112/EG).",
+  "out_of_scope": "Dienstverlening buiten de Europese Unie, niet onderworpen aan btw van de Unie."
 }

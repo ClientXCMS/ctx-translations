@@ -1186,8 +1186,8 @@
           "rate": "Het percentage (in %)",
           "from": "Datum van effect",
           "source": "bron",
-          "unlisted": "Percentage van andere landen (in %)",
-          "unlisted_help": "Het geldt voor klanten uit een land dat niet op de tarieflijst staat, bijvoorbeeld buiten de Europese Unie. Voer 0 in om deze klanten geen btw in rekening te brengen.",
+          "unlisted": "Percentage buiten de Europese Unie (in %)",
+          "unlisted_help": "Voor klanten buiten de Europese Unie, met inbegrip van het Verenigd Koninkrijk en Zwitserland. Laat leeg om geen btw in rekening te brengen: het hogere btw-nummer van uw bedrijf moet dan het btw-nummer van een lidstaat zijn.",
           "in_force": "Huidige tarieven per land",
           "corrections": "Een tarief corrigeren of toevoegen",
           "corrections_help": "Voor hetzelfde land is het tarief met de meest recente inwerkingtreding van toepassing vanaf de aangegeven dag. Leeg een lijn om deze te verwijderen. Registreer om nieuwe lijn te krijgen. Al gecreëerde facturen behouden hun tarief.",
@@ -1216,7 +1216,7 @@
           "store_fixed_vat_rate": "Vaste btw tarief (in %)",
           "rates": {
             "title": "Btw-tarief",
-            "help": "De regels zijn van toepassing in deze volgorde: het eigen tarief van de klant (metadata vat_percent), zijn vrijstelling (metadata vat_disabled), het vaste tarief en vervolgens het tarief van zijn land.",
+            "help": "De regels zijn van toepassing in de volgende volgorde: het eigen tarief van de klant (metadata vat_percent), zijn vrijstelling (metadata vat_disabled), de zelfvergoeding van een bedrijf uit een andere lidstaat waarvan het btw-nummer is bevestigd, het tarief buiten de Europese Unie, het vaste tarief en vervolgens het tarief van zijn land.",
             "vat_rate_by_country": "Btw-tarief per land van de klant",
             "vat_rate_fixed": "Vast btw-tarief",
             "vat_rate_by_company_country": "BTW-tarief van het land van de onderneming die betaalt (anders dan het land van de klant)"
@@ -1922,7 +1922,8 @@
       "refund": "Terugbetaling"
     },
     "currency_outside_report": "Factuur in {_currency}, uitgezonderd de e-rapportage die is vastgesteld in {_report}.",
-    "reverse_charge": "Autoliquidatie: btw verschuldigd door de afnemer (artikelen 44 en 196 van Richtlijn 2006/112/EG)."
+    "reverse_charge": "Autoliquidatie: btw verschuldigd door de afnemer (artikelen 44 en 196 van Richtlijn 2006/112/EG).",
+    "out_of_scope": "Dienstverlening buiten de Europese Unie, niet onderworpen aan btw van de Unie."
   },
   "lang.fr.errors": {
     "common": {

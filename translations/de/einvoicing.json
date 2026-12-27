@@ -148,5 +148,6 @@
     "refund": "Erstattung"
   },
   "currency_outside_report": "Rechnung in {_currency}, ausgenommen die E-Berichterstattung in {_report}.",
-  "reverse_charge": "Autoliquidation: Mehrwertsteuer, die vom Empfänger fällig ist (Artikel 44 und 196 der Richtlinie 2006/112/EG)."
+  "reverse_charge": "Autoliquidation: Mehrwertsteuer, die vom Empfänger fällig ist (Artikel 44 und 196 der Richtlinie 2006/112/EG).",
+  "out_of_scope": "Dienstleistungen, die sich außerhalb der Europäischen Union befinden und der Mehrwertsteuer der EU nicht unterliegen."
 }
