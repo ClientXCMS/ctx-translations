@@ -279,7 +279,8 @@
         "light": "Brilhante",
         "dark": "Escuro",
         "both": "Ambos"
-      }
+      },
+      "theme_default_mode": "Tópico padrão (quando ambos são permitidos)"
     }
   }
 }

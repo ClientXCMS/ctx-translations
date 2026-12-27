@@ -1173,7 +1173,7 @@
       "label": "Natureza do Serviço",
       "online": "Serviço on-line",
       "human": "Prestação assegurada por uma pessoa",
-      "help": "IVA de um particular no estrangeiro: o do seu país para um serviço on-line (nenhum fora da União Europeia), o da sua loja para uma prestação (resolução de problemas, instalação, treinamento)."
+      "help": "IVA de um particular no estrangeiro: o do seu país para um serviço on-line ou formação à distância (nenhum fora da União Europeia), o da sua loja para uma prestação (resolução de problemas, instalação, formação no local)."
     },
     "admin": {
       "upgrades": {
@@ -3072,7 +3072,8 @@
           "light": "Brilhante",
           "dark": "Escuro",
           "both": "Ambos"
-        }
+        },
+        "theme_default_mode": "Tópico padrão (quando ambos são permitidos)"
       }
     }
   },

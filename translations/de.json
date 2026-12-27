@@ -1173,7 +1173,7 @@
       "label": "Natur des Dienstes",
       "online": "Service online",
       "human": "Leistung von einer Person gewährt",
-      "help": "Mehrwertsteuer eines Einzelnen im Ausland: die des Landes für einen Online-Dienst (keine außerhalb der Europäischen Union), die Ihres Shops für eine Leistung (Lösung, Installation, Ausbildung)."
+      "help": "Mehrwertsteuer eines Einzelpersonen im Ausland: die des Landes für einen Online-Dienst oder eine Fernunterricht (keine außerhalb der Europäischen Union), die Ihres Shops für eine Leistung (Lösung, Installation, Schulungen vor Ort)."
     },
     "admin": {
       "upgrades": {
@@ -3072,7 +3072,8 @@
           "light": "Hell",
           "dark": "Dunkel",
           "both": "Beide"
-        }
+        },
+        "theme_default_mode": "Standard-Theme (wenn beides erlaubt ist)"
       }
     }
   },

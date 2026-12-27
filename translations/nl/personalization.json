@@ -279,7 +279,8 @@
         "light": "Duidelijk",
         "dark": "Donker",
         "both": "Beide"
-      }
+      },
+      "theme_default_mode": "Standaard thema (wanneer beide zijn toegestaan)"
     }
   }
 }

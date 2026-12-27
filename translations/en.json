@@ -1173,7 +1173,7 @@
       "label": "Nature of Service",
       "online": "Service on line",
       "human": "Provision provided by one person",
-      "help": "VAT of an individual abroad: that of his or her country for an online service (no outside the European Union), that of your store for a service (discovery, installation, training)."
+      "help": "VAT of an individual abroad: that of his or her country for an online service or distance training (no outside the European Union), that of your store for a service (discovery, installation, training on site)."
     },
     "admin": {
       "upgrades": {
@@ -3071,7 +3071,8 @@
           "light": "Bright",
           "dark": "Dark",
           "both": "Both"
-        }
+        },
+        "theme_default_mode": "Default theme (when both are allowed)"
       }
     }
   },

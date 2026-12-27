@@ -1173,7 +1173,7 @@
       "label": "De aard van de service",
       "online": "Service online",
       "human": "Verzekerd door een persoon",
-      "help": "BTW van een particulier in het buitenland: die van zijn land voor een online dienst (geen buiten de Europese Unie), die van uw winkel voor een dienst (problemen oplossen, installeren, opleidingen)."
+      "help": "BTW van een particulier in het buitenland: die van zijn land voor een onlinedienst of een opleiding op afstand (geen buiten de Europese Unie), die van uw winkel voor een prestatie (problemen oplossen, installeren, training ter plaatse)."
     },
     "admin": {
       "upgrades": {
@@ -3072,7 +3072,8 @@
           "light": "Duidelijk",
           "dark": "Donker",
           "both": "Beide"
-        }
+        },
+        "theme_default_mode": "Standaard thema (wanneer beide zijn toegestaan)"
       }
     }
   },

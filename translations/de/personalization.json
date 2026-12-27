@@ -279,7 +279,8 @@
         "light": "Hell",
         "dark": "Dunkel",
         "both": "Beide"
-      }
+      },
+      "theme_default_mode": "Standard-Theme (wenn beides erlaubt ist)"
     }
   }
 }
