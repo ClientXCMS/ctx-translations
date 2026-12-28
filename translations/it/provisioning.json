@@ -413,8 +413,10 @@
         "fromexistinginvoice": "Aggiungere a una fattura in sospeso esistente",
         "refused": {
           "title": "Rinnovo rifiutato dal server",
+          "help": "Il client ha pagato e la data di scadenza è stata spostata in avanti, ma il server non ha applicato il rinnovo. Relaunch richiama nuovamente il server, senza una nuova fattura e senza modificare la data di scadenza.",
           "reason": "Ultima risposta a {_date}, aggiornamenti in attesa: {_count}. Motivo: {_error}",
           "retry": "Rilanciare il rinnovo",
+          "retried": "Il server ha applicato il rinnovo.",
           "failed": "Il server ha rifiutato di nuovo il rinnovo: {_error}",
           "none": "Nessun rinnovo da riavviare per questo servizio.",
           "in_progress": "Un rilancio è già in corso per questo servizio."
