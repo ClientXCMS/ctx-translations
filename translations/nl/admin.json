@@ -96,6 +96,8 @@
     "queue_jobs_blocked": "{_count} taak(s) wachten langer dan 15 minuten op hun uitvoering.",
     "queue_jobs_reserved": "{_count} taak(s) zijn gereserveerd door een worker te lang.",
     "queue_jobs_failed": "{_count} taak(s) in de wachtrij mislukt.",
+    "renewals_refused": "Betaalde, maar door de server geweigerde verlengingen: {_count} betreffende service(s).",
+    "renewals_refused_link": "Zie de diensten bij vernieuwing geweigerd",
     "tooltips": {
       "users": {
         "label": "Gebruikers",

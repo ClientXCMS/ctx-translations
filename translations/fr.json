@@ -159,6 +159,8 @@
       "queue_jobs_blocked": "{_count} tâche(s) attendent leur exécution depuis plus de 15 minutes.",
       "queue_jobs_reserved": "{_count} tâche(s) sont réservées par un worker depuis trop longtemps.",
       "queue_jobs_failed": "{_count} tâche(s) de la file d’attente ont échoué.",
+      "renewals_refused": "Renouvellements payés mais refusés par le serveur : {_count} service(s) concerné(s). Ouvrez chaque service, lisez le motif, puis relancez le renouvellement.",
+      "renewals_refused_link": "Voir les services au renouvellement refusé",
       "tooltips": {
         "users": {
           "label": "Utilisateurs",
@@ -3355,8 +3357,10 @@
           "remove": "Retirer la facture",
           "removed": "La facture a été retirée avec succès",
           "fromexistinginvoice": "Ajouter sur une facture existante en attente",
+          "included_in_pack": "Ce service est compris dans un pack. Renouvelez le pack : ses services suivent sa date de fin.",
           "refused": {
             "title": "Renouvellement refusé par le serveur",
+            "filter": "Renouvellement refusé",
             "help": "Le client a payé et la date d'expiration a avancé ici, mais le serveur n'a pas appliqué le renouvellement. Relancer appelle de nouveau le serveur, sans nouvelle facture et sans modifier la date d'expiration.",
             "reason": "Dernière réponse le {_date}, renouvellements en attente : {_count}. Motif : {_error}",
             "retry": "Relancer le renouvellement",

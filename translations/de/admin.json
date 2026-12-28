@@ -96,6 +96,8 @@
     "queue_jobs_blocked": "{_count} Aufgabe(s) warten auf ihre Ausführung seit mehr als 15 Minuten.",
     "queue_jobs_reserved": "{_count} Aufgabe(s) werden von einem Worker für zu lange reserviert.",
     "queue_jobs_failed": "{_count} Aufgabe(s) in der Warteschlange gescheitert.",
+    "renewals_refused": "Bezahlte, aber vom Server abgelehnte Verlängerungen: {_count} betroffene Dienst(en). Öffnen Sie jeden Dienst, lesen Sie das Motiv und starten Sie die Verlängerung erneut.",
+    "renewals_refused_link": "Sehen Sie die Dienstleistungen zur Verlängerung abgelehnt",
     "tooltips": {
       "users": {
         "label": "Benutzer",

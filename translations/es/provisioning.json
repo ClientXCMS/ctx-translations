@@ -411,8 +411,10 @@
         "remove": "Retirar factura",
         "removed": "La factura se ha retirado con éxito",
         "fromexistinginvoice": "Añadir a una factura pendiente existente",
+        "included_in_pack": "Este servicio está incluido en un paquete. Renovar el paquete: sus servicios siguen su fecha de finalización.",
         "refused": {
           "title": "Renovación rechazada por el servidor",
+          "filter": "Renovación rechazada",
           "help": "El cliente pagó y la fecha de caducidad se adelantó aquí, pero el servidor no aplicó la renovación. Reiniciar llama al servidor de nuevo, sin nueva factura y sin cambiar la fecha de caducidad.",
           "reason": "Última respuesta el {_date}, actualizaciones en espera: {_count}. Motivo: {_error}",
           "retry": "Reanudar la renovación",

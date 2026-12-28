@@ -411,8 +411,10 @@
         "remove": "Factuur intrekken",
         "removed": "De factuur is succesvol ingetrokken",
         "fromexistinginvoice": "Toevoegen aan een bestaande openstaande factuur",
+        "included_in_pack": "Vernieuw het pakket: de diensten volgen de einddatum.",
         "refused": {
           "title": "Vernieuwing door de server geweigerd",
+          "filter": "Vernieuwing geweigerd",
           "help": "De klant heeft betaald en de vervaldatum is hier voorgelegd, maar de server heeft de verlenging niet toegepast. Opnieuw opstarten roept de server op, zonder nieuwe factuur en zonder de vervaldatum te wijzigen.",
           "reason": "Laatste reactie op {_date}, vernieuwingen in afwachting : {_count}. Motief : {_error}",
           "retry": "De vernieuwing hervatten",

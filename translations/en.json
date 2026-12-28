@@ -159,6 +159,8 @@
       "queue_jobs_blocked": "{_count} task(s) have been waiting to be completed for more than 15 minutes.",
       "queue_jobs_reserved": "{_count} task(s) have been reserved by a worker for too long.",
       "queue_jobs_failed": "{_count} task(s) in the queue failed.",
+      "renewals_refused": "Refunds paid but rejected by the server: {_count} service(s) concerned. Open each service, read the reason, and then resume the renewal.",
+      "renewals_refused_link": "Rejected renewal services",
       "tooltips": {
         "users": {
           "label": "Users",
@@ -3355,8 +3357,10 @@
           "remove": "Withdraw invoice",
           "removed": "The invoice has been successfully withdrawn",
           "fromexistinginvoice": "Add to an existing pending invoice",
+          "included_in_pack": "This service is included in a package.Renew the package: its services follow its expiry date.",
           "refused": {
             "title": "Renewal refused by the server",
+            "filter": "Renewal Rejected",
             "help": "The client paid and the expiration date was forwarded here, but the server did not apply the renewal.Restart calls the server again, without new invoice and without changing the expiration date.",
             "reason": "Last reply the {_date}, renewal pending: {_count}. Motive: {_error}",
             "retry": "Restart the renewal",

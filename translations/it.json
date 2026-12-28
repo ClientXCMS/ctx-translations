@@ -159,6 +159,8 @@
       "queue_jobs_blocked": "{_count} attività(s) sono in attesa di esecuzione per più di 15 minuti.",
       "queue_jobs_reserved": "{_count} attività(s) sono riservati da un worker per troppo tempo.",
       "queue_jobs_failed": "{_count} attività(s) della fila di attesa hanno fallito.",
+      "renewals_refused": "Rinnovazioni pagate ma rifiutate dal server: {_count} servizio(s) interessato(i). Apri ogni servizio, leggi il motivo e riavvia il rinnovo.",
+      "renewals_refused_link": "Vedi i servizi al rinnovo rifiutato",
       "tooltips": {
         "users": {
           "label": "Gli utenti",
@@ -3355,8 +3357,10 @@
           "remove": "Prelievo fattura",
           "removed": "La fattura è stata ritirata con successo",
           "fromexistinginvoice": "Aggiungere a una fattura in sospeso esistente",
+          "included_in_pack": "Questo servizio è incluso in un pacchetto. Rinnova il pacchetto: i suoi servizi seguono la sua data di scadenza.",
           "refused": {
             "title": "Rinnovo rifiutato dal server",
+            "filter": "Rinnovo rifiutato",
             "help": "Il client ha pagato e la data di scadenza è stata spostata in avanti, ma il server non ha applicato il rinnovo. Relaunch richiama nuovamente il server, senza una nuova fattura e senza modificare la data di scadenza.",
             "reason": "Ultima risposta a {_date}, aggiornamenti in attesa: {_count}. Motivo: {_error}",
             "retry": "Rilanciare il rinnovo",

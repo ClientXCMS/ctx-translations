@@ -159,6 +159,8 @@
       "queue_jobs_blocked": "{_count} tarefa(s) estão esperando por mais de 15 minutos.",
       "queue_jobs_reserved": "{_count} tarefa(s) são reservados por um trabalhador por muito tempo.",
       "queue_jobs_failed": "{_count} tarefa(s) da fila falharam.",
+      "renewals_refused": "Renovações pagas, mas recusadas pelo servidor: {_count} serviço(s) afetado(s). Abra cada serviço, leia o motivo e, em seguida, reinicie a renovação.",
+      "renewals_refused_link": "Veja os serviços para renovação recusada",
       "tooltips": {
         "users": {
           "label": "Usuários",
@@ -3355,8 +3357,10 @@
           "remove": "Retirar fatura",
           "removed": "A fatura foi retirada com sucesso",
           "fromexistinginvoice": "Adicionar a uma fatura pendente existente",
+          "included_in_pack": "Este serviço está incluído em um pacote. Renove o pacote: seus serviços seguem sua data de término.",
           "refused": {
             "title": "Renovação recusada pelo servidor",
+            "filter": "Renovação recusada",
             "help": "O cliente pagou e a data de expiração foi adiada aqui, mas o servidor não aplicou a renovação.Restart chama o servidor novamente, sem nova fatura e sem alterar a data de expiração.",
             "reason": "Última resposta a {_date}, renovações em espera: {_count}. Motivo: {_error}",
             "retry": "Reiniciar a renovação",

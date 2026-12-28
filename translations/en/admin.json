@@ -96,6 +96,8 @@
     "queue_jobs_blocked": "{_count} task(s) have been waiting to be completed for more than 15 minutes.",
     "queue_jobs_reserved": "{_count} task(s) have been reserved by a worker for too long.",
     "queue_jobs_failed": "{_count} task(s) in the queue failed.",
+    "renewals_refused": "Refunds paid but rejected by the server: {_count} service(s) concerned. Open each service, read the reason, and then resume the renewal.",
+    "renewals_refused_link": "Rejected renewal services",
     "tooltips": {
       "users": {
         "label": "Users",

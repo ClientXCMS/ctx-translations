@@ -411,8 +411,10 @@
         "remove": "Rechnung zurückziehen",
         "removed": "Die Rechnung wurde erfolgreich zurückgezogen",
         "fromexistinginvoice": "Zu einer vorhandenen ausstehenden Rechnung hinzufügen",
+        "included_in_pack": "Dieser Service ist in einem Paket enthalten. Erneuerung des Pakets: Seine Dienste folgen dem Ablaufdatum.",
         "refused": {
           "title": "Verlängerung vom Server abgelehnt",
+          "filter": "Verlängerung abgelehnt",
           "help": "Der Kunde hat bezahlt und das Ablaufdatum wurde hier weitergeleitet, aber der Server hat die Verlängerung nicht angewendet. Neustart ruft den Server erneut an, ohne neue Rechnung und ohne Änderung des Ablaufdatums.",
           "reason": "Letzte Antwort auf {_date}, Erneuerungen in Erwartung: {_count}. Motiv: {_error}",
           "retry": "Die Erneuerung neu starten",

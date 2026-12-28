@@ -96,6 +96,8 @@
     "queue_jobs_blocked": "{_count} tarea(s) han estado esperando su ejecución durante más de 15 minutos.",
     "queue_jobs_reserved": "{_count} tarea(s) han sido reservados por un trabajador durante demasiado tiempo.",
     "queue_jobs_failed": "{_count} tarea(s) de la fila falló.",
+    "renewals_refused": "Renovaciones pagadas pero rechazadas por el servidor: {_count} servicio(s) afectado(s). Abrir cada servicio, leer el motivo y reiniciar la renovación.",
+    "renewals_refused_link": "Ver los servicios de renovación rechazados",
     "tooltips": {
       "users": {
         "label": "Usuarios",

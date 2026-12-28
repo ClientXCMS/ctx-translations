@@ -96,6 +96,8 @@
     "queue_jobs_blocked": "{_count} attività(s) sono in attesa di esecuzione per più di 15 minuti.",
     "queue_jobs_reserved": "{_count} attività(s) sono riservati da un worker per troppo tempo.",
     "queue_jobs_failed": "{_count} attività(s) della fila di attesa hanno fallito.",
+    "renewals_refused": "Rinnovazioni pagate ma rifiutate dal server: {_count} servizio(s) interessato(i). Apri ogni servizio, leggi il motivo e riavvia il rinnovo.",
+    "renewals_refused_link": "Vedi i servizi al rinnovo rifiutato",
     "tooltips": {
       "users": {
         "label": "Gli utenti",
