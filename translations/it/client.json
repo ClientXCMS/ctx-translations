@@ -13,6 +13,8 @@
     "pay_with_balance": "Pagare una parte della fattura con il saldo",
     "pay": "Paga il conto",
     "invoice_not_payable": "Questa fattura non può essere pagata",
+    "period_already_paid": "Questa fattura viene annullata: il periodo del servizio è già pagato su un'altra fattura.",
+    "period_already_paid_upgrade": "Questa fattura viene annullata: il periodo del tuo servizio è già pagato su un'altra fattura. Per migliorare il tuo servizio, fai una nuova richiesta dalla sua pagina.",
     "thank": "Grazie per il pagamento",
     "thankmessage": "Se hai domande, non esitare a contattarci.",
     "details": "Dettagli della fattura",
@@ -51,6 +53,7 @@
       "balance_not_enough": "Il saldo non è sufficiente per aggiungerlo alla fattura.",
       "disabled": "Il pagamento tramite saldo è disabilitato.",
       "exceeds_total": "L'importo del saldo utilizzato supera il totale della fattura.",
+      "returned": "cancellazione della fattura {_number}",
       "full_only": "Questa fattura è emessa: il saldo può essere pagato solo integralmente.",
       "currency_mismatch": "Il saldo può pagare solo una fattura nella valuta del negozio."
     },

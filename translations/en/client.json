@@ -13,6 +13,8 @@
     "pay_with_balance": "Pay part of the bill with the balance",
     "pay": "Pay the invoice",
     "invoice_not_payable": "This invoice cannot be paid",
+    "period_already_paid": "This invoice is canceled: the period of your service is already paid on another invoice.",
+    "period_already_paid_upgrade": "This invoice is cancelled: the period of your service is already paid on another invoice.To improve your service, make a new request from its page.",
     "thank": "Thank you for your payment",
     "thankmessage": "If you have any questions, please do not hesitate to contact us.",
     "details": "Invoice Details",
@@ -51,6 +53,7 @@
       "balance_not_enough": "The balance is not enough to add it to the invoice.",
       "disabled": "Payment by balance is disabled.",
       "exceeds_total": "The balance amount used exceeds the invoice total.",
+      "returned": "cancellation of the invoice {_number}",
       "full_only": "This invoice is issued: the balance can only pay it in full.",
       "currency_mismatch": "The balance can only pay one invoice in the currency of the store."
     },

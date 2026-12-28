@@ -1176,6 +1176,8 @@
       "pay_with_balance": "Zahlen Sie einen Teil der Rechnung mit dem Restbetrag",
       "pay": "Bezahlen Sie die Rechnung",
       "invoice_not_payable": "Diese Rechnung kann nicht bezahlt werden",
+      "period_already_paid": "Diese Rechnung wird storniert: Die Periode Ihrer Dienstleistung wird bereits auf einer anderen Rechnung bezahlt.",
+      "period_already_paid_upgrade": "Diese Rechnung wird storniert: Ihre Servicezeit wird bereits auf einer anderen Rechnung bezahlt. Um Ihren Service zu verbessern, stellen Sie eine neue Anfrage von seiner Seite aus.",
       "thank": "Vielen Dank für Ihre Zahlung",
       "thankmessage": "Wenn Sie Fragen haben, zögern Sie bitte nicht, uns zu kontaktieren.",
       "details": "Details zur Rechnung",
@@ -1214,6 +1216,7 @@
         "balance_not_enough": "Der Saldo reicht nicht aus, um ihn zur Rechnung hinzuzufügen.",
         "disabled": "Die Zahlung per Restbetrag ist deaktiviert.",
         "exceeds_total": "Der verwendete Restbetrag übersteigt den Rechnungsbetrag.",
+        "returned": "Stornierung der Rechnung {_number}",
         "full_only": "Diese Rechnung wird ausgestellt: Der Restbetrag kann nur vollständig bezahlt werden.",
         "currency_mismatch": "Der Restbetrag kann nur eine Rechnung in der Währung des Shops bezahlen."
       },
