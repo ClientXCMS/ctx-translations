@@ -151,6 +151,7 @@
       "subheading": "Willkommen auf dem Admin-Dashboard",
       "monthly_usage": "Kumulierter Verbrauch des Monats",
       "notification_error": "In den letzten 24 Stunden ist beim Senden von E-Mails ein Fehler aufgetreten. Fehler: {_message}",
+      "stripe_webhook_secret": "Speichern Sie das Webhook-Geheimnis Ihres Stripe-Kontos in den Gateway-Einstellungen: Ohne es werden Stripe-Zahlungen nicht automatisch bestätigt.",
       "cron_never_executed": "Der Taskplaner scheint nie ausgeführt worden zu sein. Überprüfen Sie die Cron-Job-Konfiguration.",
       "cron_inactive_since": "Der Aufgabenplaner antwortet ab dem {_date} nicht mehr. Überprüfen Sie, ob die cron-Aufgabe jede Minute ausgeführt wird.",
       "cron_task_failed": "Die geplante Aufgabe „{_task}“ hat den {_date} versagt. Fehler: {_message}",
@@ -496,12 +497,17 @@
     },
     "credit_notes": {
       "title": "Vermögenswerte",
+      "credit_note": "haben",
+      "issued": "Emis",
+      "date": "Datum der Emission",
+      "refund_for_invoice": "Auf der Rechnung haben {_number}",
       "issue_credit_note": "Einen Kredit ausstellen",
       "select_invoice": "Wählen Sie eine Rechnung aus",
       "no_invoices": "Für diesen Kunden wurden keine Rechnungen gefunden",
       "choose_invoice": "Bitte wählen Sie eine Rechnung aus, um eine Gutschrift auszustellen",
       "reason": "Grund, es zu haben",
       "amount_exceeds_remaining": "Der Betrag der Gutschrift darf den Restbetrag der Rechnung nicht überschreiten ({_remaining})",
+      "invoice_not_paid": "Ein Vermögen kreditiert das Guthaben des Kunden: Es kann nur auf einer bezahlten Rechnung ausgestellt werden.",
       "subheading": "Hier ist die Liste aller Assets des Systems",
       "fund_reason": "Ausgegeben haben für einen Kundengrundzusatz: {_number}",
       "created_success": "Die Gutschrift wurde erfolgreich ausgestellt",
@@ -522,7 +528,7 @@
         "total": "Gesamtsumme inklusive Steuern",
         "by_currency": "Detailliert nach Währung"
       },
-      "delete_balance_warning": "Durch das Löschen einer Gutschrift ändert sich nicht das Guthaben des Kunden.",
+      "delete_balance_warning": "Die Löschung einer Habe ändert nicht das Guthaben des Kunden und der Betrag kann nicht wieder gutgeschrieben werden.",
       "amount": "Betrag",
       "deleted_success": "Gutschrift {_number} wurde erfolgreich gelöscht."
     },
@@ -614,12 +620,14 @@
             "draft_invoice": "Rechnungsentwurf",
             "send_invoice": "Rechnung gesendet",
             "paid_invoice": "Zahlung bestätigt",
+            "payment_mismatch": "Nicht angewendete Zahlung, deren Betrag oder Währung von der Rechnung abweicht: zu überprüfen",
             "failed_invoice": "Zahlung fehlgeschlagen",
             "pending_invoice": "Zahlung ausstehend",
             "add_line": "Position hinzugefügt",
             "remove_line": "Position entfernt",
             "delete_invoice": "Rechnung gelöscht",
-            "update_balance": "Guthaben aktualisiert"
+            "update_balance": "Guthaben aktualisiert",
+            "delivery_refused": "Nicht gelieferte bezahlte Linie: Der Service ist abgeschlossen. Aktivieren Sie ihn erneut und liefern Sie die Linie oder erstatten Sie den Kunden"
           }
         },
         "fulfillment": {
@@ -954,6 +962,10 @@
   "lang.fr.auth": {
     "failed": "Diese Identifikatoren stimmen nicht mit unseren Aufzeichnungen überein.",
     "password": "Das Passwort ist falsch",
+    "captcha": {
+      "invalid": "Die Anti-Roboter-Überprüfung hat nicht funktioniert. Starten Sie es erneut und senden Sie das Formular zurück.",
+      "unavailable": "Der Anti-Roboter-Check-Service antwortet derzeit nicht. Versuchen Sie es in wenigen Augenblicken erneut."
+    },
     "throttle": "Zu viele Anmeldeversuche. Bitte versuchen Sie es in {_seconds} Sekunden erneut.",
     "signed_in_as": "Eingeloggt als",
     "login": {
@@ -1054,6 +1066,12 @@
     }
   },
   "lang.fr.billing": {
+    "service_nature": {
+      "label": "Natur des Dienstes",
+      "online": "Service online",
+      "human": "Leistung von einer Person gewährt",
+      "help": "Mehrwertsteuer eines Einzelpersonen im Ausland: die des Landes für einen Online-Dienst oder eine Fernunterricht (keine außerhalb der Europäischen Union), die Ihres Shops für eine Leistung (Lösung, Installation, Schulungen vor Ort)."
+    },
     "admin": {
       "upgrades": {
         "title": "Service-Verbesserungen",
@@ -1066,6 +1084,18 @@
         "success": "Die Abrechnungseinstellungen wurden erfolgreich gespeichert.",
         "webhookoncheckout": "Webhook an der Kasse",
         "tax": "Verwaltung der Mehrwertsteuer",
+        "vat_rates": {
+          "country": "Land (Zwei Buchstaben Code)",
+          "rate": "Die Rate (in Prozent)",
+          "from": "Datum der Wirkung",
+          "source": "Quelle",
+          "unlisted": "Anteil außerhalb der Europäischen Union (in %)",
+          "unlisted_help": "Für Kunden außerhalb der Europäischen Union, einschließlich des Vereinigten Königreichs und der Schweiz. Bleiben Sie leer, um keine Mehrwertsteuer zu erheben: Die höhere Mehrwertsteuer-Nummer Ihres Unternehmens muss dann die eines Mitgliedstaats sein.",
+          "in_force": "Aktuelle Rate nach Land",
+          "corrections": "Korrigieren oder Hinzufügen einer Rate",
+          "corrections_help": "Für das gleiche Land gilt der zuletzt gültige Zinssatz ab dem angegebenen Tag. Leere eine Zeile, um sie zu entfernen. Registriere, um neue Zeilen zu erhalten. Bereits erstellte Rechnungen behalten ihren Zinssatz.",
+          "field_of_line": "{_field}, Linie {_line}"
+        },
         "fields": {
           "store_vat_enabled": "Mehrwertsteuer aktivieren",
           "customermustbeconfirmed": "Der Kunde muss für die Bestellung bestätigt werden",
@@ -1085,9 +1115,10 @@
             "delete": "Löschen",
             "cancel": "Abbrechen"
           },
-          "vat_default_country": "Standardland für die Mehrwertsteuer",
+          "store_fixed_vat_rate": "Fixierter Mehrwertsteuersatz (in %)",
           "rates": {
             "title": "Mehrwertsteuersatz",
+            "help": "Die Regeln gelten in der folgenden Reihenfolge: der Eigenzinssatz des Kunden (Metadaten vat_percent), seine Steuerbefreiung (Metadaten vat_disabled), die Selbstabrechnung eines Unternehmens aus einem anderen Mitgliedstaat, dessen MwSt-Nummer bestätigt wurde, der außerhalb der Europäischen Union ermittelte Zinssatz, der festen Zinssatz und dann der Zinssatz seines Landes.",
             "vat_rate_by_country": "Mehrwertsteuersatz nach Land des Kunden",
             "vat_rate_fixed": "Fester Mehrwertsteuersatz",
             "vat_rate_by_company_country": "Mehrwertsteuersatz des Landes des bezahlenden Unternehmens (außer dem Land des Kunden)"
@@ -1145,6 +1176,8 @@
       "pay_with_balance": "Zahlen Sie einen Teil der Rechnung mit dem Restbetrag",
       "pay": "Bezahlen Sie die Rechnung",
       "invoice_not_payable": "Diese Rechnung kann nicht bezahlt werden",
+      "period_already_paid": "Diese Rechnung wird storniert: Die Periode Ihrer Dienstleistung wird bereits auf einer anderen Rechnung bezahlt.",
+      "period_already_paid_upgrade": "Diese Rechnung wird storniert: Ihre Servicezeit wird bereits auf einer anderen Rechnung bezahlt. Um Ihren Service zu verbessern, stellen Sie eine neue Anfrage von seiner Seite aus.",
       "thank": "Vielen Dank für Ihre Zahlung",
       "thankmessage": "Wenn Sie Fragen haben, zögern Sie bitte nicht, uns zu kontaktieren.",
       "details": "Details zur Rechnung",
@@ -1182,7 +1215,10 @@
         "title": "Kredit",
         "balance_not_enough": "Der Saldo reicht nicht aus, um ihn zur Rechnung hinzuzufügen.",
         "disabled": "Die Zahlung per Restbetrag ist deaktiviert.",
-        "exceeds_total": "Der verwendete Restbetrag übersteigt den Rechnungsbetrag."
+        "exceeds_total": "Der verwendete Restbetrag übersteigt den Rechnungsbetrag.",
+        "returned": "Stornierung der Rechnung {_number}",
+        "full_only": "Diese Rechnung wird ausgestellt: Der Restbetrag kann nur vollständig bezahlt werden.",
+        "currency_mismatch": "Der Restbetrag kann nur eine Rechnung in der Währung des Shops bezahlen."
       },
       "credit_notes": "Vermögenswerte",
       "credit_note_number": "Kreditnummer",
@@ -1642,10 +1678,12 @@
       "vat_number_validated": "Bestätigt von VIES die {_date}.",
       "vat_number_unvalidated": "Nicht bestätigt von VIES: Die Nummer bestimmt nicht das Land des Unternehmens.",
       "vat_number_invalid": "Diese Mehrwertsteuernummer innerhalb der Gemeinschaft wird von der VIES-Dienststelle der Europäischen Kommission nicht anerkannt. Bitte überprüfen Sie diese oder lassen Sie das Feld leer.",
+      "vat_number_throttled": "Zu viele überprüfte Mehrwertsteuernummern. Versuchen Sie es erneut in {_minutes} Minute(s), oder lassen Sie das Feld leer.",
       "tax_registration_number": "Identifiant fiscal local",
       "company_country": "Länder des Unternehmens",
       "company_country_help": "Länder, deren Mehrwertsteuer gilt, wenn dieser Modus aktiviert ist.Informationen werden automatisch von der von VIES bestätigten Mehrwertsteuer-Nummer angezeigt; wählen Sie ein Land aus, um es zu erzwingen, oder lassen Sie es leer, um das Land der bestätigten Nummer zu verwenden, wenn es keine Kontonummer gibt.",
       "vat_applied": "Anwendbare Mehrwertsteuer: {_country} ( {_rate} %)",
+      "reverse_charge": "Ihre Rechnungen werden ohne Mehrwertsteuer ausgestellt: Ihr Unternehmen deklariert dies selbst in seinem Land (Selbstverrechnung).",
       "tax_subject_status": "Steuerliche Situation des Vereins",
       "tax_subject_status_help": "Diese Informationen bestimmen, ob die Transaktion unter die elektronische Rechnungsstellung oder das E-Reporting fällt.",
       "tax_status_unknown": "Ich weiß es noch nicht",
@@ -1769,7 +1807,9 @@
       "credit_note": "Ausgegeben",
       "payment": "Sammlung",
       "refund": "Erstattung"
-    }
+    },
+    "reverse_charge": "Autoliquidation: Mehrwertsteuer, die vom Empfänger fällig ist (Artikel 44 und 196 der Richtlinie 2006/112/EG).",
+    "out_of_scope": "Dienstleistungen, die sich außerhalb der Europäischen Union befinden und der Mehrwertsteuer der EU nicht unterliegen."
   },
   "lang.fr.errors": {
     "common": {
@@ -2416,6 +2456,14 @@
       "migrationwarning": "Bitte führen Sie \"php artisan migrate --force --seed\" aus, um die Datenbank zu migrieren.",
       "detecteddomain": "Domain erkannt: {_domain}. Vergewissern Sie sich, dass die Domain genau mit der Ihrer Lizenz übereinstimmt (einschließlich der Subdomain, falls zutreffend).",
       "eula": "Durch den Besuch dieser Seite stimmen Sie den Bedingungen der CLIENTXCMS-Lizenz zu, die unter clientxcms.com/eula verfügbar sind."
+    },
+    "setup_secret": {
+      "label": "Code zur Inbetriebnahme",
+      "help": "Um es anzuzeigen, starten Sie \" php clientxcms {_install} -secret\" im CLIENTXCMS-Ordner auf Ihrem Server.",
+      "invalid": "Dieser Service Code ist falsch.",
+      "command": "Einführungscode auf der ersten Seite der Installation eingeben:",
+      "already_installed": "CLIENTXCMS ist bereits installiert: Kein Einsatzcode erforderlich.",
+      "unreadable": "Der Implementierungscode konnte nicht erstellt oder gelesen werden: Stellen Sie sicher, dass sowohl der Webserver als auch der Konsolenbenutzer in den CLIENTXCMS-Speicherordner lesen und schreiben können."
     },
     "register": {
       "title": "Registrierung",
@@ -3201,7 +3249,7 @@
         "address": "IP-Adresse",
         "port": "Port",
         "type": "Server-Typ",
-        "credentials_required": "Um die Adresse oder den Hostname dieses Servers zu ändern, geben Sie die Kennung und das Passwort erneut ein: Die gespeicherten Daten werden niemals an einen anderen Zielort gesendet.",
+        "credentials_required": "Um die Adresse, den Hostname, den Port oder den Typ dieses Servers zu ändern, geben Sie die Kennung und das Passwort erneut ein: Die gespeicherten Daten werden niemals an ein anderes Ziel gesendet.",
         "show": {
           "title": "Server-Blatt {_name}",
           "subheading": "Hier sind die Informationen zu diesem Server, der am {_date} erstellt wurde:"
@@ -3306,7 +3354,17 @@
           "btn2": "Stellen Sie die Rechnung aus",
           "remove": "Rechnung zurückziehen",
           "removed": "Die Rechnung wurde erfolgreich zurückgezogen",
-          "fromexistinginvoice": "Zu einer vorhandenen ausstehenden Rechnung hinzufügen"
+          "fromexistinginvoice": "Zu einer vorhandenen ausstehenden Rechnung hinzufügen",
+          "refused": {
+            "title": "Verlängerung vom Server abgelehnt",
+            "help": "Der Kunde hat bezahlt und das Ablaufdatum wurde hier weitergeleitet, aber der Server hat die Verlängerung nicht angewendet. Neustart ruft den Server erneut an, ohne neue Rechnung und ohne Änderung des Ablaufdatums.",
+            "reason": "Letzte Antwort auf {_date}, Erneuerungen in Erwartung: {_count}. Motiv: {_error}",
+            "retry": "Die Erneuerung neu starten",
+            "retried": "Der Kellner hat die Erneuerung angewendet.",
+            "failed": "Der Server lehnte die Verlängerung erneut ab: {_error}",
+            "none": "Keine Erneuerung für diesen Service.",
+            "in_progress": "Ein Wiederaufbau für diesen Service ist bereits im Gange."
+          }
         },
         "configoptions": {
           "btn": "Service-Optionen",
@@ -3331,7 +3389,8 @@
           "success": "Der Service wurde erfolgreich erbracht",
           "in_queue": "Die Servicelieferung befindet sich bereits in der Warteschlange",
           "reinstall": "Der Service wird erneut erbracht",
-          "not_pending": "Der Service wartet nicht auf die Lieferung"
+          "not_pending": "Der Service wartet nicht auf die Lieferung",
+          "terminated": "Der {_id}-Service ist abgeschlossen: Aktivieren Sie ihn erneut, bevor Sie diese Linie liefern, oder erstatten Sie dem Kunden."
         },
         "suspend": {
           "btn": "Hängen",
@@ -3364,7 +3423,8 @@
           "reason": "Grund für die Stornierung",
           "success": "Der Dienst wurde erfolgreich gekündigt",
           "delivery": "Lieferung des Dienstes stornieren",
-          "pending": "Der Service wartet auf die Lieferung. Wenn Sie stornieren, wird er nicht geliefert."
+          "pending": "Der Service wartet auf die Lieferung. Wenn Sie stornieren, wird er nicht geliefert.",
+          "paid_invoice": "Die Rechnung {_number} bleibt bezahlt: die Rückerstattung des Kunden oder die Rückerstattung des Kunden."
         },
         "uncancel": {
           "success": "Der Dienst wurde erfolgreich wiederhergestellt"
@@ -3570,6 +3630,7 @@
       "gateway_not_found": "Zahlungsmethode nicht gefunden",
       "email_must_be_verified": "Sie müssen Ihr Konto bestätigen, um eine Bestellung aufzugeben",
       "wrong_payment": "Bei Ihrer Zahlung ist etwas schief gelaufen",
+      "payment_awaiting_confirmation": "PayPal hat Ihre Zahlung erhalten und muss sie noch bestätigen. Bezahlen Sie nicht zweimal: Unser Team wird diese Rechnung nach der Bestätigung abwickeln.",
       "success": "Ihre Bestellung wurde erfolgreich aufgegeben",
       "choose_payment_method": "Gespeicherte Zahlungsmethoden",
       "payment_method_not_found": "Zahlungsmittel nicht gefunden",
@@ -3596,7 +3657,8 @@
       "summary_description": "Überprüfen Sie Ihre Bestellung",
       "billing": "Fakturierung",
       "recurring_payment": "Wiederkehrende Zahlung",
-      "onetime_payment": "Einmalige Zahlung"
+      "onetime_payment": "Einmalige Zahlung",
+      "password_kept": "Ein Passwort ist bereits gespeichert. Lassen Sie das Feld leer, um es zu behalten."
     },
     "mustpopular": "Beliebteste",
     "qty": "Menge",

@@ -151,6 +151,7 @@
       "subheading": "Bem-vindo ao Painel de Administração",
       "monthly_usage": "Consumo acumulado do mês",
       "notification_error": "Ocorreu um erro nas últimas 24 horas no envio de e-mails. Erro: {_message}",
+      "stripe_webhook_secret": "Salve o segredo do webhook da sua conta Stripe nas configurações do gateway: sem ele, os pagamentos Stripe não serão confirmados automaticamente.",
       "cron_never_executed": "O Agendador de tarefas nunca parece ter sido executado. Verifique a configuração do cron job.",
       "cron_inactive_since": "O Planejador de Tarefas deixa de responder a partir do {_date}. Verifique se a tarefa cron é executada a cada minuto.",
       "cron_task_failed": "A tarefa programada “{_task}” falhou no {_date}. Erro: {_message}",
@@ -496,12 +497,17 @@
     },
     "credit_notes": {
       "title": "Ativos",
+      "credit_note": "ter",
+      "issued": "emissões",
+      "date": "Data de emissão",
+      "refund_for_invoice": "Ter na fatura {_number}",
       "issue_credit_note": "Emitir um crédito",
       "select_invoice": "Selecione uma fatura",
       "no_invoices": "Nenhuma fatura encontrada para este cliente",
       "choose_invoice": "Selecione uma fatura para emitir uma nota de crédito",
       "reason": "Razão para tê-lo",
       "amount_exceeds_remaining": "O valor do crédito não pode exceder o valor restante da fatura ({_remaining})",
+      "invoice_not_paid": "Um ter acredita o saldo do cliente: ele só pode ser emitido em uma fatura paga.",
       "subheading": "Aqui está a lista de todos os ativos do sistema",
       "fund_reason": "Ter emitido para uma adição de fundo ao cliente: {_number}",
       "created_success": "A nota de crédito foi emitida com sucesso",
@@ -522,7 +528,7 @@
         "total": "Total incluindo impostos",
         "by_currency": "Detalhe por moeda"
       },
-      "delete_balance_warning": "A exclusão de um crédito não modifica o saldo do cliente.",
+      "delete_balance_warning": "A eliminação de um ter não altera o saldo do cliente e o seu montante não poderá ser creditado novamente.",
       "amount": "Valor",
       "deleted_success": "A nota de crédito {_number} foi excluída com sucesso."
     },
@@ -614,12 +620,14 @@
             "draft_invoice": "Fatura em rascunho",
             "send_invoice": "Fatura enviada",
             "paid_invoice": "Pagamento confirmado",
+            "payment_mismatch": "Pagamento recebido não aplicado, o seu montante ou a sua moeda difere da fatura: verificar",
             "failed_invoice": "Pagamento falhado",
             "pending_invoice": "Pagamento pendente",
             "add_line": "Linha adicionada",
             "remove_line": "Linha removida",
             "delete_invoice": "Fatura eliminada",
-            "update_balance": "Saldo atualizado"
+            "update_balance": "Saldo atualizado",
+            "delivery_refused": "Linha paga não entregue: o serviço terminou. Reative-o e, em seguida, entregue a linha, ou reembolse o cliente"
           }
         },
         "fulfillment": {
@@ -954,6 +962,10 @@
   "lang.fr.auth": {
     "failed": "Esses identificadores não correspondem aos nossos registros.",
     "password": "A senha está incorreta",
+    "captcha": {
+      "invalid": "A verificação anti-robô não funcionou. Reiniciar e, em seguida, devolver o formulário.",
+      "unavailable": "O serviço de verificação anti-robô não responde no momento. Tente novamente em alguns instantes."
+    },
     "throttle": "Muitas tentativas de login. Tente novamente em {_seconds} segundos.",
     "signed_in_as": "Conectado como",
     "login": {
@@ -1054,6 +1066,12 @@
     }
   },
   "lang.fr.billing": {
+    "service_nature": {
+      "label": "Natureza do Serviço",
+      "online": "Serviço on-line",
+      "human": "Prestação assegurada por uma pessoa",
+      "help": "IVA de um particular no estrangeiro: o do seu país para um serviço on-line ou formação à distância (nenhum fora da União Europeia), o da sua loja para uma prestação (resolução de problemas, instalação, formação no local)."
+    },
     "admin": {
       "upgrades": {
         "title": "Melhorias de serviço",
@@ -1066,6 +1084,18 @@
         "success": "As configurações de cobrança foram salvas com sucesso.",
         "webhookoncheckout": "Webhook na finalização da compra",
         "tax": "Gestão do IVA",
+        "vat_rates": {
+          "country": "País (código de duas letras)",
+          "rate": "Taxa (em porcentagem)",
+          "from": "Data de efeito",
+          "source": "Fonte",
+          "unlisted": "Taxa fora da União Europeia (em %)",
+          "unlisted_help": "Para clientes fora da União Europeia, incluindo Reino Unido e Suíça. Deixe vazio para não cobrar IVA: o número de IVA da sua empresa, mais alto, deve ser o de um Estado-Membro.",
+          "in_force": "Taxas em vigor hoje, por país",
+          "corrections": "Corrigir ou adicionar uma taxa",
+          "corrections_help": "Para um mesmo país, a taxa cuja data de entrada em vigor é a mais recente é aplicada, a partir do dia indicado. Esvazie uma linha para retirá-la. Salve para obter novas linhas. As faturas já criadas mantêm a sua taxa.",
+          "field_of_line": "{_field}, linha {_line}"
+        },
         "fields": {
           "store_vat_enabled": "Ativar IVA",
           "customermustbeconfirmed": "O cliente deve ser confirmado para fazer o pedido",
@@ -1085,9 +1115,10 @@
             "delete": "Excluir",
             "cancel": "Cancelar"
           },
-          "vat_default_country": "País padrão para IVA",
+          "store_fixed_vat_rate": "Taxa de IVA fixa (em %)",
           "rates": {
             "title": "Taxa de IVA",
+            "help": "As regras aplicam-se na seguinte ordem: a taxa do cliente (metadados vat_percent), a sua isenção (metadados vat_disabled), a autoliquidação de uma empresa de outro Estado-Membro cujo número de IVA é confirmado, a taxa fora da União Europeia, a taxa fixa e, em seguida, a taxa do seu país.",
             "vat_rate_by_country": "Taxa de IVA por país do cliente",
             "vat_rate_fixed": "Taxa fixa de IVA",
             "vat_rate_by_company_country": "Taxa de IVA do país da empresa pagadora (exceto o país do cliente)"
@@ -1145,6 +1176,8 @@
       "pay_with_balance": "Pagar uma parte da fatura com o saldo",
       "pay": "Pague a conta",
       "invoice_not_payable": "Esta fatura não pode ser paga",
+      "period_already_paid": "Esta fatura é cancelada: o período do seu serviço já está pago em outra fatura.",
+      "period_already_paid_upgrade": "Esta fatura é cancelada: o período do seu serviço já está pago em outra fatura. Para melhorar o seu serviço, faça um novo pedido na sua página.",
       "thank": "Obrigado pelo seu pagamento",
       "thankmessage": "Se você tiver alguma dúvida, não hesite em nos contatar.",
       "details": "Detalhes da fatura",
@@ -1182,7 +1215,10 @@
         "title": "Crédito",
         "balance_not_enough": "O saldo não é suficiente para adicioná-lo à fatura.",
         "disabled": "O pagamento por saldo está desabilitado.",
-        "exceeds_total": "O valor do saldo utilizado excede o total da fatura."
+        "exceeds_total": "O valor do saldo utilizado excede o total da fatura.",
+        "returned": "cancelamento da fatura {_number}",
+        "full_only": "Esta fatura é emitida: o saldo só pode ser pago na íntegra.",
+        "currency_mismatch": "O saldo só pode pagar uma fatura na moeda da loja."
       },
       "credit_notes": "Ativos",
       "credit_note_number": "Número de crédito",
@@ -1642,10 +1678,12 @@
       "vat_number_validated": "Confirmado por VIES o {_date}.",
       "vat_number_unvalidated": "Não confirmado pela VIES: o número não determina o país da empresa.",
       "vat_number_invalid": "Este número de IVA intracomunitário não é reconhecido pelo serviço VIES da Comissão Europeia. Verifique-o ou deixe o campo vazio.",
+      "vat_number_throttled": "Muitos números de IVA verificados. Tente novamente em {_minutes} minuto(s), ou deixe o campo vazio.",
       "tax_registration_number": "Identificador fiscal local",
       "company_country": "País da empresa",
       "company_country_help": "Países cujo IVA é aplicável quando este modo é ativado. Informações automaticamente do número de IVA confirmado pela VIES; escolha um país para forçá-lo, ou deixe vazio para usar o país do número confirmado, se não houver o da conta.",
       "vat_applied": "IVA aplicável: {_country} ( {_rate} %)",
+      "reverse_charge": "As suas faturas são emitidas sem IVA: a sua empresa declara-as no seu próprio país (autoliquidação).",
       "tax_subject_status": "Situação fiscal da associação",
       "tax_subject_status_help": "Esta informação determina se a transação se enquadra na fatura eletrónica ou no relatório eletrónico.",
       "tax_status_unknown": "Eu não sei ainda",
@@ -1769,7 +1807,9 @@
       "credit_note": "Tendo emitido",
       "payment": "Coleção",
       "refund": "Reembolso"
-    }
+    },
+    "reverse_charge": "Autoliquidação: IVA devido pelo adquirente (artigos 44.o e 196.o da Diretiva 2006/112/CE).",
+    "out_of_scope": "Prestação de serviços localizados fora da União Europeia, não sujeitos ao IVA da União."
   },
   "lang.fr.errors": {
     "common": {
@@ -2416,6 +2456,14 @@
       "migrationwarning": "Atenção: o banco de dados não foi migrado. Por favor, execute \"php artisan migrate --force --seed\" para migrar o banco de dados.",
       "detecteddomain": "Domínio detectado: {_domain}. Certifique-se de que o domínio corresponde exatamente ao da sua licença (incluindo o subdomínio, se aplicável).",
       "eula": "Ao consultar esta página, você aceita os termos da licença CLIENTXCMS disponível em clientxcms.com/eula."
+    },
+    "setup_secret": {
+      "label": "Código de colocação em serviço",
+      "help": "Para visualizá-lo, execute “php artisan clientxcms {_install} -secret” na pasta CLIENTXCMS no seu servidor.",
+      "invalid": "Esse código de instalação é incorreto.",
+      "command": "Código de instalação a inserir na primeira página da instalação:",
+      "already_installed": "CLIENTXCMS já está instalado: nenhum código de inicialização é necessário.",
+      "unreadable": "Não foi possível criar ou ler o código de implantação: verifique se o servidor da Web e o usuário do console podem ler e escrever na pasta de armazenamento do CLIENTXCMS."
     },
     "register": {
       "title": "Inscrição",
@@ -3201,7 +3249,7 @@
         "address": "Endereço IP",
         "port": "Porta",
         "type": "Tipo de servidor",
-        "credentials_required": "Para alterar o endereço ou o nome do host deste servidor, insira novamente o ID e a senha: os registados nunca serão enviados para outro destino.",
+        "credentials_required": "Para alterar o endereço, o nome do host, a porta ou o tipo desse servidor, insira novamente o ID e a senha: os registados nunca serão enviados para outro destino.",
         "show": {
           "title": "Planilha do servidor {_name}",
           "subheading": "Aqui estão as informações relacionadas a este servidor criado em {_date}"
@@ -3306,7 +3354,17 @@
           "btn2": "Emita a fatura",
           "remove": "Retirar fatura",
           "removed": "A fatura foi retirada com sucesso",
-          "fromexistinginvoice": "Adicionar a uma fatura pendente existente"
+          "fromexistinginvoice": "Adicionar a uma fatura pendente existente",
+          "refused": {
+            "title": "Renovação recusada pelo servidor",
+            "help": "O cliente pagou e a data de expiração foi adiada aqui, mas o servidor não aplicou a renovação.Restart chama o servidor novamente, sem nova fatura e sem alterar a data de expiração.",
+            "reason": "Última resposta a {_date}, renovações em espera: {_count}. Motivo: {_error}",
+            "retry": "Reiniciar a renovação",
+            "retried": "O servidor aplicou a renovação.",
+            "failed": "O servidor rejeitou novamente a renovação: {_error}",
+            "none": "Não haverá renovação para este serviço.",
+            "in_progress": "Uma recuperação já está em andamento para este serviço."
+          }
         },
         "configoptions": {
           "btn": "Opções de serviço",
@@ -3331,7 +3389,8 @@
           "success": "O serviço foi entregue com sucesso",
           "in_queue": "A entrega do serviço já está na fila de espera",
           "reinstall": "O serviço será entregue novamente",
-          "not_pending": "O serviço não está aguardando entrega"
+          "not_pending": "O serviço não está aguardando entrega",
+          "terminated": "O serviço {_id} terminou: reative-o antes de entregar esta linha, ou devolva ao cliente."
         },
         "suspend": {
           "btn": "Pendurar",
@@ -3364,7 +3423,8 @@
           "reason": "Motivo do cancelamento",
           "success": "O serviço foi cancelado com sucesso",
           "delivery": "Cancelar a entrega do serviço",
-          "pending": "O serviço está aguardando a entrega. Se você cancelar, não será entregue."
+          "pending": "O serviço está aguardando a entrega. Se você cancelar, não será entregue.",
+          "paid_invoice": "A fatura {_number} permanece paga: o reembolso do cliente ou ter ele ainda tem que ser feito."
         },
         "uncancel": {
           "success": "O serviço foi restaurado com sucesso"
@@ -3570,6 +3630,7 @@
       "gateway_not_found": "Método de pagamento não encontrado",
       "email_must_be_verified": "Você deve confirmar sua conta para fazer um pedido",
       "wrong_payment": "Algo deu errado com seu pagamento",
+      "payment_awaiting_confirmation": "O PayPal recebeu o seu pagamento e ainda precisa confirmá-lo.Não pague mais uma vez: nossa equipe irá pagar a conta assim que for confirmada.",
       "success": "Seu pedido foi realizado com sucesso",
       "choose_payment_method": "Meios de pagamento registrados",
       "payment_method_not_found": "Método de pagamento não encontrado",
@@ -3596,7 +3657,8 @@
       "summary_description": "Verifique seu pedido",
       "billing": "Facturação",
       "recurring_payment": "Pagamento recorrente",
-      "onetime_payment": "Pagamento único"
+      "onetime_payment": "Pagamento único",
+      "password_kept": "Uma senha já está registrada. Deixe o campo vazio para mantê-lo."
     },
     "mustpopular": "Mais popular",
     "qty": "Quantidade",

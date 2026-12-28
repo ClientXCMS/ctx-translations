@@ -305,7 +305,7 @@
       "address": "IP-adres",
       "port": "Poort",
       "type": "Server Type",
-      "credentials_required": "Als u het adres of de hostnaam van deze server wilt wijzigen, voert u de ID en het wachtwoord opnieuw in: de opgeslagen gegevens worden nooit naar een andere bestemming gestuurd.",
+      "credentials_required": "Als u het adres, de hostnaam, de poort of het type van deze server wilt wijzigen, voert u de ID en het wachtwoord opnieuw in: de opgeslagen gegevens worden nooit naar een andere bestemming verzonden.",
       "show": {
         "title": "Server Blad {_name}",
         "subheading": "Hier is de informatie met betrekking tot deze server gemaakt op {_date}"
@@ -410,7 +410,17 @@
         "btn2": "De factuur uitreiken",
         "remove": "Factuur intrekken",
         "removed": "De factuur is succesvol ingetrokken",
-        "fromexistinginvoice": "Toevoegen aan een bestaande openstaande factuur"
+        "fromexistinginvoice": "Toevoegen aan een bestaande openstaande factuur",
+        "refused": {
+          "title": "Vernieuwing door de server geweigerd",
+          "help": "De klant heeft betaald en de vervaldatum is hier voorgelegd, maar de server heeft de verlenging niet toegepast. Opnieuw opstarten roept de server op, zonder nieuwe factuur en zonder de vervaldatum te wijzigen.",
+          "reason": "Laatste reactie op {_date}, vernieuwingen in afwachting : {_count}. Motief : {_error}",
+          "retry": "De vernieuwing hervatten",
+          "retried": "De serveerster heeft de vernieuwing toegepast.",
+          "failed": "De server weigerde de verlenging opnieuw: {_error}",
+          "none": "Er is geen vernieuwing voor deze service.",
+          "in_progress": "Er is al een herstel in gang voor deze dienst."
+        }
       },
       "configoptions": {
         "btn": "Service opties",
@@ -435,7 +445,8 @@
         "success": "De service is succesvol opgeleverd",
         "in_queue": "De levering van de service staat al in de wachtrij",
         "reinstall": "De service wordt opnieuw geleverd",
-        "not_pending": "De service wacht niet op levering"
+        "not_pending": "De service wacht niet op levering",
+        "terminated": "{_id}-service is voltooid: activeer het opnieuw voordat u deze lijn levert, of betaal de klant terug."
       },
       "suspend": {
         "btn": "Hangen",
@@ -468,7 +479,8 @@
         "reason": "Reden van annulering",
         "success": "De dienst is succesvol geannuleerd",
         "delivery": "Annuleer de levering van de service",
-        "pending": "De service is in afwachting van levering. Als u annuleert, wordt het niet geleverd."
+        "pending": "De service is in afwachting van levering. Als u annuleert, wordt het niet geleverd.",
+        "paid_invoice": "De factuur {_number} blijft betaald: de terugbetaling van de klant of het hebben ervan is nog te doen."
       },
       "uncancel": {
         "success": "De service is met succes hersteld"

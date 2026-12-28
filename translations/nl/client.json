@@ -13,6 +13,8 @@
     "pay_with_balance": "Een deel van de factuur betalen met het saldo",
     "pay": "Betaal de rekening",
     "invoice_not_payable": "Deze factuur kan niet betaald worden",
+    "period_already_paid": "Deze factuur wordt geannuleerd: de periode van uw dienst is al betaald op een andere factuur.",
+    "period_already_paid_upgrade": "Deze factuur wordt geannuleerd: de periode van uw dienst is al betaald op een andere factuur.",
     "thank": "Bedankt voor uw betaling",
     "thankmessage": "Als u vragen heeft, aarzel dan niet om contact met ons op te nemen.",
     "details": "Factuurgegevens",
@@ -50,7 +52,10 @@
       "title": "Krediet",
       "balance_not_enough": "Het saldo is niet voldoende om het aan de factuur toe te voegen.",
       "disabled": "Betaling per saldo is uitgeschakeld.",
-      "exceeds_total": "Het gebruikte saldo overschrijdt het factuurtotaal."
+      "exceeds_total": "Het gebruikte saldo overschrijdt het factuurtotaal.",
+      "returned": "de annulering van de factuur {_number}",
+      "full_only": "Deze factuur wordt uitgegeven: het saldo kan het alleen in zijn geheel betalen.",
+      "currency_mismatch": "Het saldo kan slechts één factuur in de valuta van de winkel betalen."
     },
     "credit_notes": "Activa",
     "credit_note_number": "Kredietnummer",

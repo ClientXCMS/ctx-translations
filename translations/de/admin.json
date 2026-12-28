@@ -88,6 +88,7 @@
     "subheading": "Willkommen auf dem Admin-Dashboard",
     "monthly_usage": "Kumulierter Verbrauch des Monats",
     "notification_error": "In den letzten 24 Stunden ist beim Senden von E-Mails ein Fehler aufgetreten. Fehler: {_message}",
+    "stripe_webhook_secret": "Speichern Sie das Webhook-Geheimnis Ihres Stripe-Kontos in den Gateway-Einstellungen: Ohne es werden Stripe-Zahlungen nicht automatisch bestätigt.",
     "cron_never_executed": "Der Taskplaner scheint nie ausgeführt worden zu sein. Überprüfen Sie die Cron-Job-Konfiguration.",
     "cron_inactive_since": "Der Aufgabenplaner antwortet ab dem {_date} nicht mehr. Überprüfen Sie, ob die cron-Aufgabe jede Minute ausgeführt wird.",
     "cron_task_failed": "Die geplante Aufgabe „{_task}“ hat den {_date} versagt. Fehler: {_message}",
@@ -433,12 +434,17 @@
   },
   "credit_notes": {
     "title": "Vermögenswerte",
+    "credit_note": "haben",
+    "issued": "Emis",
+    "date": "Datum der Emission",
+    "refund_for_invoice": "Auf der Rechnung haben {_number}",
     "issue_credit_note": "Einen Kredit ausstellen",
     "select_invoice": "Wählen Sie eine Rechnung aus",
     "no_invoices": "Für diesen Kunden wurden keine Rechnungen gefunden",
     "choose_invoice": "Bitte wählen Sie eine Rechnung aus, um eine Gutschrift auszustellen",
     "reason": "Grund, es zu haben",
     "amount_exceeds_remaining": "Der Betrag der Gutschrift darf den Restbetrag der Rechnung nicht überschreiten ({_remaining})",
+    "invoice_not_paid": "Ein Vermögen kreditiert das Guthaben des Kunden: Es kann nur auf einer bezahlten Rechnung ausgestellt werden.",
     "subheading": "Hier ist die Liste aller Assets des Systems",
     "fund_reason": "Ausgegeben haben für einen Kundengrundzusatz: {_number}",
     "created_success": "Die Gutschrift wurde erfolgreich ausgestellt",
@@ -459,7 +465,7 @@
       "total": "Gesamtsumme inklusive Steuern",
       "by_currency": "Detailliert nach Währung"
     },
-    "delete_balance_warning": "Durch das Löschen einer Gutschrift ändert sich nicht das Guthaben des Kunden.",
+    "delete_balance_warning": "Die Löschung einer Habe ändert nicht das Guthaben des Kunden und der Betrag kann nicht wieder gutgeschrieben werden.",
     "amount": "Betrag",
     "deleted_success": "Gutschrift {_number} wurde erfolgreich gelöscht."
   },
@@ -551,12 +557,14 @@
           "draft_invoice": "Rechnungsentwurf",
           "send_invoice": "Rechnung gesendet",
           "paid_invoice": "Zahlung bestätigt",
+          "payment_mismatch": "Nicht angewendete Zahlung, deren Betrag oder Währung von der Rechnung abweicht: zu überprüfen",
           "failed_invoice": "Zahlung fehlgeschlagen",
           "pending_invoice": "Zahlung ausstehend",
           "add_line": "Position hinzugefügt",
           "remove_line": "Position entfernt",
           "delete_invoice": "Rechnung gelöscht",
-          "update_balance": "Guthaben aktualisiert"
+          "update_balance": "Guthaben aktualisiert",
+          "delivery_refused": "Nicht gelieferte bezahlte Linie: Der Service ist abgeschlossen. Aktivieren Sie ihn erneut und liefern Sie die Linie oder erstatten Sie den Kunden"
         }
       },
       "fulfillment": {

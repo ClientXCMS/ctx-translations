@@ -305,7 +305,7 @@
       "address": "Indirizzo IP",
       "port": "Porto",
       "type": "Tipo di server",
-      "credentials_required": "Per cambiare l'indirizzo o il nome dell'host di questo server, inserisci nuovamente l'ID e la password: quelli registrati non vengono mai inviati a un'altra destinazione.",
+      "credentials_required": "Per modificare l'indirizzo, il nome dell'host, la porta o il tipo di server, inserisci nuovamente l'ID e la password: i dati salvati non verranno mai inviati a un'altra destinazione.",
       "show": {
         "title": "Foglio server {_name}",
         "subheading": "Di seguito sono riportate le informazioni relative a questo server creato il {_date}"
@@ -410,7 +410,15 @@
         "btn2": "Emettere la fattura",
         "remove": "Prelievo fattura",
         "removed": "La fattura è stata ritirata con successo",
-        "fromexistinginvoice": "Aggiungere a una fattura in sospeso esistente"
+        "fromexistinginvoice": "Aggiungere a una fattura in sospeso esistente",
+        "refused": {
+          "title": "Rinnovo rifiutato dal server",
+          "reason": "Ultima risposta a {_date}, aggiornamenti in attesa: {_count}. Motivo: {_error}",
+          "retry": "Rilanciare il rinnovo",
+          "failed": "Il server ha rifiutato di nuovo il rinnovo: {_error}",
+          "none": "Nessun rinnovo da riavviare per questo servizio.",
+          "in_progress": "Un rilancio è già in corso per questo servizio."
+        }
       },
       "configoptions": {
         "btn": "Opzioni di servizio",
@@ -435,7 +443,8 @@
         "success": "Il servizio è stato erogato con successo",
         "in_queue": "La consegna del servizio è già in coda",
         "reinstall": "Il servizio verrà nuovamente erogato",
-        "not_pending": "Il servizio non è in attesa di consegna"
+        "not_pending": "Il servizio non è in attesa di consegna",
+        "terminated": "Il servizio n. {_id} è terminato: riattivalo prima di consegnare questa linea, o rimborsare il cliente."
       },
       "suspend": {
         "btn": "Appendere",
@@ -468,7 +477,8 @@
         "reason": "Motivo della cancellazione",
         "success": "Il servizio è stato annullato con successo",
         "delivery": "Annullare la consegna del servizio",
-        "pending": "Il servizio è in attesa di consegna. Se annulli, non verrà consegnato."
+        "pending": "Il servizio è in attesa di consegna. Se annulli, non verrà consegnato.",
+        "paid_invoice": "La fattura {_number} rimane pagata: il rimborso del cliente o l'avere resta da fare."
       },
       "uncancel": {
         "success": "Il servizio è stato ripristinato con successo"

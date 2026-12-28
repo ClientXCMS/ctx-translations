@@ -1,4 +1,10 @@
 {
+  "service_nature": {
+    "label": "naturaleza del servicio",
+    "online": "Servicio en línea",
+    "human": "Prestaciones aseguradas por una persona",
+    "help": "IVA de un particular en el extranjero: la de su país para un servicio en línea o formación a distancia (ninguna fuera de la Unión Europea), la de su tienda para una prestación (resolución de problemas, instalación, formación en el lugar)."
+  },
   "admin": {
     "upgrades": {
       "title": "Mejoras en el servicio",
@@ -11,6 +17,18 @@
       "success": "La configuración de facturación se ha guardado correctamente.",
       "webhookoncheckout": "Webhook al finalizar la compra",
       "tax": "Gestión del IVA",
+      "vat_rates": {
+        "country": "País (código de dos letras)",
+        "rate": "Porcentaje (en porcentaje)",
+        "from": "Fecha de efecto",
+        "source": "fuente",
+        "unlisted": "Tasa fuera de la Unión Europea (en %)",
+        "unlisted_help": "Para clientes fuera de la Unión Europea, incluido el Reino Unido y Suiza. Deje vacío para no cobrar el IVA: el número de IVA más alto de su empresa debe ser el de un Estado miembro.",
+        "in_force": "Tarifas en vigor por país",
+        "corrections": "Corregir o agregar una tasa",
+        "corrections_help": "Para un mismo país, la tasa cuya fecha de efecto es la más reciente se aplica, a partir del día indicado. Vaya una línea para retirarla. Regístrate para obtener nuevas líneas. Las facturas ya creadas mantienen su tasa.",
+        "field_of_line": "{_field}, línea {_line}"
+      },
       "fields": {
         "store_vat_enabled": "Activar el IVA",
         "customermustbeconfirmed": "El cliente debe ser confirmado para realizar el pedido",
@@ -30,9 +48,10 @@
           "delete": "Borrar",
           "cancel": "Cancelar"
         },
-        "vat_default_country": "País predeterminado para el IVA",
+        "store_fixed_vat_rate": "Tasa de IVA fija (en %)",
         "rates": {
           "title": "Tipo de IVA",
+          "help": "Las reglas se aplican en este orden: la tasa del cliente (metadatos vat_percent), su exención (metadatos vat_disabled), la autoliquidación de una empresa de otro Estado miembro cuyo número de IVA es confirmado, la tasa fuera de la Unión Europea, la tasa fija y luego la tasa de su país.",
           "vat_rate_by_country": "Tipo de IVA por país del cliente",
           "vat_rate_fixed": "Tipo fijo de IVA",
           "vat_rate_by_company_country": "Tasa de IVA del país de la empresa pagadora (sin el país del cliente)"

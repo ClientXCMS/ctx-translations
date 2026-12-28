@@ -88,6 +88,7 @@
     "subheading": "Welcome to the Admin Dashboard",
     "monthly_usage": "Cumulative consumption of the month",
     "notification_error": "An error occurred in the last 24 hours on the sending of emails. Error: {_message}",
+    "stripe_webhook_secret": "Save the webhook secret of your Stripe account in the gateway settings: without it, Stripe payments are not automatically confirmed.",
     "cron_never_executed": "Task Scheduler never appears to have run. Check the cron job configuration.",
     "cron_inactive_since": "The Task Scheduler no longer responds from the {_date}. Check that the cron task runs every minute.",
     "cron_task_failed": "The scheduled task “{_task}” failed the {_date}. Error: {_message}",
@@ -433,12 +434,17 @@
   },
   "credit_notes": {
     "title": "Assets",
+    "credit_note": "Having",
+    "issued": "Emily",
+    "date": "Date of emission",
+    "refund_for_invoice": "Have on the bill {_number}",
     "issue_credit_note": "Issue a credit",
     "select_invoice": "Select an invoice",
     "no_invoices": "No invoices found for this customer",
     "choose_invoice": "Please select an invoice to issue a credit note",
     "reason": "Reason to have it",
     "amount_exceeds_remaining": "The amount of the credit cannot exceed the remaining amount of the invoice ({_remaining})",
+    "invoice_not_paid": "A have credits the customer’s balance: it can only be issued on a paid invoice.",
     "subheading": "Here is the list of all system assets",
     "fund_reason": "Have issued for a customer background addition: {_number}",
     "created_success": "The credit note has been successfully issued",
@@ -459,7 +465,7 @@
       "total": "Total including tax",
       "by_currency": "Detail by currency"
     },
-    "delete_balance_warning": "Deleting a credit does not modify the customer's balance.",
+    "delete_balance_warning": "The removal of an owning does not change the customer’s balance and the amount of the owning cannot be credited again.",
     "amount": "Amount",
     "deleted_success": "Credit note {_number} has been successfully deleted."
   },
@@ -551,12 +557,14 @@
           "draft_invoice": "Invoice drafted",
           "send_invoice": "Invoice sent",
           "paid_invoice": "Payment confirmed",
+          "payment_mismatch": "Payment received not applied, its amount or currency differs from the invoice: to check",
           "failed_invoice": "Payment failed",
           "pending_invoice": "Payment pending",
           "add_line": "Line added",
           "remove_line": "Line removed",
           "delete_invoice": "Invoice deleted",
-          "update_balance": "Balance updated"
+          "update_balance": "Balance updated",
+          "delivery_refused": "Pay Line Not Delivered: The service has ended. Reactivate it and then deliver the line, or refund the customer"
         }
       },
       "fulfillment": {

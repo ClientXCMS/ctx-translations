@@ -1,4 +1,10 @@
 {
+  "service_nature": {
+    "label": "De aard van de service",
+    "online": "Service online",
+    "human": "Verzekerd door een persoon",
+    "help": "BTW van een particulier in het buitenland: die van zijn land voor een onlinedienst of een opleiding op afstand (geen buiten de Europese Unie), die van uw winkel voor een prestatie (problemen oplossen, installeren, training ter plaatse)."
+  },
   "admin": {
     "upgrades": {
       "title": "Verbeteringen in de service",
@@ -11,6 +17,18 @@
       "success": "De factureringsinstellingen zijn succesvol opgeslagen.",
       "webhookoncheckout": "Webhook bij het afrekenen",
       "tax": "Btw-beheer",
+      "vat_rates": {
+        "country": "Land (code van twee letters)",
+        "rate": "Het percentage (in %)",
+        "from": "Datum van effect",
+        "source": "bron",
+        "unlisted": "Percentage buiten de Europese Unie (in %)",
+        "unlisted_help": "Voor klanten buiten de Europese Unie, met inbegrip van het Verenigd Koninkrijk en Zwitserland. Laat leeg om geen btw in rekening te brengen: het hogere btw-nummer van uw bedrijf moet dan het btw-nummer van een lidstaat zijn.",
+        "in_force": "Huidige tarieven per land",
+        "corrections": "Een tarief corrigeren of toevoegen",
+        "corrections_help": "Voor hetzelfde land is het tarief met de meest recente inwerkingtreding van toepassing vanaf de aangegeven dag. Leeg een lijn om deze te verwijderen. Registreer om nieuwe lijn te krijgen. Al gecreëerde facturen behouden hun tarief.",
+        "field_of_line": "{_field}, lijn {_line}"
+      },
       "fields": {
         "store_vat_enabled": "Btw activeren",
         "customermustbeconfirmed": "De klant moet worden bevestigd om te bestellen",
@@ -30,9 +48,10 @@
           "delete": "Verwijderen",
           "cancel": "Annuleren"
         },
-        "vat_default_country": "Standaardland voor btw",
+        "store_fixed_vat_rate": "Vaste btw tarief (in %)",
         "rates": {
           "title": "Btw-tarief",
+          "help": "De regels zijn van toepassing in de volgende volgorde: het eigen tarief van de klant (metadata vat_percent), zijn vrijstelling (metadata vat_disabled), de zelfvergoeding van een bedrijf uit een andere lidstaat waarvan het btw-nummer is bevestigd, het tarief buiten de Europese Unie, het vaste tarief en vervolgens het tarief van zijn land.",
           "vat_rate_by_country": "Btw-tarief per land van de klant",
           "vat_rate_fixed": "Vast btw-tarief",
           "vat_rate_by_company_country": "BTW-tarief van het land van de onderneming die betaalt (anders dan het land van de klant)"

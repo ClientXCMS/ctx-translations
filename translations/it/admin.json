@@ -88,6 +88,7 @@
     "subheading": "Benvenuto nella dashboard di amministrazione",
     "monthly_usage": "Consumo cumulativo del mese",
     "notification_error": "Si è verificato un errore nelle ultime 24 ore nell'invio delle email. Errore: {_message}",
+    "stripe_webhook_secret": "Salva il segreto webhook del tuo account Stripe nelle impostazioni del gateway: senza di esso, i pagamenti Stripe non vengono confermati automaticamente.",
     "cron_never_executed": "L'Utilità di pianificazione non sembra mai essere stata eseguita. Controlla la configurazione del lavoro cron.",
     "cron_inactive_since": "Il pianificatore delle attività non risponde più dal {_date}. Assicurarsi che l'attività cron venga eseguita ogni minuto.",
     "cron_task_failed": "L'attività pianificata \"{_task}\" ha fallito il {_date}. Errore: {_message}",
@@ -433,12 +434,17 @@
   },
   "credit_notes": {
     "title": "Attività",
+    "credit_note": "avere",
+    "issued": "emissioni",
+    "date": "Data di emissione",
+    "refund_for_invoice": "Avere sulla fattura {_number}",
     "issue_credit_note": "Emettere un credito",
     "select_invoice": "Seleziona una fattura",
     "no_invoices": "Nessuna fattura trovata per questo cliente",
     "choose_invoice": "Seleziona una fattura per emettere una nota di credito",
     "reason": "Motivo per averlo",
     "amount_exceeds_remaining": "L'importo del credito non può superare l'importo residuo della fattura ({_remaining})",
+    "invoice_not_paid": "Un aver accredita il saldo del cliente: può essere emesso solo su una fattura pagata.",
     "subheading": "Ecco l'elenco di tutti gli asset del sistema",
     "fund_reason": "Avere emesso per un aggiunta di fondo al cliente: {_number}",
     "created_success": "La nota di credito è stata emessa con successo",
@@ -459,7 +465,7 @@
       "total": "Totale IVA inclusa",
       "by_currency": "Dettaglio per valuta"
     },
-    "delete_balance_warning": "L'eliminazione di un credito non modifica il saldo del cliente.",
+    "delete_balance_warning": "La cancellazione di un'avere non modifica il saldo del cliente e il suo importo non potrà essere nuovamente accreditato.",
     "amount": "Importo",
     "deleted_success": "La nota di credito {_number} è stata eliminata con successo."
   },
@@ -551,12 +557,14 @@
           "draft_invoice": "Fattura in bozza",
           "send_invoice": "Fattura inviata",
           "paid_invoice": "Pagamento confermato",
+          "payment_mismatch": "Pagamento ricevuto non applicato, il suo importo o la sua valuta differisce dalla fattura: da verificare",
           "failed_invoice": "Pagamento fallito",
           "pending_invoice": "Pagamento in attesa",
           "add_line": "Riga aggiunta",
           "remove_line": "Riga rimossa",
           "delete_invoice": "Fattura eliminata",
-          "update_balance": "Saldo aggiornato"
+          "update_balance": "Saldo aggiornato",
+          "delivery_refused": "Linea pagata non consegnata: il servizio è finito. riattivalo e poi consegnare la linea, o rimborsare il cliente"
         }
       },
       "fulfillment": {

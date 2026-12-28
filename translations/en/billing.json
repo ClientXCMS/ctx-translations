@@ -1,4 +1,10 @@
 {
+  "service_nature": {
+    "label": "Nature of Service",
+    "online": "Service on line",
+    "human": "Provision provided by one person",
+    "help": "VAT of an individual abroad: that of his or her country for an online service or distance training (no outside the European Union), that of your store for a service (discovery, installation, training on site)."
+  },
   "admin": {
     "upgrades": {
       "title": "Service Improvements",
@@ -11,6 +17,18 @@
       "success": "The billing settings have been saved successfully.",
       "webhookoncheckout": "Webhook at checkout",
       "tax": "VAT management",
+      "vat_rates": {
+        "country": "Country (two letter code)",
+        "rate": "The rate (in percent)",
+        "from": "Date of effect",
+        "source": "Source of",
+        "unlisted": "Out of the European Union (in %)",
+        "unlisted_help": "For customers outside the European Union, including the UK and Switzerland. Leave empty to avoid charging them VAT: your company's higher VAT number must then be that of a Member State.",
+        "in_force": "Current rates by country",
+        "corrections": "Correct or add a rate",
+        "corrections_help": "For the same country, the rate with the most recent effective date applies, from the date indicated. Empty a line to remove it. Register to get new lines. The bills already created retain their rate.",
+        "field_of_line": "{_field}, line {_line}"
+      },
       "fields": {
         "store_vat_enabled": "Activate VAT",
         "customermustbeconfirmed": "Customer must be confirmed to order",
@@ -30,9 +48,10 @@
           "delete": "Delete",
           "cancel": "Cancel"
         },
-        "vat_default_country": "Default country for VAT",
+        "store_fixed_vat_rate": "Fixed rate of VAT (in %)",
         "rates": {
           "title": "VAT rate",
+          "help": "The rules apply in this order: the customer’s own rate (metadata vat_percent), his exemption (metadata vat_disabled), the self-transaction of a company from another Member State whose VAT number is confirmed, the non-EU rate, the fixed rate, then the country’s rate.",
           "vat_rate_by_country": "VAT rate by customer's country",
           "vat_rate_fixed": "Fixed VAT rate",
           "vat_rate_by_company_country": "VAT rate of the country of the paying company (unless the country of the customer)"

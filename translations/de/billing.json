@@ -1,4 +1,10 @@
 {
+  "service_nature": {
+    "label": "Natur des Dienstes",
+    "online": "Service online",
+    "human": "Leistung von einer Person gewährt",
+    "help": "Mehrwertsteuer eines Einzelpersonen im Ausland: die des Landes für einen Online-Dienst oder eine Fernunterricht (keine außerhalb der Europäischen Union), die Ihres Shops für eine Leistung (Lösung, Installation, Schulungen vor Ort)."
+  },
   "admin": {
     "upgrades": {
       "title": "Service-Verbesserungen",
@@ -11,6 +17,18 @@
       "success": "Die Abrechnungseinstellungen wurden erfolgreich gespeichert.",
       "webhookoncheckout": "Webhook an der Kasse",
       "tax": "Verwaltung der Mehrwertsteuer",
+      "vat_rates": {
+        "country": "Land (Zwei Buchstaben Code)",
+        "rate": "Die Rate (in Prozent)",
+        "from": "Datum der Wirkung",
+        "source": "Quelle",
+        "unlisted": "Anteil außerhalb der Europäischen Union (in %)",
+        "unlisted_help": "Für Kunden außerhalb der Europäischen Union, einschließlich des Vereinigten Königreichs und der Schweiz. Bleiben Sie leer, um keine Mehrwertsteuer zu erheben: Die höhere Mehrwertsteuer-Nummer Ihres Unternehmens muss dann die eines Mitgliedstaats sein.",
+        "in_force": "Aktuelle Rate nach Land",
+        "corrections": "Korrigieren oder Hinzufügen einer Rate",
+        "corrections_help": "Für das gleiche Land gilt der zuletzt gültige Zinssatz ab dem angegebenen Tag. Leere eine Zeile, um sie zu entfernen. Registriere, um neue Zeilen zu erhalten. Bereits erstellte Rechnungen behalten ihren Zinssatz.",
+        "field_of_line": "{_field}, Linie {_line}"
+      },
       "fields": {
         "store_vat_enabled": "Mehrwertsteuer aktivieren",
         "customermustbeconfirmed": "Der Kunde muss für die Bestellung bestätigt werden",
@@ -30,9 +48,10 @@
           "delete": "Löschen",
           "cancel": "Abbrechen"
         },
-        "vat_default_country": "Standardland für die Mehrwertsteuer",
+        "store_fixed_vat_rate": "Fixierter Mehrwertsteuersatz (in %)",
         "rates": {
           "title": "Mehrwertsteuersatz",
+          "help": "Die Regeln gelten in der folgenden Reihenfolge: der Eigenzinssatz des Kunden (Metadaten vat_percent), seine Steuerbefreiung (Metadaten vat_disabled), die Selbstabrechnung eines Unternehmens aus einem anderen Mitgliedstaat, dessen MwSt-Nummer bestätigt wurde, der außerhalb der Europäischen Union ermittelte Zinssatz, der festen Zinssatz und dann der Zinssatz seines Landes.",
           "vat_rate_by_country": "Mehrwertsteuersatz nach Land des Kunden",
           "vat_rate_fixed": "Fester Mehrwertsteuersatz",
           "vat_rate_by_company_country": "Mehrwertsteuersatz des Landes des bezahlenden Unternehmens (außer dem Land des Kunden)"

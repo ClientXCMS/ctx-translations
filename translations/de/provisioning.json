@@ -305,7 +305,7 @@
       "address": "IP-Adresse",
       "port": "Port",
       "type": "Server-Typ",
-      "credentials_required": "Um die Adresse oder den Hostname dieses Servers zu ändern, geben Sie die Kennung und das Passwort erneut ein: Die gespeicherten Daten werden niemals an einen anderen Zielort gesendet.",
+      "credentials_required": "Um die Adresse, den Hostname, den Port oder den Typ dieses Servers zu ändern, geben Sie die Kennung und das Passwort erneut ein: Die gespeicherten Daten werden niemals an ein anderes Ziel gesendet.",
       "show": {
         "title": "Server-Blatt {_name}",
         "subheading": "Hier sind die Informationen zu diesem Server, der am {_date} erstellt wurde:"
@@ -410,7 +410,17 @@
         "btn2": "Stellen Sie die Rechnung aus",
         "remove": "Rechnung zurückziehen",
         "removed": "Die Rechnung wurde erfolgreich zurückgezogen",
-        "fromexistinginvoice": "Zu einer vorhandenen ausstehenden Rechnung hinzufügen"
+        "fromexistinginvoice": "Zu einer vorhandenen ausstehenden Rechnung hinzufügen",
+        "refused": {
+          "title": "Verlängerung vom Server abgelehnt",
+          "help": "Der Kunde hat bezahlt und das Ablaufdatum wurde hier weitergeleitet, aber der Server hat die Verlängerung nicht angewendet. Neustart ruft den Server erneut an, ohne neue Rechnung und ohne Änderung des Ablaufdatums.",
+          "reason": "Letzte Antwort auf {_date}, Erneuerungen in Erwartung: {_count}. Motiv: {_error}",
+          "retry": "Die Erneuerung neu starten",
+          "retried": "Der Kellner hat die Erneuerung angewendet.",
+          "failed": "Der Server lehnte die Verlängerung erneut ab: {_error}",
+          "none": "Keine Erneuerung für diesen Service.",
+          "in_progress": "Ein Wiederaufbau für diesen Service ist bereits im Gange."
+        }
       },
       "configoptions": {
         "btn": "Service-Optionen",
@@ -435,7 +445,8 @@
         "success": "Der Service wurde erfolgreich erbracht",
         "in_queue": "Die Servicelieferung befindet sich bereits in der Warteschlange",
         "reinstall": "Der Service wird erneut erbracht",
-        "not_pending": "Der Service wartet nicht auf die Lieferung"
+        "not_pending": "Der Service wartet nicht auf die Lieferung",
+        "terminated": "Der {_id}-Service ist abgeschlossen: Aktivieren Sie ihn erneut, bevor Sie diese Linie liefern, oder erstatten Sie dem Kunden."
       },
       "suspend": {
         "btn": "Hängen",
@@ -468,7 +479,8 @@
         "reason": "Grund für die Stornierung",
         "success": "Der Dienst wurde erfolgreich gekündigt",
         "delivery": "Lieferung des Dienstes stornieren",
-        "pending": "Der Service wartet auf die Lieferung. Wenn Sie stornieren, wird er nicht geliefert."
+        "pending": "Der Service wartet auf die Lieferung. Wenn Sie stornieren, wird er nicht geliefert.",
+        "paid_invoice": "Die Rechnung {_number} bleibt bezahlt: die Rückerstattung des Kunden oder die Rückerstattung des Kunden."
       },
       "uncancel": {
         "success": "Der Dienst wurde erfolgreich wiederhergestellt"

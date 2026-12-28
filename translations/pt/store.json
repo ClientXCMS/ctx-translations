@@ -41,6 +41,7 @@
     "gateway_not_found": "Método de pagamento não encontrado",
     "email_must_be_verified": "Você deve confirmar sua conta para fazer um pedido",
     "wrong_payment": "Algo deu errado com seu pagamento",
+    "payment_awaiting_confirmation": "O PayPal recebeu o seu pagamento e ainda precisa confirmá-lo.Não pague mais uma vez: nossa equipe irá pagar a conta assim que for confirmada.",
     "success": "Seu pedido foi realizado com sucesso",
     "choose_payment_method": "Meios de pagamento registrados",
     "payment_method_not_found": "Método de pagamento não encontrado",
@@ -67,7 +68,8 @@
     "summary_description": "Verifique seu pedido",
     "billing": "Facturação",
     "recurring_payment": "Pagamento recorrente",
-    "onetime_payment": "Pagamento único"
+    "onetime_payment": "Pagamento único",
+    "password_kept": "Uma senha já está registrada. Deixe o campo vazio para mantê-lo."
   },
   "mustpopular": "Mais popular",
   "qty": "Quantidade",

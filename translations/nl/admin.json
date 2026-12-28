@@ -88,6 +88,7 @@
     "subheading": "Welkom op het beheerdersdashboard",
     "monthly_usage": "Cumulatief verbruik van de maand",
     "notification_error": "In de afgelopen 24 uur is er een fout opgetreden bij het verzenden van e-mails. Fout: {_message}",
+    "stripe_webhook_secret": "Bewaar het webhook-geheim van je Stripe-account in de gateway-instellingen: zonder hem worden Stripe-betalingen niet automatisch bevestigd.",
     "cron_never_executed": "Taakplanner lijkt nooit te zijn uitgevoerd. Controleer de cronjob-configuratie.",
     "cron_inactive_since": "De taakplanner reageert niet meer vanaf {_date}. Controleer of de taak cron elke minuut wordt uitgevoerd.",
     "cron_task_failed": "De geplande taak “{_task}” mislukt de {_date}. Fout: {_message}",
@@ -433,12 +434,17 @@
   },
   "credit_notes": {
     "title": "Activa",
+    "credit_note": "hebben",
+    "issued": "uitgegeven",
+    "date": "Datum van uitzending",
+    "refund_for_invoice": "Heb op de factuur {_number}",
     "issue_credit_note": "Geef een krediet uit",
     "select_invoice": "Selecteer een factuur",
     "no_invoices": "Geen facturen gevonden voor deze klant",
     "choose_invoice": "Selecteer een factuur om een ​​creditnota uit te geven",
     "reason": "Reden om het te hebben",
     "amount_exceeds_remaining": "Het bedrag van het tegoed kan niet hoger zijn dan het resterende bedrag van de factuur ({_remaining})",
+    "invoice_not_paid": "Het saldo van de klant kan alleen worden uitgegeven op een betaalde factuur.",
     "subheading": "Hier is de lijst met alle systeemactiva",
     "fund_reason": "Uitgegeven voor een achtergrondtoevoeging aan de klant: {_number}",
     "created_success": "De creditnota is succesvol uitgegeven",
@@ -459,7 +465,7 @@
       "total": "Totaal inclusief belasting",
       "by_currency": "Detail per valuta"
     },
-    "delete_balance_warning": "Het verwijderen van een tegoed heeft geen invloed op het saldo van de klant.",
+    "delete_balance_warning": "Het verwijderen van een hebben verandert niet het saldo van de klant en het bedrag kan niet opnieuw worden gecrediteerd.",
     "amount": "Bedrag",
     "deleted_success": "Creditnota {_number} is succesvol verwijderd."
   },
@@ -551,12 +557,14 @@
           "draft_invoice": "Factuur in concept",
           "send_invoice": "Factuur verzonden",
           "paid_invoice": "Betaling bevestigd",
+          "payment_mismatch": "Niet toegepaste ontvangen betaling, het bedrag of de valuta verschilt van de factuur: te controleren",
           "failed_invoice": "Betaling mislukt",
           "pending_invoice": "Betaling in behandeling",
           "add_line": "Regel toegevoegd",
           "remove_line": "Regel verwijderd",
           "delete_invoice": "Factuur verwijderd",
-          "update_balance": "Saldo bijgewerkt"
+          "update_balance": "Saldo bijgewerkt",
+          "delivery_refused": "Niet geleverde betaalde lijn: de service is beëindigd. activeer de lijn opnieuw en lever de lijn of betaal de klant terug"
         }
       },
       "fulfillment": {

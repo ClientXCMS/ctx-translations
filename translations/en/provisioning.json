@@ -305,7 +305,7 @@
       "address": "IP address",
       "port": "Port",
       "type": "Server Type",
-      "credentials_required": "To change the address or host name of that server, enter the ID and password again: those saved are never sent to another destination.",
+      "credentials_required": "To change the address, host name, port, or type of that server, enter the ID and password again: those saved are never sent to another destination.",
       "show": {
         "title": "Server Sheet {_name}",
         "subheading": "Here is the information related to this server created on {_date}"
@@ -410,7 +410,17 @@
         "btn2": "Issue the invoice",
         "remove": "Withdraw invoice",
         "removed": "The invoice has been successfully withdrawn",
-        "fromexistinginvoice": "Add to an existing pending invoice"
+        "fromexistinginvoice": "Add to an existing pending invoice",
+        "refused": {
+          "title": "Renewal refused by the server",
+          "help": "The client paid and the expiration date was forwarded here, but the server did not apply the renewal.Restart calls the server again, without new invoice and without changing the expiration date.",
+          "reason": "Last reply the {_date}, renewal pending: {_count}. Motive: {_error}",
+          "retry": "Restart the renewal",
+          "retried": "The server applied the renewal.",
+          "failed": "The server refused renewal again: {_error}",
+          "none": "There is no renewal for this service.",
+          "in_progress": "A resumption is already underway for this service."
+        }
       },
       "configoptions": {
         "btn": "Service Options",
@@ -435,7 +445,8 @@
         "success": "The service was successfully delivered",
         "in_queue": "Service delivery is already in the queue",
         "reinstall": "The service will be delivered again",
-        "not_pending": "The service is not waiting for delivery"
+        "not_pending": "The service is not waiting for delivery",
+        "terminated": "{_id} service is completed: reactivate it before delivering this line, or refund the customer."
       },
       "suspend": {
         "btn": "Suspend",
@@ -468,7 +479,8 @@
         "reason": "Reason for cancellation",
         "success": "The service was successfully cancelled",
         "delivery": "Cancel the delivery of the service",
-        "pending": "The service is pending delivery. If you cancel, it will not be delivered."
+        "pending": "The service is pending delivery. If you cancel, it will not be delivered.",
+        "paid_invoice": "The {_number} bill remains paid: the refund of the customer or having it remains to be done."
       },
       "uncancel": {
         "success": "The service has been successfully restored"

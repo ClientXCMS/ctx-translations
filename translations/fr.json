@@ -151,6 +151,7 @@
       "subheading": "Bienvenue sur le tableau de bord de l'administration",
       "monthly_usage": "Consommation cumulée du mois",
       "notification_error": "Une erreur est survenue dans les dernières 24 heures sur l'envoi de mail. Erreur : {_message}",
+      "stripe_webhook_secret": "Enregistrez le secret de webhook de votre compte Stripe dans les réglages de la passerelle : sans lui, les paiements Stripe ne sont pas confirmés automatiquement.",
       "cron_never_executed": "Le planificateur de tâches ne semble jamais avoir été exécuté. Vérifiez la configuration de la tâche cron.",
       "cron_inactive_since": "Le planificateur de tâches ne répond plus depuis le {_date}. Vérifiez que la tâche cron s’exécute chaque minute.",
       "cron_task_failed": "La tâche planifiée « {_task} » a échoué le {_date}. Erreur : {_message}",
@@ -496,12 +497,17 @@
     },
     "credit_notes": {
       "title": "Avoirs",
+      "credit_note": "Avoir",
+      "issued": "Émis",
+      "date": "Date d'émission",
+      "refund_for_invoice": "Avoir sur la facture {_number}",
       "issue_credit_note": "Émettre un avoir",
       "select_invoice": "Sélectionner une facture",
       "no_invoices": "Aucune facture trouvée pour ce client",
       "choose_invoice": "Veuillez sélectionner une facture pour émettre un avoir",
       "reason": "Raison de l'avoir",
       "amount_exceeds_remaining": "Le montant de l'avoir ne peut pas dépasser le montant restant de la facture ({_remaining})",
+      "invoice_not_paid": "Un avoir crédite le solde du client : il ne peut être émis que sur une facture payée.",
       "subheading": "Voici la liste de tous les avoirs du système",
       "fund_reason": "Avoir émis pour un ajout de fond au client : {_number}",
       "created_success": "L'avoir a été émis avec succès",
@@ -522,7 +528,7 @@
         "total": "Total TTC",
         "by_currency": "Détail par devise"
       },
-      "delete_balance_warning": "La suppression d’un avoir ne modifie pas le solde du client.",
+      "delete_balance_warning": "La suppression d’un avoir ne modifie pas le solde du client et son montant ne pourra pas être crédité à nouveau.",
       "amount": "Montant",
       "deleted_success": "L'avoir {_number} a été supprimé avec succès."
     },
@@ -614,12 +620,14 @@
             "draft_invoice": "Facture en brouillon",
             "send_invoice": "Facture envoyée",
             "paid_invoice": "Paiement confirmé",
+            "payment_mismatch": "Paiement reçu non appliqué, son montant ou sa devise diffère de la facture : à vérifier",
             "failed_invoice": "Paiement échoué",
             "pending_invoice": "Paiement en attente",
             "add_line": "Ligne ajoutée",
             "remove_line": "Ligne supprimée",
             "delete_invoice": "Facture supprimée",
-            "update_balance": "Solde mis à jour"
+            "update_balance": "Solde mis à jour",
+            "delivery_refused": "Ligne payée non livrée : le service est terminé. Réactivez-le puis livrez la ligne, ou remboursez le client"
           }
         },
         "fulfillment": {
@@ -954,6 +962,10 @@
   "lang.fr.auth": {
     "failed": "Ces identifiants ne correspondent pas à nos enregistrements.",
     "password": "Le mot de passe est incorrect",
+    "captcha": {
+      "invalid": "La vérification anti-robot n'a pas abouti. Recommencez-la, puis renvoyez le formulaire.",
+      "unavailable": "Le service de vérification anti-robot ne répond pas pour le moment. Réessayez dans quelques instants."
+    },
     "throttle": "Tentatives de connexion trop nombreuses. Veuillez essayer de nouveau dans {_seconds} secondes.",
     "signed_in_as": "Connecté en tant que",
     "login": {
@@ -1054,6 +1066,12 @@
     }
   },
   "lang.fr.billing": {
+    "service_nature": {
+      "label": "Nature du service",
+      "online": "Service en ligne",
+      "human": "Prestation assurée par une personne",
+      "help": "TVA d'un particulier à l'étranger : celle de son pays pour un service en ligne ou une formation à distance (aucune hors de l'Union européenne), celle de votre boutique pour une prestation (dépannage, installation, formation sur place)."
+    },
     "admin": {
       "upgrades": {
         "title": "Améliorations des services",
@@ -1066,6 +1084,18 @@
         "success": "Les paramètres de facturation ont été enregistrés avec succès.",
         "webhookoncheckout": "Webhook au checkout",
         "tax": "Gestion de la TVA",
+        "vat_rates": {
+          "country": "Pays (code à deux lettres)",
+          "rate": "Taux (en %)",
+          "from": "Date d'effet",
+          "source": "Source",
+          "unlisted": "Taux hors de l'Union européenne (en %)",
+          "unlisted_help": "Pour les clients hors de l'Union européenne, Royaume-Uni et Suisse compris. Laissez vide pour ne pas leur facturer de TVA : le numéro de TVA de votre entreprise, plus haut, doit alors être celui d'un État membre. Sans ce numéro, ils paient votre taux fixe ou, à défaut, 20 %.",
+          "in_force": "Taux en vigueur aujourd'hui, par pays",
+          "corrections": "Corriger ou ajouter un taux",
+          "corrections_help": "Pour un même pays, le taux dont la date d'effet est la plus récente s'applique, dès le jour indiqué. Videz une ligne pour la retirer. Enregistrez pour obtenir de nouvelles lignes. Les factures déjà créées gardent leur taux.",
+          "field_of_line": "{_field}, ligne {_line}"
+        },
         "fields": {
           "store_vat_enabled": "Activer la TVA",
           "customermustbeconfirmed": "Le client doit être confirmé pour commander",
@@ -1085,9 +1115,10 @@
             "delete": "Supprimer",
             "cancel": "Annuler"
           },
-          "vat_default_country": "Pays par défaut pour la TVA",
+          "store_fixed_vat_rate": "Taux de TVA fixe (en %)",
           "rates": {
             "title": "Taux de TVA",
+            "help": "Les règles s’appliquent dans cet ordre : le taux propre du client (métadonnée vat_percent), son exonération (métadonnée vat_disabled), l’autoliquidation d’une entreprise d’un autre État membre dont le numéro de TVA est confirmé, le taux hors de l’Union européenne, le taux fixe, puis le taux de son pays. Le taux fixe convient tant que vos ventes en ligne aux particuliers des autres États membres restent sous 10 000 € par an. Les factures déjà émises ne changent pas.",
             "vat_rate_by_country": "Taux de TVA par pays du client",
             "vat_rate_fixed": "Taux de TVA fixe",
             "vat_rate_by_company_country": "Taux de TVA du pays de l'entreprise payante (sinon pays du client)"
@@ -1145,6 +1176,8 @@
       "pay_with_balance": "Payer une partie de la facture avec le solde",
       "pay": "Payer la facture",
       "invoice_not_payable": "Cette facture ne peut pas être payée",
+      "period_already_paid": "Cette facture est annulée : la période de votre service est déjà payée sur une autre facture.",
+      "period_already_paid_upgrade": "Cette facture est annulée : la période de votre service est déjà payée sur une autre facture. Pour améliorer votre service, faites une nouvelle demande depuis sa page.",
       "thank": "Merci pour votre paiement",
       "thankmessage": "Si vous avez des questions, n'hésitez pas à nous contacter.",
       "details": "Détails de la facture",
@@ -1182,7 +1215,10 @@
         "title": "Crédit",
         "balance_not_enough": "Le solde n'est pas suffisant pour l'ajouter à la facture.",
         "disabled": "Le paiement par solde est désactivé.",
-        "exceeds_total": "Le montant du solde utilisé dépasse le total de la facture."
+        "exceeds_total": "Le montant du solde utilisé dépasse le total de la facture.",
+        "returned": "l'annulation de la facture {_number}",
+        "full_only": "Cette facture est émise : le solde ne peut la régler qu'en totalité.",
+        "currency_mismatch": "Le solde ne peut régler qu'une facture dans la devise de la boutique."
       },
       "credit_notes": "Avoirs",
       "credit_note_number": "Numéro d'avoir",
@@ -1642,10 +1678,12 @@
       "vat_number_validated": "Confirmé par VIES le {_date}.",
       "vat_number_unvalidated": "Non confirmé par VIES : le numéro ne détermine pas le pays de l’entreprise.",
       "vat_number_invalid": "Ce numéro de TVA intracommunautaire n’est pas reconnu par le service VIES de la Commission européenne. Vérifiez-le ou laissez le champ vide.",
+      "vat_number_throttled": "Trop de numéros de TVA vérifiés. Réessayez dans {_minutes} minute(s), ou laissez le champ vide.",
       "tax_registration_number": "Identifiant fiscal local",
       "company_country": "Pays de l’entreprise",
       "company_country_help": "Pays dont la TVA s’applique lorsque ce mode est activé. Renseigné automatiquement depuis le numéro de TVA confirmé par VIES ; choisissez un pays pour le forcer, ou laissez vide pour utiliser le pays du numéro confirmé, à défaut celui du compte.",
       "vat_applied": "TVA appliquée : {_country} ({_rate} %)",
+      "reverse_charge": "Vos factures sont émises sans TVA : votre entreprise la déclare elle-même dans son pays (autoliquidation).",
       "tax_subject_status": "Situation fiscale de l’association",
       "tax_subject_status_help": "Cette information détermine si la transaction relève de la facturation électronique ou de l’e-reporting.",
       "tax_status_unknown": "Je ne sais pas encore",
@@ -1769,7 +1807,9 @@
       "credit_note": "Avoir émis",
       "payment": "Encaissement",
       "refund": "Remboursement"
-    }
+    },
+    "reverse_charge": "Autoliquidation : TVA due par le preneur (articles 44 et 196 de la directive 2006/112/CE).",
+    "out_of_scope": "Prestation de services située hors de l’Union européenne, non soumise à la TVA de l’Union."
   },
   "lang.fr.errors": {
     "common": {
@@ -2416,6 +2456,14 @@
       "migrationwarning": "Attention : la base de données n'a pas été migrée. Veuillez exécuter \"php artisan migrate --force --seed\" pour migrer la base de données.",
       "detecteddomain": "Domaine détecté : {_domain}. Assurez-vous que le domaine correspond exactement à celui de votre licence (y compris le sous-domaine le cas échéant).",
       "eula": "En consultant cette page, vous acceptez les termes de la licence CLIENTXCMS disponible sur clientxcms.com/eula."
+    },
+    "setup_secret": {
+      "label": "Code de mise en service",
+      "help": "Pour l'afficher, lancez « php artisan clientxcms{_install}-secret » dans le dossier de CLIENTXCMS sur votre serveur.",
+      "invalid": "Ce code de mise en service est incorrect.",
+      "command": "Code de mise en service à saisir sur la première page de l'installation :",
+      "already_installed": "CLIENTXCMS est déjà installé : aucun code de mise en service n'est nécessaire.",
+      "unreadable": "Le code de mise en service n'a pas pu être créé ou lu : vérifiez que le serveur web et l'utilisateur de la console peuvent tous deux lire et écrire dans le dossier storage de CLIENTXCMS."
     },
     "register": {
       "title": "Inscription",
@@ -3201,7 +3249,7 @@
         "address": "Adresse IP",
         "port": "Port",
         "type": "Type de serveur",
-        "credentials_required": "Pour changer l'adresse ou le nom d'hôte de ce serveur, saisissez à nouveau l'identifiant et le mot de passe : ceux enregistrés ne sont jamais envoyés vers une autre destination.",
+        "credentials_required": "Pour changer l'adresse, le nom d'hôte, le port ou le type de ce serveur, saisissez à nouveau l'identifiant et le mot de passe : ceux enregistrés ne sont jamais envoyés vers une autre destination.",
         "show": {
           "title": "Fiche serveur {_name}",
           "subheading": "Voici les informations liées à ce serveur créé le {_date}"
@@ -3306,7 +3354,17 @@
           "btn2": "Émettre la facture",
           "remove": "Retirer la facture",
           "removed": "La facture a été retirée avec succès",
-          "fromexistinginvoice": "Ajouter sur une facture existante en attente"
+          "fromexistinginvoice": "Ajouter sur une facture existante en attente",
+          "refused": {
+            "title": "Renouvellement refusé par le serveur",
+            "help": "Le client a payé et la date d'expiration a avancé ici, mais le serveur n'a pas appliqué le renouvellement. Relancer appelle de nouveau le serveur, sans nouvelle facture et sans modifier la date d'expiration.",
+            "reason": "Dernière réponse le {_date}, renouvellements en attente : {_count}. Motif : {_error}",
+            "retry": "Relancer le renouvellement",
+            "retried": "Le serveur a appliqué le renouvellement.",
+            "failed": "Le serveur a de nouveau refusé le renouvellement : {_error}",
+            "none": "Aucun renouvellement à relancer pour ce service.",
+            "in_progress": "Une relance est déjà en cours pour ce service."
+          }
         },
         "configoptions": {
           "btn": "Options du service",
@@ -3331,7 +3389,8 @@
           "success": "La livraison du service a été mise en file d'attente avec succès",
           "in_queue": "La livraison du service est déjà en file d'attente",
           "reinstall": "Le service va être livré à nouveau",
-          "not_pending": "Le service n'est pas en attente de livraison"
+          "not_pending": "Le service n'est pas en attente de livraison",
+          "terminated": "Le service n° {_id} est terminé : réactivez-le avant de livrer cette ligne, ou remboursez le client."
         },
         "suspend": {
           "btn": "Suspendre",
@@ -3364,7 +3423,8 @@
           "reason": "Raison de l'annulation",
           "success": "Le service a été annulé avec succès",
           "delivery": "Annuler la livraison du service",
-          "pending": "Le service est en attente de livraison. Si vous annulez, il ne sera pas livré."
+          "pending": "Le service est en attente de livraison. Si vous annulez, il ne sera pas livré.",
+          "paid_invoice": "La facture {_number} reste payée : le remboursement du client ou l’avoir reste à faire."
         },
         "uncancel": {
           "success": "Le service a été restauré avec succès"
@@ -3570,6 +3630,7 @@
       "gateway_not_found": "Moyen de paiement non trouvé",
       "email_must_be_verified": "Vous devez confirmer votre compte pour passer commande",
       "wrong_payment": "Quelque chose s'est mal passé avec votre paiement",
+      "payment_awaiting_confirmation": "PayPal a bien reçu votre paiement et doit encore le confirmer. Ne payez pas une seconde fois : notre équipe réglera cette facture dès la confirmation.",
       "success": "Votre commande a été passée avec succès",
       "choose_payment_method": "Moyens de paiement enregistrés",
       "payment_method_not_found": "Moyen de paiement non trouvé",
@@ -3596,7 +3657,8 @@
       "summary_description": "Vérifiez votre commande",
       "billing": "Facturation",
       "recurring_payment": "Paiement récurrent",
-      "onetime_payment": "Paiement unique"
+      "onetime_payment": "Paiement unique",
+      "password_kept": "Un mot de passe est déjà enregistré. Laissez le champ vide pour le garder."
     },
     "mustpopular": "Les plus populaires",
     "qty": "Quantité",

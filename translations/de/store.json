@@ -41,6 +41,7 @@
     "gateway_not_found": "Zahlungsmethode nicht gefunden",
     "email_must_be_verified": "Sie müssen Ihr Konto bestätigen, um eine Bestellung aufzugeben",
     "wrong_payment": "Bei Ihrer Zahlung ist etwas schief gelaufen",
+    "payment_awaiting_confirmation": "PayPal hat Ihre Zahlung erhalten und muss sie noch bestätigen. Bezahlen Sie nicht zweimal: Unser Team wird diese Rechnung nach der Bestätigung abwickeln.",
     "success": "Ihre Bestellung wurde erfolgreich aufgegeben",
     "choose_payment_method": "Gespeicherte Zahlungsmethoden",
     "payment_method_not_found": "Zahlungsmittel nicht gefunden",
@@ -67,7 +68,8 @@
     "summary_description": "Überprüfen Sie Ihre Bestellung",
     "billing": "Fakturierung",
     "recurring_payment": "Wiederkehrende Zahlung",
-    "onetime_payment": "Einmalige Zahlung"
+    "onetime_payment": "Einmalige Zahlung",
+    "password_kept": "Ein Passwort ist bereits gespeichert. Lassen Sie das Feld leer, um es zu behalten."
   },
   "mustpopular": "Beliebteste",
   "qty": "Menge",
