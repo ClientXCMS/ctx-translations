@@ -447,6 +447,7 @@
     "reason": "Reden om het te hebben",
     "amount_exceeds_remaining": "Het bedrag van het tegoed kan niet hoger zijn dan het resterende bedrag van de factuur ({_remaining})",
     "invoice_not_paid": "Het saldo van de klant kan alleen worden uitgegeven op een betaalde factuur.",
+    "other_currency": "Het saldo van de klant wordt gecrediteerd in {_currency}: het kan niet worden uitgegeven op een factuur in {_invoice_currency}.",
     "subheading": "Hier is de lijst met alle systeemactiva",
     "fund_reason": "Uitgegeven voor een achtergrondtoevoeging aan de klant: {_number}",
     "created_success": "De creditnota is succesvol uitgegeven",
@@ -505,6 +506,9 @@
     "cancelled_at": "Geannuleerd op {_date}",
     "itemcancelled": "Het artikel is succesvol geannuleerd",
     "not_in_pending": "Deze factuur kan niet worden gewijzigd",
+    "changed_meanwhile": "Deze factuur is in de tussentijd veranderd, bijvoorbeeld omdat ze net is betaald.",
+    "paid_stays_paid": "Deze factuur is betaald: het kan niet worden teruggestuurd naar de staat \"{_state}\". Om het geld terug te geven aan de klant, geeft u een ontvangstbewijs uit. Als het is gemarkeerd als per ongeluk betaald, annuleert u het door het leegmaken van de betalingsdatum en wijzigt u de status.",
+    "closed_after_payment": "Deze factuur is betaald en vervolgens geannuleerd of terugbetaald: deze kan niet worden hersteld naar de status \"{_state}\". Om de klant opnieuw te factureren, creëer dan een andere factuur. Als de factuur per ongeluk is geannuleerd, leeg zijn betalingsdatum, bewaar hem en verander zijn status. Er is niets veranderd.",
     "draft": {
       "add": "Een artikel toevoegen",
       "unitprice": "Eenheidsprijs",

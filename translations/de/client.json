@@ -85,6 +85,8 @@
     "set_default": "Als Standard festlegen",
     "manage": "Verwalten",
     "deleted": "Zahlungsmethode entfernt",
+    "deleted_next": "Zahlungsmittel entfernt. Ihre automatischen Verlängerungen verwenden jetzt {_method}.",
+    "deleted_last": "Zahlungsmethode entfernt. Ihre automatischen Verlängerungen haben keine Zahlungsmethode mehr: Fügen Sie eine vor der nächsten Abhebung hinzu.",
     "add_paypal": "Fügen Sie ein PayPal-Konto hinzu",
     "add_method": "Eine Methode hinzufügen",
     "add_method_with": "Eine Methode mit {_method} hinzufügen",

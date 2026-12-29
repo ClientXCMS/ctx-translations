@@ -447,6 +447,7 @@
     "reason": "Motivo per averlo",
     "amount_exceeds_remaining": "L'importo del credito non può superare l'importo residuo della fattura ({_remaining})",
     "invoice_not_paid": "Un aver accredita il saldo del cliente: può essere emesso solo su una fattura pagata.",
+    "other_currency": "Un'avere accredita il saldo del cliente, tenuto in {_currency}: non può essere emesso su una fattura in {_invoice_currency}.",
     "subheading": "Ecco l'elenco di tutti gli asset del sistema",
     "fund_reason": "Avere emesso per un aggiunta di fondo al cliente: {_number}",
     "created_success": "La nota di credito è stata emessa con successo",
@@ -505,6 +506,9 @@
     "cancelled_at": "Annullato il {_date}",
     "itemcancelled": "L'articolo è stato annullato con successo",
     "not_in_pending": "Questa fattura non può essere modificata",
+    "changed_meanwhile": "Questa fattura è cambiata nel frattempo, ad esempio perché è stata appena pagata.",
+    "paid_stays_paid": "Questa fattura è stata pagata: non può tornare allo stato “{_state}”. Per restituire il denaro al cliente, emetti un credito. Se è stata contrassegnata pagata per errore, cancellala svuotando la sua data di pagamento, quindi cambia il suo stato. Niente è stato modificato.",
+    "closed_after_payment": "Questa fattura è stata pagata, quindi annullata o rimborsata: non può essere ripristinata allo stato \"{_state}\". Per rimborsare il cliente, crea un'altra fattura. Se è stata contrassegnata come pagata per errore, svuota la data di pagamento, salva e poi cambia lo stato.",
     "draft": {
       "add": "Aggiungi un articolo",
       "unitprice": "Prezzo unitario",

@@ -85,6 +85,8 @@
     "set_default": "Imposta come predefinito",
     "manage": "Amministrare",
     "deleted": "Metodo di pagamento rimosso",
+    "deleted_next": "Metodo di pagamento rimosso. I tuoi rinnovi automatici utilizzano ora {_method}.",
+    "deleted_last": "Metodo di pagamento rimosso. I tuoi rinnovi automatici non hanno più un metodo di pagamento: aggiungi uno prima del prossimo prelievo.",
     "add_paypal": "Aggiungi un account PayPal",
     "add_method": "Aggiungi un metodo",
     "add_method_with": "Aggiungi un metodo con {_method}",

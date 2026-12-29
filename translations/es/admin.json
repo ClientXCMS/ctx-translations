@@ -447,6 +447,7 @@
     "reason": "Razón para tenerlo",
     "amount_exceeds_remaining": "El monto del crédito no puede exceder el monto restante de la factura ({_remaining})",
     "invoice_not_paid": "Un haber acredita el saldo del cliente: sólo puede ser emitido sobre una factura pagada.",
+    "other_currency": "Un activo acredita el saldo del cliente, mantenido en {_currency}: no se puede emitir en una factura en {_invoice_currency}.",
     "subheading": "Aquí está la lista de todos los activos del sistema.",
     "fund_reason": "Tener emitido para una adición de fondo al cliente: {_number}",
     "created_success": "La nota de crédito ha sido emitida exitosamente.",
@@ -505,6 +506,9 @@
     "cancelled_at": "Anulado el {_date}",
     "itemcancelled": "El artículo se ha cancelado con éxito",
     "not_in_pending": "Esta factura no se puede cambiar",
+    "changed_meanwhile": "Esta factura ha cambiado en el transcurso del tiempo, por ejemplo porque acaba de ser pagada.",
+    "paid_stays_paid": "Esta factura ha sido pagada: no puede volver al estado “{_state}”. Para devolver el dinero al cliente, emita un recibo. Si ha sido marcada pagada por error, cancela la factura al borrar su fecha de pago y luego cambia su estado. Nada se ha modificado.",
+    "closed_after_payment": "Esta factura ha sido pagada y luego cancelada o reembolsada: no puede volver al estado “{_state}”. Para volver a facturar al cliente, crea otra factura. Si fue marcada pagada por error, borra su fecha de pago, guarda y luego cambia su estado.",
     "draft": {
       "add": "Agregar un artículo",
       "unitprice": "Precio por unidad",

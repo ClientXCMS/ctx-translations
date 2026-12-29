@@ -85,6 +85,8 @@
     "set_default": "Set as default",
     "manage": "Manage",
     "deleted": "Payment method removed",
+    "deleted_next": "Your automatic renewals now use {_method}.",
+    "deleted_last": "Your automatic renewals no longer have a payment method: add one before the next collection.",
     "add_paypal": "Add a PayPal account",
     "add_method": "Add a method",
     "add_method_with": "Add a method with {_method}",

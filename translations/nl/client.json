@@ -85,6 +85,8 @@
     "set_default": "Instellen als standaard",
     "manage": "Beheren",
     "deleted": "Betaalmethode verwijderd",
+    "deleted_next": "Uw automatische verlenging maakt nu gebruik van {_method}.",
+    "deleted_last": "Uw automatische verlengingen hebben geen betalingsmethode meer: voeg er een toe voordat u de volgende in rekening brengt.",
     "add_paypal": "Een PayPal-account toevoegen",
     "add_method": "Een methode toevoegen",
     "add_method_with": "Een methode toevoegen met {_method}",

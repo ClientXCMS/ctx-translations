@@ -85,6 +85,8 @@
     "set_default": "Establecer como predeterminado",
     "manage": "Gestionar",
     "deleted": "Método de pago eliminado",
+    "deleted_next": "Modo de pago eliminado. Sus renovaciones automáticas ahora usan {_method}.",
+    "deleted_last": "Modo de pago eliminado. Sus renovaciones automáticas ya no tienen un método de pago: agrega uno antes de la próxima cobranza.",
     "add_paypal": "Añadir una cuenta de PayPal",
     "add_method": "Añadir un método",
     "add_method_with": "Añadir un método con {_method}",
