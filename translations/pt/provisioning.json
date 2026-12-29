@@ -439,7 +439,8 @@
           "no_invoice": "Melhore o serviço sem cobrança"
         },
         "new_product": "Novo produto",
-        "old_product": "Produto antigo"
+        "old_product": "Produto antigo",
+        "included_in_pack": "Este serviço está incluído em um pacote.Só os dias restantes e as eventuais taxas de instalação são cobradas: ajuste o preço do pacote para depois."
       },
       "delivery": {
         "btn": "Entregando o serviço",

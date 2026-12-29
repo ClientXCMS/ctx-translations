@@ -3395,7 +3395,8 @@
             "no_invoice": "Mejorar el servicio sin facturación"
           },
           "new_product": "Producto nuevo",
-          "old_product": "Producto antiguo"
+          "old_product": "Producto antiguo",
+          "included_in_pack": "Sólo se cobran los días restantes y los posibles gastos de instalación: ajuste el precio del paquete para más adelante."
         },
         "delivery": {
           "btn": "Prestación del servicio",

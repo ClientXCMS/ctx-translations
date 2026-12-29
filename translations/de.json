@@ -3395,7 +3395,8 @@
             "no_invoice": "Verbessern Sie den kostenlosen Service"
           },
           "new_product": "Neues Produkt",
-          "old_product": "Altes Produkt"
+          "old_product": "Altes Produkt",
+          "included_in_pack": "Nur die verbleibenden Tage und etwaige Installationsgebühren werden in Rechnung gestellt: Anpassen Sie den Preis des Pakets für später."
         },
         "delivery": {
           "btn": "Den Service bereitstellen",

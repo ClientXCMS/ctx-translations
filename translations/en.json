@@ -3395,7 +3395,8 @@
             "no_invoice": "Improve billless service"
           },
           "new_product": "New product",
-          "old_product": "Old product"
+          "old_product": "Old product",
+          "included_in_pack": "Only the remaining days and any installation fees are charged: adjust the price of the package for later."
         },
         "delivery": {
           "btn": "Delivering the service",

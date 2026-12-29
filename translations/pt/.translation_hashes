@@ -2706,6 +2706,7 @@
     "admin.services.unsuspend.success": "f190912c33a667c258531e06c975ebf1c71dc62be42d35cb3080c4587a87fdc8",
     "admin.services.unsuspend.title": "502efc6782138a606b91e5a983d633a14aa5e9035d8cb2a9b9f6445cda858e60",
     "admin.services.upgrade.btn": "599237acd9e95e5c1eab145022d91a87746b1156ee8dfa09346983e65cd3f33f",
+    "admin.services.upgrade.included_in_pack": "c9b3134354cab8e00c8cac68d2d18256ef1f7cdaf180651f0d55118b0b7137ac",
     "admin.services.upgrade.makeupgrade": "128c490bdce2cddb40f5235d2e26b32f555b9e76a9f243196b79cc888e62f9f1",
     "admin.services.upgrade.new_product": "aa42c3027789b40cfb61520e2ed56c605cf64f2ea9c13677133caf0e9d161404",
     "admin.services.upgrade.old_product": "bb21d27fae0277967896c103f0acb6cd7fd1ff3c1bcf5ae4c2ba0473fa647381",

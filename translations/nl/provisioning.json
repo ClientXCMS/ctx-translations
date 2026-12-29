@@ -439,7 +439,8 @@
           "no_invoice": "Verbeter de facturaire service"
         },
         "new_product": "Nieuw product",
-        "old_product": "Oud product"
+        "old_product": "Oud product",
+        "included_in_pack": "Alleen de resterende dagen en eventuele installatiekosten worden in rekening gebracht: aanpassen van de prijs van het pakket voor later."
       },
       "delivery": {
         "btn": "Het leveren van de service",

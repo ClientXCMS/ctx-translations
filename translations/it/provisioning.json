@@ -439,7 +439,8 @@
           "no_invoice": "Migliora il servizio senza fattura"
         },
         "new_product": "Nuovo prodotto",
-        "old_product": "Prodotto vecchio"
+        "old_product": "Prodotto vecchio",
+        "included_in_pack": "Questo servizio è incluso in un pacchetto.Solo i giorni rimanenti e le eventuali spese di installazione sono addebitati: aggiusta il prezzo del pacchetto per il successivo."
       },
       "delivery": {
         "btn": "Erogazione del servizio",
