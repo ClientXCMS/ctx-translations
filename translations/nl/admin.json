@@ -570,7 +570,7 @@
           "remove_line": "Regel verwijderd",
           "delete_invoice": "Factuur verwijderd",
           "update_balance": "Saldo bijgewerkt",
-          "delivery_refused": "Niet geleverde betaalde lijn: de service is beëindigd. activeer de lijn opnieuw en lever de lijn of betaal de klant terug"
+          "delivery_refused": "Betaalde lijn zonder nieuwe levering: de service is voltooid. Betaal de klant terug, of activeer de service opnieuw en lever de lijn als deze nog te leveren is"
         }
       },
       "fulfillment": {

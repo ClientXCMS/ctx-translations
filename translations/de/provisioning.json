@@ -456,7 +456,8 @@
         "reason": "Grund für die Suspendierung",
         "success": "Der Dienst wurde erfolgreich ausgesetzt",
         "notify": "Senden einer Benachrichtigungs-E-Mail",
-        "suspend_at": "Aufgehängt an"
+        "suspend_at": "Aufgehängt an",
+        "pending": "Der Service Nr. {_id} ist noch nicht geliefert, er kann nicht ausgesetzt werden. Um nicht geliefert zu werden, verwenden Sie auf seiner Karte \"Dienstlieferung stornieren\"."
       },
       "unsuspend": {
         "btn": "Reaktivieren",

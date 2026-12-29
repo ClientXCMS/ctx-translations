@@ -570,7 +570,7 @@
           "remove_line": "Line removed",
           "delete_invoice": "Invoice deleted",
           "update_balance": "Balance updated",
-          "delivery_refused": "Pay Line Not Delivered: The service has ended. Reactivate it and then deliver the line, or refund the customer"
+          "delivery_refused": "Pay Line Without New Delivery: The service is completed. Reimburse the customer, or reactivate the service and then deliver the line if it is still to be delivered"
         }
       },
       "fulfillment": {

@@ -570,7 +570,7 @@
           "remove_line": "Linha removida",
           "delete_invoice": "Fatura eliminada",
           "update_balance": "Saldo atualizado",
-          "delivery_refused": "Linha paga não entregue: o serviço terminou. Reative-o e, em seguida, entregue a linha, ou reembolse o cliente"
+          "delivery_refused": "Linha paga sem nova entrega: o serviço terminou. reembolsar o cliente, ou reativar o serviço e, em seguida, entregar a linha se ainda estiver a ser entregue"
         }
       },
       "fulfillment": {

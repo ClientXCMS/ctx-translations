@@ -633,7 +633,7 @@
             "remove_line": "Riga rimossa",
             "delete_invoice": "Fattura eliminata",
             "update_balance": "Saldo aggiornato",
-            "delivery_refused": "Linea pagata non consegnata: il servizio è finito. riattivalo e poi consegnare la linea, o rimborsare il cliente"
+            "delivery_refused": "Linea pagata senza nuova consegna: il servizio è terminato. Rimborsare il cliente, o riattivare il servizio e poi consegnare la linea se è ancora da consegnare"
           }
         },
         "fulfillment": {
@@ -3412,7 +3412,8 @@
           "reason": "Motivo della sospensione",
           "success": "Il servizio è stato sospeso con successo",
           "notify": "Invia un'email di notifica",
-          "suspend_at": "Sospeso su"
+          "suspend_at": "Sospeso su",
+          "pending": "Il servizio n. {_id} non è ancora stato consegnato, non può essere sospeso. Per non essere consegnato, utilizzare \"Cancelare la consegna del servizio\" sulla sua scheda."
         },
         "unsuspend": {
           "btn": "Riattivare",

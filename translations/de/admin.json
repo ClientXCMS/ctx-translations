@@ -570,7 +570,7 @@
           "remove_line": "Position entfernt",
           "delete_invoice": "Rechnung gelöscht",
           "update_balance": "Guthaben aktualisiert",
-          "delivery_refused": "Nicht gelieferte bezahlte Linie: Der Service ist abgeschlossen. Aktivieren Sie ihn erneut und liefern Sie die Linie oder erstatten Sie den Kunden"
+          "delivery_refused": "Bezahlte Linie ohne weitere Lieferung: Der Service ist abgeschlossen. Erstatten Sie den Kunden, oder aktivieren Sie den Service erneut und liefern Sie die Linie, wenn sie noch zu liefern ist"
         }
       },
       "fulfillment": {

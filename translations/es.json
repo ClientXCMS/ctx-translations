@@ -633,7 +633,7 @@
             "remove_line": "Línea eliminada",
             "delete_invoice": "Factura eliminada",
             "update_balance": "Saldo actualizado",
-            "delivery_refused": "Líneas pagadas no entregadas: el servicio se ha terminado. Reactivarlo y luego entregar la línea, o reembolsar al cliente"
+            "delivery_refused": "Línea pagada sin nueva entrega: el servicio se ha terminado. devolver al cliente, o reactivar el servicio y luego entregar la línea si todavía está por entregar"
           }
         },
         "fulfillment": {
@@ -3412,7 +3412,8 @@
           "reason": "Motivo de la suspensión",
           "success": "El servicio se suspendió con éxito",
           "notify": "Enviar un correo electrónico de notificación",
-          "suspend_at": "Suspendido el"
+          "suspend_at": "Suspendido el",
+          "pending": "El servicio no {_id} aún no está entregado, no puede ser suspendido. Para que no sea entregado, utilice \"Cancelar la entrega del servicio\" en su ficha."
         },
         "unsuspend": {
           "btn": "Reactivar",

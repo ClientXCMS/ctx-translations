@@ -456,7 +456,8 @@
         "reason": "Motivo da suspensão",
         "success": "O serviço foi suspenso com sucesso",
         "notify": "Enviar um e-mail de notificação",
-        "suspend_at": "Suspenso em"
+        "suspend_at": "Suspenso em",
+        "pending": "O serviço {_id} ainda não foi entregue, não pode ser suspenso. Para que não seja entregue, use \"Cancelar entrega do serviço\" na sua ficha."
       },
       "unsuspend": {
         "btn": "Reativar",

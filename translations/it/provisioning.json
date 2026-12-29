@@ -456,7 +456,8 @@
         "reason": "Motivo della sospensione",
         "success": "Il servizio è stato sospeso con successo",
         "notify": "Invia un'email di notifica",
-        "suspend_at": "Sospeso su"
+        "suspend_at": "Sospeso su",
+        "pending": "Il servizio n. {_id} non è ancora stato consegnato, non può essere sospeso. Per non essere consegnato, utilizzare \"Cancelare la consegna del servizio\" sulla sua scheda."
       },
       "unsuspend": {
         "btn": "Riattivare",

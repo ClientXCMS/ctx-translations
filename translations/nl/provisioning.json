@@ -456,7 +456,8 @@
         "reason": "Reden voor schorsing",
         "success": "De dienst is met succes opgeschort",
         "notify": "Stuur een notificatie e-mail",
-        "suspend_at": "Opgeschort op"
+        "suspend_at": "Opgeschort op",
+        "pending": "De {_id}-service is nog niet geleverd, het kan niet worden opgeschort. Om niet te worden geleverd, gebruik dan op de dienstkaart \"Dienstlevering annuleren\"."
       },
       "unsuspend": {
         "btn": "Opnieuw activeren",

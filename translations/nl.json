@@ -633,7 +633,7 @@
             "remove_line": "Regel verwijderd",
             "delete_invoice": "Factuur verwijderd",
             "update_balance": "Saldo bijgewerkt",
-            "delivery_refused": "Niet geleverde betaalde lijn: de service is beëindigd. activeer de lijn opnieuw en lever de lijn of betaal de klant terug"
+            "delivery_refused": "Betaalde lijn zonder nieuwe levering: de service is voltooid. Betaal de klant terug, of activeer de service opnieuw en lever de lijn als deze nog te leveren is"
           }
         },
         "fulfillment": {
@@ -3412,7 +3412,8 @@
           "reason": "Reden voor schorsing",
           "success": "De dienst is met succes opgeschort",
           "notify": "Stuur een notificatie e-mail",
-          "suspend_at": "Opgeschort op"
+          "suspend_at": "Opgeschort op",
+          "pending": "De {_id}-service is nog niet geleverd, het kan niet worden opgeschort. Om niet te worden geleverd, gebruik dan op de dienstkaart \"Dienstlevering annuleren\"."
         },
         "unsuspend": {
           "btn": "Opnieuw activeren",

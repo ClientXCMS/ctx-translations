@@ -633,7 +633,7 @@
             "remove_line": "Ligne supprimée",
             "delete_invoice": "Facture supprimée",
             "update_balance": "Solde mis à jour",
-            "delivery_refused": "Ligne payée non livrée : le service est terminé. Réactivez-le puis livrez la ligne, ou remboursez le client"
+            "delivery_refused": "Ligne payée sans nouvelle livraison : le service est terminé. Remboursez le client, ou réactivez le service puis livrez la ligne si elle est encore à livrer"
           }
         },
         "fulfillment": {
@@ -3412,7 +3412,8 @@
           "reason": "Raison de la suspension",
           "success": "Le service a été suspendu avec succès",
           "notify": "Envoyer un mail de notification",
-          "suspend_at": "Suspendu le"
+          "suspend_at": "Suspendu le",
+          "pending": "Le service n° {_id} n'est pas encore livré, il ne peut pas être suspendu. Pour qu'il ne soit pas livré, utilisez « Annuler la livraison du service » sur sa fiche."
         },
         "unsuspend": {
           "btn": "Réactiver",

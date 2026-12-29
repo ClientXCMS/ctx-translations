@@ -456,7 +456,8 @@
         "reason": "Reason for suspension",
         "success": "The service was successfully suspended",
         "notify": "Send a notification email",
-        "suspend_at": "Suspended on"
+        "suspend_at": "Suspended on",
+        "pending": "The service number {_id} is not yet delivered, it cannot be suspended. To prevent it from being delivered, use \"Cancel Service Delivery\" on its sheet."
       },
       "unsuspend": {
         "btn": "Reactivate",
