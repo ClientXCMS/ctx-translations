@@ -98,6 +98,8 @@
     "queue_jobs_failed": "{_count} tarefa(s) da fila falharam.",
     "renewals_refused": "Renovações pagas, mas recusadas pelo servidor: {_count} serviço(s) afetado(s). Abra cada serviço, leia o motivo e, em seguida, reinicie a renovação.",
     "renewals_refused_link": "Veja os serviços para renovação recusada",
+    "payments_to_check": "Pagamentos recebidos mas não aplicados: {_count} fatura(s) a verificar. Abra a fatura, leia o seu histórico e marque o pagamento como verificado.",
+    "payments_to_check_link": "Abrir a fatura mais antiga para verificar",
     "tooltips": {
       "users": {
         "label": "Usuários",
@@ -556,6 +558,8 @@
           "system": "Sistema"
         },
         "no_context": "Sem detalhes adicionais",
+        "check": "Marcar como Verificado",
+        "checked": "O pagamento é marcado como verificado.",
         "statuses": {
           "pay_invoice": "Fatura paga",
           "cancel_invoice": "Fatura cancelada",
@@ -564,8 +568,10 @@
           "send_invoice": "Fatura enviada",
           "paid_invoice": "Pagamento confirmado",
           "payment_mismatch": "Pagamento recebido não aplicado, o seu montante ou a sua moeda difere da fatura: verificar",
+          "payment_not_applied": "Pagamento recebido não aplicado, a fatura já foi paga, fechada ou transferida para outro meio de pagamento: verifique",
           "failed_invoice": "Pagamento falhado",
           "pending_invoice": "Pagamento pendente",
+          "payment_left": "O cliente deixou a página de pagamento sem pagar",
           "add_line": "Linha adicionada",
           "remove_line": "Linha removida",
           "delete_invoice": "Fatura eliminada",

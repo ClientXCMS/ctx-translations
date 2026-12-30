@@ -98,6 +98,8 @@
     "queue_jobs_failed": "{_count} attività(s) della fila di attesa hanno fallito.",
     "renewals_refused": "Rinnovazioni pagate ma rifiutate dal server: {_count} servizio(s) interessato(i). Apri ogni servizio, leggi il motivo e riavvia il rinnovo.",
     "renewals_refused_link": "Vedi i servizi al rinnovo rifiutato",
+    "payments_to_check": "Pagamenti ricevuti ma non applicati: {_count} fattura(s) da verificare. Aprire la fattura, leggere la sua storia e quindi contrassegnare il pagamento come verificato.",
+    "payments_to_check_link": "Aprire la fattura più antica da verificare",
     "tooltips": {
       "users": {
         "label": "Gli utenti",
@@ -556,6 +558,8 @@
           "system": "Sistema"
         },
         "no_context": "Nessun dettaglio aggiuntivo",
+        "check": "Marcare come verificato",
+        "checked": "Il pagamento è contrassegnato come verificato.",
         "statuses": {
           "pay_invoice": "Fattura pagata",
           "cancel_invoice": "Fattura annullata",
@@ -564,8 +568,10 @@
           "send_invoice": "Fattura inviata",
           "paid_invoice": "Pagamento confermato",
           "payment_mismatch": "Pagamento ricevuto non applicato, il suo importo o la sua valuta differisce dalla fattura: da verificare",
+          "payment_not_applied": "Pagamento ricevuto non applicato, la fattura è già pagata, chiusa o passata ad un altro mezzo di pagamento: da verificare",
           "failed_invoice": "Pagamento fallito",
           "pending_invoice": "Pagamento in attesa",
+          "payment_left": "Il cliente ha lasciato la pagina di pagamento senza pagare",
           "add_line": "Riga aggiunta",
           "remove_line": "Riga rimossa",
           "delete_invoice": "Fattura eliminata",

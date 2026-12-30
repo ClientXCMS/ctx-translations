@@ -161,6 +161,8 @@
       "queue_jobs_failed": "{_count} Aufgabe(s) in der Warteschlange gescheitert.",
       "renewals_refused": "Bezahlte, aber vom Server abgelehnte Verlängerungen: {_count} betroffene Dienst(en). Öffnen Sie jeden Dienst, lesen Sie das Motiv und starten Sie die Verlängerung erneut.",
       "renewals_refused_link": "Sehen Sie die Dienstleistungen zur Verlängerung abgelehnt",
+      "payments_to_check": "Zahlungen erhalten, aber nicht angewendet: {_count} Rechnung(en) zu überprüfen. Öffnen Sie die Rechnung, lesen Sie ihre Geschichte und markieren Sie die Zahlung als überprüft.",
+      "payments_to_check_link": "Öffnen der ältesten Rechnung zu überprüfen",
       "tooltips": {
         "users": {
           "label": "Benutzer",
@@ -619,6 +621,8 @@
             "system": "System"
           },
           "no_context": "Keine zusätzlichen Details",
+          "check": "Markieren als überprüft",
+          "checked": "Die Zahlung wird als geprüft gekennzeichnet.",
           "statuses": {
             "pay_invoice": "Rechnung bezahlt",
             "cancel_invoice": "Rechnung storniert",
@@ -627,8 +631,10 @@
             "send_invoice": "Rechnung gesendet",
             "paid_invoice": "Zahlung bestätigt",
             "payment_mismatch": "Nicht angewendete Zahlung, deren Betrag oder Währung von der Rechnung abweicht: zu überprüfen",
+            "payment_not_applied": "Zahlung erhalten, nicht angewendet, die Rechnung ist bereits bezahlt, geschlossen oder an eine andere Zahlungsmethode übertragen: zu überprüfen",
             "failed_invoice": "Zahlung fehlgeschlagen",
             "pending_invoice": "Zahlung ausstehend",
+            "payment_left": "Der Kunde hat die Zahlungsseite verlassen, ohne zu bezahlen",
             "add_line": "Position hinzugefügt",
             "remove_line": "Position entfernt",
             "delete_invoice": "Rechnung gelöscht",
@@ -3646,7 +3652,10 @@
       "gateway_not_found": "Zahlungsmethode nicht gefunden",
       "email_must_be_verified": "Sie müssen Ihr Konto bestätigen, um eine Bestellung aufzugeben",
       "wrong_payment": "Bei Ihrer Zahlung ist etwas schief gelaufen",
+      "payment_not_completed": "Ihre Rechnung muss noch bezahlt werden: Sie können es erneut mit der von Ihnen gewählten Zahlungsmethode versuchen.",
       "payment_awaiting_confirmation": "PayPal hat Ihre Zahlung erhalten und muss sie noch bestätigen. Bezahlen Sie nicht zweimal: Unser Team wird diese Rechnung nach der Bestätigung abwickeln.",
+      "payment_to_check": "Eine Zahlung, die Sie für diese Rechnung erhalten haben, wird von unserem Team überprüft. Bezahlen Sie nicht ein zweites Mal.",
+      "payment_in_progress": "Ihre Zahlung wird bestätigt. Bezahlen Sie diese Rechnung nicht ein zweites Mal.",
       "success": "Ihre Bestellung wurde erfolgreich aufgegeben",
       "choose_payment_method": "Gespeicherte Zahlungsmethoden",
       "payment_method_not_found": "Zahlungsmittel nicht gefunden",

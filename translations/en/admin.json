@@ -98,6 +98,8 @@
     "queue_jobs_failed": "{_count} task(s) in the queue failed.",
     "renewals_refused": "Refunds paid but rejected by the server: {_count} service(s) concerned. Open each service, read the reason, and then resume the renewal.",
     "renewals_refused_link": "Rejected renewal services",
+    "payments_to_check": "Payments received but not applied: {_count} invoice(s) to be verified. Open the invoice, read its history, and then mark the payment as verified.",
+    "payments_to_check_link": "Open the oldest invoice to check",
     "tooltips": {
       "users": {
         "label": "Users",
@@ -556,6 +558,8 @@
           "system": "System"
         },
         "no_context": "No additional details",
+        "check": "Marking as Verified",
+        "checked": "The payment is marked as verified.",
         "statuses": {
           "pay_invoice": "Invoice paid",
           "cancel_invoice": "Invoice cancelled",
@@ -564,8 +568,10 @@
           "send_invoice": "Invoice sent",
           "paid_invoice": "Payment confirmed",
           "payment_mismatch": "Payment received not applied, its amount or currency differs from the invoice: to check",
+          "payment_not_applied": "Payment received not applied, the invoice is already paid, closed or transferred to another means of payment: to check",
           "failed_invoice": "Payment failed",
           "pending_invoice": "Payment pending",
+          "payment_left": "The customer left the payment page without paying",
           "add_line": "Line added",
           "remove_line": "Line removed",
           "delete_invoice": "Invoice deleted",

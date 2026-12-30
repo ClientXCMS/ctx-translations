@@ -161,6 +161,8 @@
       "queue_jobs_failed": "{_count} tarea(s) de la fila falló.",
       "renewals_refused": "Renovaciones pagadas pero rechazadas por el servidor: {_count} servicio(s) afectado(s). Abrir cada servicio, leer el motivo y reiniciar la renovación.",
       "renewals_refused_link": "Ver los servicios de renovación rechazados",
+      "payments_to_check": "Pagos recibidos pero no aplicados: {_count} factura(s) a verificar. Abrir la factura, leer su historial y marcar el pago como verificado.",
+      "payments_to_check_link": "Abrir la factura más antigua para comprobar",
       "tooltips": {
         "users": {
           "label": "Usuarios",
@@ -619,6 +621,8 @@
             "system": "Sistema"
           },
           "no_context": "Sin detalles adicionales",
+          "check": "Marcar como Verificado",
+          "checked": "El pago se marca como verificado.",
           "statuses": {
             "pay_invoice": "Factura pagada",
             "cancel_invoice": "Factura cancelada",
@@ -627,8 +631,10 @@
             "send_invoice": "Factura enviada",
             "paid_invoice": "Pago confirmado",
             "payment_mismatch": "Pago recibido no aplicado, su importe o su moneda es diferente de la factura: a verificar",
+            "payment_not_applied": "Pago recibido no aplicado, la factura ya está pagada, cerrada o pasada a otro medio de pago: a comprobar",
             "failed_invoice": "Pago fallido",
             "pending_invoice": "Pago pendiente",
+            "payment_left": "El cliente salió de la página de pago sin pagar",
             "add_line": "Línea añadida",
             "remove_line": "Línea eliminada",
             "delete_invoice": "Factura eliminada",
@@ -3646,7 +3652,10 @@
       "gateway_not_found": "Método de pago no encontrado",
       "email_must_be_verified": "Debe confirmar su cuenta para realizar un pedido",
       "wrong_payment": "Algo salió mal con su pago",
+      "payment_not_completed": "No se ha finalizado el pago. Su factura sigue por pagar: puede volver a intentarlo con el método de pago de su elección.",
       "payment_awaiting_confirmation": "PayPal ha recibido su pago y aún tiene que confirmarlo. No pague una segunda vez: nuestro equipo pagará la factura una vez confirmada.",
+      "payment_to_check": "Un pago recibido por esta factura está siendo revisado por nuestro equipo. No pague una segunda vez.",
+      "payment_in_progress": "Su pago está en proceso de confirmación. No pague esta factura una segunda vez.",
       "success": "Su pedido ha sido realizado con éxito",
       "choose_payment_method": "Medios de pago registrados",
       "payment_method_not_found": "Método de pago no encontrado",

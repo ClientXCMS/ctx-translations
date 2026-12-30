@@ -98,6 +98,8 @@
     "queue_jobs_failed": "{_count} taak(s) in de wachtrij mislukt.",
     "renewals_refused": "Betaalde, maar door de server geweigerde verlengingen: {_count} betreffende service(s).",
     "renewals_refused_link": "Zie de diensten bij vernieuwing geweigerd",
+    "payments_to_check": "Betalingen ontvangen maar niet toegepast: {_count} factuur(s) om te controleren. Open de factuur, lees de geschiedenis ervan en markeer de betaling als gecontroleerd.",
+    "payments_to_check_link": "Open de oudste factuur om te controleren",
     "tooltips": {
       "users": {
         "label": "Gebruikers",
@@ -556,6 +558,8 @@
           "system": "Systeem"
         },
         "no_context": "Geen aanvullende details",
+        "check": "Markeren als gecontroleerd",
+        "checked": "De betaling wordt gemarkeerd als gecontroleerd.",
         "statuses": {
           "pay_invoice": "Factuur betaald",
           "cancel_invoice": "Factuur geannuleerd",
@@ -564,8 +568,10 @@
           "send_invoice": "Factuur verzonden",
           "paid_invoice": "Betaling bevestigd",
           "payment_mismatch": "Niet toegepaste ontvangen betaling, het bedrag of de valuta verschilt van de factuur: te controleren",
+          "payment_not_applied": "Betaling ontvangen niet toegepast, de factuur is al betaald, gesloten of overgebracht naar een andere betaalmethode: te controleren",
           "failed_invoice": "Betaling mislukt",
           "pending_invoice": "Betaling in behandeling",
+          "payment_left": "De klant verliet de betaalpagina zonder te betalen",
           "add_line": "Regel toegevoegd",
           "remove_line": "Regel verwijderd",
           "delete_invoice": "Factuur verwijderd",
