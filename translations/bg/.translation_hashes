@@ -423,6 +423,7 @@
     "invoices.mass.credit_spent": "19caf367b5c1cfca3174c855142343f725bb1903bc5bb54dd72affd96d7b4e7c",
     "invoices.mass.fail": "bab73d33ac078397551f5fdad95d4848fbd6df116b605d03c9ec4244c95caf0c",
     "invoices.mass.not_deletable": "1bb82014fa7935b7cf3b4d3288a07be0a69f9cce71d255c4518abd0f2897f97d",
+    "invoices.mass.paid_meanwhile": "5e1e210a2813abc5ada43c991d74d740c9f5dcd83080d2cfc21b0f27d98be96a",
     "invoices.mass.refund": "876130e0e99b96cfa81bc0963d0edfc4b1800a58b1f6707087d2c2665dd7ac89",
     "invoices.not_cancellable": "94b8d7ed96bb0093cfbafd0e6092731cb28a6b510fa19826113014fd96065386",
     "invoices.not_deliverable": "c5974c2081def98d17420f96ebe8a7b3e7e6b28bb4d1bcbc415425b1b20d3d2b",

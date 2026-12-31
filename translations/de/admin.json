@@ -502,7 +502,8 @@
       "fail": "Als fehlgeschlagen markieren",
       "not_deletable": "Nur eine Rechnung, die in Verzögerung ist oder abgesagt wurde und nie ausgestellt wurde, kann gelöscht werden.",
       "credit_spent": "Der Kunde hat bereits einen Teil des Kredits dieser Rechnung ausgegeben. Öffnen Sie die Rechnung, um den betreffenden Betrag zu sehen, bevor Sie sie zurückzahlen, stornieren oder als fehlgeschlagen markieren.",
-      "already_done": "Die Rechnung ist bereits in diesem Zustand"
+      "already_done": "Die Rechnung ist bereits in diesem Zustand",
+      "paid_meanwhile": "Die Rechnung wurde inzwischen bezahlt."
     },
     "export": {
       "btn": "Exporteur",

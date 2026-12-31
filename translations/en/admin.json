@@ -502,7 +502,8 @@
       "fail": "Mark as Failed",
       "not_deletable": "Only an invoice in default, pending or cancelled, and never issued, can be deleted.",
       "credit_spent": "the customer has already spent a portion of the credit on this invoice. Open the invoice to see the amount concerned before refunding it, canceling it, or marking it failed.",
-      "already_done": "The bill is already in this state."
+      "already_done": "The bill is already in this state.",
+      "paid_meanwhile": "The bill has been paid in the meantime."
     },
     "export": {
       "btn": "Exporter",

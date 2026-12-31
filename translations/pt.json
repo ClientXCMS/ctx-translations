@@ -568,7 +568,8 @@
         "fail": "Marcar como reprovado",
         "not_deletable": "Apenas uma fatura pendente, em espera ou cancelada, e nunca emitida, pode ser excluída.",
         "credit_spent": "o cliente já gastou parte do crédito desta fatura. Abra a fatura para ver o valor relevante antes de reembolsá-la, cancelá-la ou marcá-la como falhada.",
-        "already_done": "A conta já está nesse estado."
+        "already_done": "A conta já está nesse estado.",
+        "paid_meanwhile": "A conta já foi paga"
       },
       "export": {
         "btn": "Exportador",

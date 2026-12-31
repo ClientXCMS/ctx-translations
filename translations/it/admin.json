@@ -502,7 +502,8 @@
       "fail": "Contrassegna come non riuscito",
       "not_deletable": "Solo una fattura in sospeso, in attesa o cancellata, e mai emessa, può essere cancellata",
       "credit_spent": "il cliente ha già speso una parte del credito di questa fattura. Apri la fattura per vedere l'importo interessato prima di rimborsarla, cancellarla o contrassegnarla fallita.",
-      "already_done": "La fattura è già in questo stato."
+      "already_done": "La fattura è già in questo stato.",
+      "paid_meanwhile": "Nel frattempo la fattura è stata pagata."
     },
     "export": {
       "btn": "Esportatore",

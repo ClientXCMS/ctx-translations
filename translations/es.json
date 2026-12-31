@@ -568,7 +568,8 @@
         "fail": "Marcar como fallido",
         "not_deletable": "Sólo una factura en espera o cancelada y nunca emitida puede ser borrada.",
         "credit_spent": "el cliente ya ha gastado parte del crédito de esta factura. Abre la factura para ver el importe pertinente antes de reembolsarla, cancelarla o marcarla fallida.",
-        "already_done": "La factura ya está en este estado."
+        "already_done": "La factura ya está en este estado.",
+        "paid_meanwhile": "La factura ha sido pagada"
       },
       "export": {
         "btn": "Exportador",

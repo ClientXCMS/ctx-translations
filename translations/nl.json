@@ -568,7 +568,8 @@
         "fail": "Markeren als mislukt",
         "not_deletable": "Alleen een factuur in afwachting of geannuleerd en nooit uitgegeven, kan worden verwijderd.",
         "credit_spent": "de klant heeft al een deel van het krediet van deze factuur uitgegeven. Open de factuur om het betrokken bedrag te bekijken voordat u het terugbetalen, annuleren of mislukt markeren.",
-        "already_done": "De factuur staat al in deze staat."
+        "already_done": "De factuur staat al in deze staat.",
+        "paid_meanwhile": "Inmiddels is de factuur betaald."
       },
       "export": {
         "btn": "Exporteur",
