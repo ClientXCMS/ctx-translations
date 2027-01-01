@@ -3383,7 +3383,8 @@
             "retried": "De serveerster heeft de vernieuwing toegepast.",
             "failed": "De server weigerde de verlenging opnieuw: {_error}",
             "none": "Er is geen vernieuwing voor deze service.",
-            "in_progress": "Er is al een herstel in gang voor deze dienst."
+            "in_progress": "Er is al een herstel in gang voor deze dienst.",
+            "unanswered": "De oproep naar de server werd onderbroken voordat de oproep werd beantwoord. Controleer op de server of de vernieuwing al aanwezig is voordat u opnieuw start."
           }
         },
         "configoptions": {

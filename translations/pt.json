@@ -3383,7 +3383,8 @@
             "retried": "O servidor aplicou a renovação.",
             "failed": "O servidor rejeitou novamente a renovação: {_error}",
             "none": "Não haverá renovação para este serviço.",
-            "in_progress": "Uma recuperação já está em andamento para este serviço."
+            "in_progress": "Uma recuperação já está em andamento para este serviço.",
+            "unanswered": "A chamada ao servidor foi interrompida antes da resposta. Verifique no servidor se a renovação já está lá antes de reiniciar."
           }
         },
         "configoptions": {

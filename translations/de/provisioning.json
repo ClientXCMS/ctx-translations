@@ -421,7 +421,8 @@
           "retried": "Der Kellner hat die Erneuerung angewendet.",
           "failed": "Der Server lehnte die Verlängerung erneut ab: {_error}",
           "none": "Keine Erneuerung für diesen Service.",
-          "in_progress": "Ein Wiederaufbau für diesen Service ist bereits im Gange."
+          "in_progress": "Ein Wiederaufbau für diesen Service ist bereits im Gange.",
+          "unanswered": "Der Serveranruf wurde unterbrochen, bevor er geantwortet wurde. Überprüfen Sie auf dem Server, ob die Erneuerung bereits vorhanden ist, bevor Sie neu starten."
         }
       },
       "configoptions": {

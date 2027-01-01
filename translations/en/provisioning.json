@@ -421,7 +421,8 @@
           "retried": "The server applied the renewal.",
           "failed": "The server refused renewal again: {_error}",
           "none": "There is no renewal for this service.",
-          "in_progress": "A resumption is already underway for this service."
+          "in_progress": "A resumption is already underway for this service.",
+          "unanswered": "The call to the server was interrupted before it responded. Check on the server if the renewal already appears before restarting."
         }
       },
       "configoptions": {

@@ -3383,7 +3383,8 @@
             "retried": "Il server ha applicato il rinnovo.",
             "failed": "Il server ha rifiutato di nuovo il rinnovo: {_error}",
             "none": "Nessun rinnovo da riavviare per questo servizio.",
-            "in_progress": "Un rilancio è già in corso per questo servizio."
+            "in_progress": "Un rilancio è già in corso per questo servizio.",
+            "unanswered": "La chiamata al server è stata interrotta prima di rispondere. Verificare sul server se il rinnovo è già presente prima di riavviare."
           }
         },
         "configoptions": {

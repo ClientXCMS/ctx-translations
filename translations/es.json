@@ -3383,7 +3383,8 @@
             "retried": "El servidor ha aplicado la renovación.",
             "failed": "El servidor rechazó de nuevo la renovación: {_error}",
             "none": "No hay renovaciones para reiniciar este servicio.",
-            "in_progress": "Ya está en marcha una reestructuración para este servicio."
+            "in_progress": "Ya está en marcha una reestructuración para este servicio.",
+            "unanswered": "La llamada al servidor se interrumpió antes de su respuesta. Compruebe en el servidor si la renovación ya está presente antes de reiniciar."
           }
         },
         "configoptions": {
