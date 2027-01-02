@@ -410,6 +410,8 @@
         "btn2": "Issue the invoice",
         "remove": "Withdraw invoice",
         "removed": "The invoice has been successfully withdrawn",
+        "being_paid": "A payment for this invoice awaits confirmation or verification by your team: it remains open until then.",
+        "kept": "Nothing has changed: this invoice also carries something else, and the customer has opened a payment page in the last 24 hours, or a portion is already paid or delivered.",
         "fromexistinginvoice": "Add to an existing pending invoice",
         "included_in_pack": "This service is included in a package.Renew the package: its services follow its expiry date.",
         "refused": {

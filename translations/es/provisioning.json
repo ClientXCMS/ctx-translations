@@ -410,6 +410,8 @@
         "btn2": "Emitir la factura",
         "remove": "Retirar factura",
         "removed": "La factura se ha retirado con éxito",
+        "being_paid": "Un pago de esta factura espera su confirmación o una verificación por parte de su equipo: permanece abierta hasta entonces.",
+        "kept": "Nada ha cambiado: esta factura también lleva otra cosa, y el cliente ha abierto una página de pago en las últimas 24 horas, o una parte ya está pagada o entregada.",
         "fromexistinginvoice": "Añadir a una factura pendiente existente",
         "included_in_pack": "Este servicio está incluido en un paquete. Renovar el paquete: sus servicios siguen su fecha de finalización.",
         "refused": {

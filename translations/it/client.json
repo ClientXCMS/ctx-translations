@@ -13,8 +13,20 @@
     "pay_with_balance": "Pagare una parte della fattura con il saldo",
     "pay": "Paga il conto",
     "invoice_not_payable": "Questa fattura non può essere pagata",
+    "outdated": "Questa fattura non corrisponde più al tuo servizio, rinnovato o terminato da allora: non può essere pagata come tale.",
     "period_already_paid": "Questa fattura viene annullata: il periodo del servizio è già pagato su un'altra fattura.",
     "period_already_paid_upgrade": "Questa fattura viene annullata: il periodo del tuo servizio è già pagato su un'altra fattura. Per migliorare il tuo servizio, fai una nuova richiesta dalla sua pagina.",
+    "replaced": "Questa fattura viene annullata: una fattura più recente la sostituisce.",
+    "replaced_by_upgrade": "Questa fattura viene annullata: la fattura per il miglioramento che hai richiesto la sostituisce. Per mantenere la tua offerta attuale, rinnovi il tuo servizio dalla sua pagina.",
+    "upgrade_outdated": "Questa fattura è annullata: un altro miglioramento del tuo servizio è stato preso in considerazione da questa richiesta. Per cambiare ancora l'offerta, fai una nuova richiesta dalla pagina del tuo servizio.",
+    "upgrade_before_renewal": "Questa fattura è annullata: il tuo servizio è stato rinnovato da questa richiesta di miglioramento, quindi il suo prezzo è cambiato. Per cambiare l'offerta, fai una nuova richiesta dalla pagina del tuo servizio.",
+    "links": {
+      "invoice": "Numero di fattura {_number}",
+      "replaced_by": "Sostituito da: {_invoices}.",
+      "period_paid_on": "Lo stesso periodo pagato su: {_invoices}.",
+      "renewed_on": "Servizio rinnovato da: {_invoices}.",
+      "replaces": "Questa fattura sostituisce: {_invoices}."
+    },
     "thank": "Grazie per il pagamento",
     "thankmessage": "Se hai domande, non esitare a contattarci.",
     "details": "Dettagli della fattura",
@@ -418,6 +430,7 @@
     "service_name_updated": "Il nome del servizio è stato aggiornato",
     "service_billing_updated": "Le informazioni di fatturazione sono state aggiornate",
     "email_must_be_verified": "Il tuo indirizzo email deve essere verificato per accedere a questa pagina",
+    "service_upgrade_awaited": "Un miglioramento di questo servizio è già pagato e verrà applicato presto. Puoi richiedere un altro dopo.",
     "service_upgrade_not_allowed": "Non è consentito migliorare questo servizio."
   },
   "dashboard": {

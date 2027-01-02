@@ -585,6 +585,8 @@
         "description": "Item Description",
         "unitsetupfees": "Unit installation fee",
         "itemadded": "The article has been added successfully",
+        "period_being_paid": "Nothing has been added: the next period of this service is already on the {_invoice} invoice, the payment of which awaits confirmation or verification by your team.",
+        "period_kept": "Nothing has been added: a period of this service is already waiting on the {_invoice} invoice, which cannot be replaced at the moment.",
         "edit": "Edit article",
         "validated": "The invoice has been successfully validated",
         "validatebtn": "Validate the invoice",
@@ -639,6 +641,10 @@
             "remove_line": "Line removed",
             "delete_invoice": "Invoice deleted",
             "update_balance": "Balance updated",
+            "replaced_by": "Replaced by another account",
+            "period_paid_on": "closed, the same period is paid on another invoice",
+            "renewed_on": "Improvement removed, service has been renewed since",
+            "replaces": "Replace another invoice",
             "delivery_refused": "Pay Line Without New Delivery: The service is completed. Reimburse the customer, or reactivate the service and then deliver the line if it is still to be delivered"
           }
         },
@@ -1188,8 +1194,20 @@
       "pay_with_balance": "Pay part of the bill with the balance",
       "pay": "Pay the invoice",
       "invoice_not_payable": "This invoice cannot be paid",
+      "outdated": "This invoice no longer corresponds to your service, renewed or terminated since: it cannot be paid as it is.",
       "period_already_paid": "This invoice is canceled: the period of your service is already paid on another invoice.",
       "period_already_paid_upgrade": "This invoice is cancelled: the period of your service is already paid on another invoice.To improve your service, make a new request from its page.",
+      "replaced": "This invoice is cancelled: a more recent invoice replaces it.",
+      "replaced_by_upgrade": "This invoice is cancelled: the invoice for the improvement you requested replaces it. To keep your current offer, renew your service from its page.",
+      "upgrade_outdated": "This invoice is cancelled: another improvement to your service has been taken into account since this request.To change an offer again, make a new request from your service page.",
+      "upgrade_before_renewal": "This bill is cancelled: Your service has been renewed since this request for improvement, so its price has changed.",
+      "links": {
+        "invoice": "invoice number {_number}",
+        "replaced_by": "Replaced by: {_invoices}.",
+        "period_paid_on": "The same period paid on: {_invoices}.",
+        "renewed_on": "Service renewed since on: {_invoices}.",
+        "replaces": "This invoice replaces {_invoices}."
+      },
       "thank": "Thank you for your payment",
       "thankmessage": "If you have any questions, please do not hesitate to contact us.",
       "details": "Invoice Details",
@@ -1593,6 +1611,7 @@
       "service_name_updated": "The name of the service has been updated",
       "service_billing_updated": "Billing information has been updated",
       "email_must_be_verified": "Your email address must be verified to access this page",
+      "service_upgrade_awaited": "An upgrade to this service is already paid and will be applied soon.",
       "service_upgrade_not_allowed": "Improvement of this service is not permitted."
     },
     "dashboard": {
@@ -3372,6 +3391,8 @@
           "btn2": "Issue the invoice",
           "remove": "Withdraw invoice",
           "removed": "The invoice has been successfully withdrawn",
+          "being_paid": "A payment for this invoice awaits confirmation or verification by your team: it remains open until then.",
+          "kept": "Nothing has changed: this invoice also carries something else, and the customer has opened a payment page in the last 24 hours, or a portion is already paid or delivered.",
           "fromexistinginvoice": "Add to an existing pending invoice",
           "included_in_pack": "This service is included in a package.Renew the package: its services follow its expiry date.",
           "refused": {
@@ -3640,6 +3661,7 @@
       "added": "This product has been added to your shopping cart",
       "quantity_changed": "Quantity has been changed",
       "already_ordered": "You have already ordered a {_product} service",
+      "payment_under_way": "Your cart contains items that have already been ordered, the payment of which is being confirmed.",
       "validation_failed": "Cart validation failed."
     },
     "checkout": {

@@ -28,6 +28,7 @@
     "added": "Dit product is toegevoegd aan uw winkelwagen",
     "quantity_changed": "Aantal is gewijzigd",
     "already_ordered": "U heeft al een {_product} service besteld",
+    "payment_under_way": "Uw mandje bevat al bestelde artikelen waarvan de betaling nog wordt bevestigd.",
     "validation_failed": "Validatie winkelwagen mislukt."
   },
   "checkout": {

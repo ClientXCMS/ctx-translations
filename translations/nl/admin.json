@@ -522,6 +522,8 @@
       "description": "Item Beschrijving",
       "unitsetupfees": "Installatiekosten per eenheid",
       "itemadded": "Het artikel is succesvol toegevoegd",
+      "period_being_paid": "Er is niets toegevoegd: de volgende periode van deze service is al op de factuur {_invoice}, waarvan een betaling wacht op bevestiging of verificatie door uw team.",
+      "period_kept": "Er is niets toegevoegd: een periode van deze service wacht al op de {_invoice}-factuur, die op dit moment niet kan worden vervangen.",
       "edit": "Artikel bewerken",
       "validated": "De factuur is succesvol gevalideerd",
       "validatebtn": "Factureer boeken",
@@ -576,6 +578,10 @@
           "remove_line": "Regel verwijderd",
           "delete_invoice": "Factuur verwijderd",
           "update_balance": "Saldo bijgewerkt",
+          "replaced_by": "vervangen door een andere factuur",
+          "period_paid_on": "Gesloten, dezelfde periode wordt betaald op een andere factuur",
+          "renewed_on": "Verbetering verwijderd, de service is vernieuwd sinds",
+          "replaces": "Vervang een andere factuur",
           "delivery_refused": "Betaalde lijn zonder nieuwe levering: de service is voltooid. Betaal de klant terug, of activeer de service opnieuw en lever de lijn als deze nog te leveren is"
         }
       },

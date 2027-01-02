@@ -13,8 +13,20 @@
     "pay_with_balance": "Een deel van de factuur betalen met het saldo",
     "pay": "Betaal de rekening",
     "invoice_not_payable": "Deze factuur kan niet betaald worden",
+    "outdated": "Deze factuur komt niet meer overeen met uw service, vernieuwd of beëindigd sinds: het kan niet worden betaald zoals het is.",
     "period_already_paid": "Deze factuur wordt geannuleerd: de periode van uw dienst is al betaald op een andere factuur.",
     "period_already_paid_upgrade": "Deze factuur wordt geannuleerd: de periode van uw dienst is al betaald op een andere factuur.",
+    "replaced": "Deze factuur wordt geannuleerd: een nieuwere factuur vervangt deze.",
+    "replaced_by_upgrade": "Deze factuur wordt geannuleerd: de factuur voor de verbetering die u hebt aangevraagd, vervangt deze.",
+    "upgrade_outdated": "Deze factuur wordt geannuleerd: een andere verbetering van uw dienstverlening is sinds deze aanvraag in aanmerking genomen.",
+    "upgrade_before_renewal": "Deze factuur wordt geannuleerd: uw dienst is vernieuwd sinds dit verzoek om verbetering, dus de prijs is gewijzigd.",
+    "links": {
+      "invoice": "factuurnummer {_number}",
+      "replaced_by": "vervangen door: {_invoices}.",
+      "period_paid_on": "Hetzelfde bedrag betaald op: {_invoices}.",
+      "renewed_on": "Service vernieuwd sinds op: {_invoices}.",
+      "replaces": "Deze factuur vervangt: {_invoices}."
+    },
     "thank": "Bedankt voor uw betaling",
     "thankmessage": "Als u vragen heeft, aarzel dan niet om contact met ons op te nemen.",
     "details": "Factuurgegevens",
@@ -418,6 +430,7 @@
     "service_name_updated": "De naam van de dienst is bijgewerkt",
     "service_billing_updated": "Factuurgegevens zijn bijgewerkt",
     "email_must_be_verified": "Uw e-mailadres moet worden geverifieerd om toegang te krijgen tot deze pagina",
+    "service_upgrade_awaited": "Een verbetering van deze service is al betaald en zal binnenkort worden toegepast.",
     "service_upgrade_not_allowed": "Verbetering van deze dienst is niet toegestaan."
   },
   "dashboard": {

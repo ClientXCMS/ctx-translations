@@ -585,6 +585,8 @@
         "description": "Descripción del artículo",
         "unitsetupfees": "Cuota de instalación de la unidad",
         "itemadded": "El artículo se ha añadido con éxito",
+        "period_being_paid": "Nada se ha añadido: el próximo período de este servicio ya está en la factura {_invoice}, cuyo pago espera su confirmación o verificación por parte de su equipo.",
+        "period_kept": "Nada se ha añadido: un período de este servicio ya está esperando en la factura {_invoice}, que no puede ser reemplazada por el momento. El cliente ha abierto una página de pago en las últimas 24 horas, o una parte ya está pagada o entregada.",
         "edit": "Editar artículo",
         "validated": "La factura ha sido validada con éxito",
         "validatebtn": "Registrar la factura",
@@ -639,6 +641,10 @@
             "remove_line": "Línea eliminada",
             "delete_invoice": "Factura eliminada",
             "update_balance": "Saldo actualizado",
+            "replaced_by": "Sustituido por otra factura",
+            "period_paid_on": "Cerrado, el mismo período se paga en otra factura",
+            "renewed_on": "mejorado, el servicio ha sido renovado desde",
+            "replaces": "Sustituye otra factura",
             "delivery_refused": "Línea pagada sin nueva entrega: el servicio se ha terminado. devolver al cliente, o reactivar el servicio y luego entregar la línea si todavía está por entregar"
           }
         },
@@ -1188,8 +1194,20 @@
       "pay_with_balance": "Pagar una parte de la factura con el saldo",
       "pay": "Pagar la cuenta",
       "invoice_not_payable": "Esta factura no se puede pagar",
+      "outdated": "Esta factura ya no corresponde a su servicio, renovado o terminado desde entonces: no puede ser pagada como está.",
       "period_already_paid": "Esta factura se cancela: el período de su servicio ya está pagado en otra factura.",
       "period_already_paid_upgrade": "Esta factura se cancela: el período de su servicio ya está pagado en otra factura. Para mejorar su servicio, haga una nueva solicitud desde su página.",
+      "replaced": "Esta factura se anula: una factura más reciente la sustituye.",
+      "replaced_by_upgrade": "Esta factura se anula: la factura de mejora que ha solicitado la reemplaza. Para mantener su oferta actual, renueve su servicio desde su página.",
+      "upgrade_outdated": "Esta factura se cancela: se ha tomado en cuenta otra mejora de su servicio desde esta solicitud. Para cambiar de nuevo la oferta, haga una nueva solicitud desde la página de su servicio.",
+      "upgrade_before_renewal": "Esta factura es cancelada: su servicio ha sido renovado desde esta solicitud de mejora, por lo que su precio ha cambiado. Para cambiar la oferta, haga una nueva solicitud desde la página de su servicio.",
+      "links": {
+        "invoice": "Número de factura {_number}",
+        "replaced_by": "Sustituido por: {_invoices}.",
+        "period_paid_on": "El mismo período pagado en: {_invoices}.",
+        "renewed_on": "Servicio renovado desde en: {_invoices}.",
+        "replaces": "Esta factura sustituye a: {_invoices}."
+      },
       "thank": "¡Gracias por su pago",
       "thankmessage": "Si tiene alguna pregunta, no dude en ponerse en contacto con nosotros.",
       "details": "Detalles de la factura",
@@ -1593,6 +1611,7 @@
       "service_name_updated": "Se ha actualizado el nombre del servicio",
       "service_billing_updated": "La información de facturación se ha actualizado",
       "email_must_be_verified": "Su dirección de correo electrónico debe estar verificada para acceder a esta página",
+      "service_upgrade_awaited": "Una mejora de este servicio ya está pagada y se aplicará pronto. Puedes solicitar otra más tarde.",
       "service_upgrade_not_allowed": "No se permite la mejora de este servicio."
     },
     "dashboard": {
@@ -3372,6 +3391,8 @@
           "btn2": "Emitir la factura",
           "remove": "Retirar factura",
           "removed": "La factura se ha retirado con éxito",
+          "being_paid": "Un pago de esta factura espera su confirmación o una verificación por parte de su equipo: permanece abierta hasta entonces.",
+          "kept": "Nada ha cambiado: esta factura también lleva otra cosa, y el cliente ha abierto una página de pago en las últimas 24 horas, o una parte ya está pagada o entregada.",
           "fromexistinginvoice": "Añadir a una factura pendiente existente",
           "included_in_pack": "Este servicio está incluido en un paquete. Renovar el paquete: sus servicios siguen su fecha de finalización.",
           "refused": {
@@ -3640,6 +3661,7 @@
       "added": "Este producto ha sido añadido a tu cesta de la compra",
       "quantity_changed": "La cantidad ha sido cambiada",
       "already_ordered": "Ya ha solicitado un servicio {_product}",
+      "payment_under_way": "Su cesta contiene artículos ya ordenados, cuyo pago está en proceso de confirmación. Retíralos para ordenar el resto.",
       "validation_failed": "Falló la validación del carrito."
     },
     "checkout": {

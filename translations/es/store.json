@@ -28,6 +28,7 @@
     "added": "Este producto ha sido añadido a tu cesta de la compra",
     "quantity_changed": "La cantidad ha sido cambiada",
     "already_ordered": "Ya ha solicitado un servicio {_product}",
+    "payment_under_way": "Su cesta contiene artículos ya ordenados, cuyo pago está en proceso de confirmación. Retíralos para ordenar el resto.",
     "validation_failed": "Falló la validación del carrito."
   },
   "checkout": {

@@ -522,6 +522,8 @@
       "description": "Item Description",
       "unitsetupfees": "Unit installation fee",
       "itemadded": "The article has been added successfully",
+      "period_being_paid": "Nothing has been added: the next period of this service is already on the {_invoice} invoice, the payment of which awaits confirmation or verification by your team.",
+      "period_kept": "Nothing has been added: a period of this service is already waiting on the {_invoice} invoice, which cannot be replaced at the moment.",
       "edit": "Edit article",
       "validated": "The invoice has been successfully validated",
       "validatebtn": "Validate the invoice",
@@ -576,6 +578,10 @@
           "remove_line": "Line removed",
           "delete_invoice": "Invoice deleted",
           "update_balance": "Balance updated",
+          "replaced_by": "Replaced by another account",
+          "period_paid_on": "closed, the same period is paid on another invoice",
+          "renewed_on": "Improvement removed, service has been renewed since",
+          "replaces": "Replace another invoice",
           "delivery_refused": "Pay Line Without New Delivery: The service is completed. Reimburse the customer, or reactivate the service and then deliver the line if it is still to be delivered"
         }
       },

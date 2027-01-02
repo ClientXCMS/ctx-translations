@@ -522,6 +522,8 @@
       "description": "Descrição do item",
       "unitsetupfees": "Taxa de instalação da unidade",
       "itemadded": "O artigo foi adicionado com sucesso",
+      "period_being_paid": "Nada foi adicionado: o próximo período deste serviço já está na fatura {_invoice}, cujo pagamento aguarda confirmação ou verificação da sua equipe.",
+      "period_kept": "Nada foi adicionado: um período deste serviço já está esperando na fatura {_invoice}, que não pode ser substituída no momento. O cliente abriu uma página de pagamento nas últimas 24 horas, ou parte já foi paga ou entregue.",
       "edit": "Editar artigo",
       "validated": "A fatura foi validada com sucesso",
       "validatebtn": "Lançar a fatura",
@@ -576,6 +578,10 @@
           "remove_line": "Linha removida",
           "delete_invoice": "Fatura eliminada",
           "update_balance": "Saldo atualizado",
+          "replaced_by": "Substituído por outra fatura",
+          "period_paid_on": "Fechado, o mesmo período é pago em outra fatura",
+          "renewed_on": "A melhoria foi retirada, o serviço foi renovado desde",
+          "replaces": "Substituir outra fatura",
           "delivery_refused": "Linha paga sem nova entrega: o serviço terminou. reembolsar o cliente, ou reativar o serviço e, em seguida, entregar a linha se ainda estiver a ser entregue"
         }
       },

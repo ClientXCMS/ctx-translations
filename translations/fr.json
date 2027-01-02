@@ -585,6 +585,8 @@
         "description": "Description de l'article",
         "unitsetupfees": "Frais d'installation unitaire",
         "itemadded": "L'article a été ajouté avec succès",
+        "period_being_paid": "Rien n'a été ajouté : la prochaine période de ce service est déjà sur la facture {_invoice}, dont un paiement attend sa confirmation ou une vérification de votre équipe.",
+        "period_kept": "Rien n'a été ajouté : une période de ce service attend déjà sur la facture {_invoice}, qui ne peut pas être remplacée pour l'instant. Le client y a ouvert une page de paiement dans les dernières 24 heures, ou une partie est déjà réglée ou livrée.",
         "edit": "Modifier l'article",
         "validated": "La facture a été validée avec succès",
         "validatebtn": "Valider la facture",
@@ -639,6 +641,10 @@
             "remove_line": "Ligne supprimée",
             "delete_invoice": "Facture supprimée",
             "update_balance": "Solde mis à jour",
+            "replaced_by": "Remplacée par une autre facture",
+            "period_paid_on": "Fermée, la même période est payée sur une autre facture",
+            "renewed_on": "Amélioration retirée, le service a été renouvelé depuis",
+            "replaces": "Remplace une autre facture",
             "delivery_refused": "Ligne payée sans nouvelle livraison : le service est terminé. Remboursez le client, ou réactivez le service puis livrez la ligne si elle est encore à livrer"
           }
         },
@@ -1188,8 +1194,20 @@
       "pay_with_balance": "Payer une partie de la facture avec le solde",
       "pay": "Payer la facture",
       "invoice_not_payable": "Cette facture ne peut pas être payée",
+      "outdated": "Cette facture ne correspond plus à votre service, renouvelé ou résilié depuis : elle ne peut pas être payée telle quelle. Contactez-nous pour la mettre à jour.",
       "period_already_paid": "Cette facture est annulée : la période de votre service est déjà payée sur une autre facture.",
       "period_already_paid_upgrade": "Cette facture est annulée : la période de votre service est déjà payée sur une autre facture. Pour améliorer votre service, faites une nouvelle demande depuis sa page.",
+      "replaced": "Cette facture est annulée : une facture plus récente la remplace.",
+      "replaced_by_upgrade": "Cette facture est annulée : la facture de l'amélioration que vous avez demandée la remplace. Pour garder votre offre actuelle, renouvelez votre service depuis sa page.",
+      "upgrade_outdated": "Cette facture est annulée : une autre amélioration de votre service a été prise en compte depuis cette demande. Pour changer encore d'offre, faites une nouvelle demande depuis la page de votre service.",
+      "upgrade_before_renewal": "Cette facture est annulée : votre service a été renouvelé depuis cette demande d'amélioration, son prix a donc changé. Pour changer d'offre, faites une nouvelle demande depuis la page de votre service.",
+      "links": {
+        "invoice": "facture n° {_number}",
+        "replaced_by": "Remplacée par : {_invoices}.",
+        "period_paid_on": "Même période payée sur : {_invoices}.",
+        "renewed_on": "Service renouvelé depuis sur : {_invoices}.",
+        "replaces": "Cette facture remplace : {_invoices}."
+      },
       "thank": "Merci pour votre paiement",
       "thankmessage": "Si vous avez des questions, n'hésitez pas à nous contacter.",
       "details": "Détails de la facture",
@@ -1593,6 +1611,7 @@
       "service_name_updated": "Le nom du service a été mis à jour",
       "service_billing_updated": "Les informations de facturation ont été mises à jour",
       "email_must_be_verified": "Votre adresse email doit être vérifiée pour accéder à cette page",
+      "service_upgrade_awaited": "Une amélioration de ce service est déjà payée et sera bientôt appliquée. Vous pourrez en demander une autre ensuite.",
       "service_upgrade_not_allowed": "L'amélioration de ce service n'est pas autorisée."
     },
     "dashboard": {
@@ -3372,6 +3391,8 @@
           "btn2": "Émettre la facture",
           "remove": "Retirer la facture",
           "removed": "La facture a été retirée avec succès",
+          "being_paid": "Un paiement de cette facture attend sa confirmation ou une vérification de votre équipe : elle reste ouverte jusque-là.",
+          "kept": "Rien n'a changé : cette facture porte aussi autre chose, et le client a ouvert une page de paiement dans les dernières 24 heures, ou une partie est déjà réglée ou livrée.",
           "fromexistinginvoice": "Ajouter sur une facture existante en attente",
           "included_in_pack": "Ce service est compris dans un pack. Renouvelez le pack : ses services suivent sa date de fin.",
           "refused": {
@@ -3640,6 +3661,7 @@
       "added": "Ce produit a été ajouté à votre panier",
       "quantity_changed": "La quantité a été modifiée",
       "already_ordered": "Vous avez déjà commandé un service {_product}",
+      "payment_under_way": "Votre panier contient des articles déjà commandés, dont le paiement est en cours de confirmation. Retirez-les pour commander le reste.",
       "validation_failed": "La validation du panier a échoué."
     },
     "checkout": {

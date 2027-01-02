@@ -13,8 +13,20 @@
     "pay_with_balance": "Pay part of the bill with the balance",
     "pay": "Pay the invoice",
     "invoice_not_payable": "This invoice cannot be paid",
+    "outdated": "This invoice no longer corresponds to your service, renewed or terminated since: it cannot be paid as it is.",
     "period_already_paid": "This invoice is canceled: the period of your service is already paid on another invoice.",
     "period_already_paid_upgrade": "This invoice is cancelled: the period of your service is already paid on another invoice.To improve your service, make a new request from its page.",
+    "replaced": "This invoice is cancelled: a more recent invoice replaces it.",
+    "replaced_by_upgrade": "This invoice is cancelled: the invoice for the improvement you requested replaces it. To keep your current offer, renew your service from its page.",
+    "upgrade_outdated": "This invoice is cancelled: another improvement to your service has been taken into account since this request.To change an offer again, make a new request from your service page.",
+    "upgrade_before_renewal": "This bill is cancelled: Your service has been renewed since this request for improvement, so its price has changed.",
+    "links": {
+      "invoice": "invoice number {_number}",
+      "replaced_by": "Replaced by: {_invoices}.",
+      "period_paid_on": "The same period paid on: {_invoices}.",
+      "renewed_on": "Service renewed since on: {_invoices}.",
+      "replaces": "This invoice replaces {_invoices}."
+    },
     "thank": "Thank you for your payment",
     "thankmessage": "If you have any questions, please do not hesitate to contact us.",
     "details": "Invoice Details",
@@ -418,6 +430,7 @@
     "service_name_updated": "The name of the service has been updated",
     "service_billing_updated": "Billing information has been updated",
     "email_must_be_verified": "Your email address must be verified to access this page",
+    "service_upgrade_awaited": "An upgrade to this service is already paid and will be applied soon.",
     "service_upgrade_not_allowed": "Improvement of this service is not permitted."
   },
   "dashboard": {

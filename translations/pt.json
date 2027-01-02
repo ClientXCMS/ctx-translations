@@ -585,6 +585,8 @@
         "description": "Descrição do item",
         "unitsetupfees": "Taxa de instalação da unidade",
         "itemadded": "O artigo foi adicionado com sucesso",
+        "period_being_paid": "Nada foi adicionado: o próximo período deste serviço já está na fatura {_invoice}, cujo pagamento aguarda confirmação ou verificação da sua equipe.",
+        "period_kept": "Nada foi adicionado: um período deste serviço já está esperando na fatura {_invoice}, que não pode ser substituída no momento. O cliente abriu uma página de pagamento nas últimas 24 horas, ou parte já foi paga ou entregue.",
         "edit": "Editar artigo",
         "validated": "A fatura foi validada com sucesso",
         "validatebtn": "Lançar a fatura",
@@ -639,6 +641,10 @@
             "remove_line": "Linha removida",
             "delete_invoice": "Fatura eliminada",
             "update_balance": "Saldo atualizado",
+            "replaced_by": "Substituído por outra fatura",
+            "period_paid_on": "Fechado, o mesmo período é pago em outra fatura",
+            "renewed_on": "A melhoria foi retirada, o serviço foi renovado desde",
+            "replaces": "Substituir outra fatura",
             "delivery_refused": "Linha paga sem nova entrega: o serviço terminou. reembolsar o cliente, ou reativar o serviço e, em seguida, entregar a linha se ainda estiver a ser entregue"
           }
         },
@@ -1188,8 +1194,20 @@
       "pay_with_balance": "Pagar uma parte da fatura com o saldo",
       "pay": "Pague a conta",
       "invoice_not_payable": "Esta fatura não pode ser paga",
+      "outdated": "Esta fatura não corresponde mais ao seu serviço, renovado ou encerrado desde então: não pode ser paga como está.",
       "period_already_paid": "Esta fatura é cancelada: o período do seu serviço já está pago em outra fatura.",
       "period_already_paid_upgrade": "Esta fatura é cancelada: o período do seu serviço já está pago em outra fatura. Para melhorar o seu serviço, faça um novo pedido na sua página.",
+      "replaced": "Esta fatura é cancelada: uma fatura mais recente a substitui.",
+      "replaced_by_upgrade": "Esta fatura é cancelada: a fatura da melhoria que você solicitou a substitui. Para manter sua oferta atual, renove seu serviço a partir de sua página.",
+      "upgrade_outdated": "Esta fatura é cancelada: uma outra melhoria do seu serviço foi levada em conta desde essa solicitação. Para alterar ainda mais a oferta, faça uma nova solicitação na página do seu serviço.",
+      "upgrade_before_renewal": "Esta fatura é cancelada: seu serviço foi renovado desde esse pedido de melhoria, então seu preço mudou. Para mudar a oferta, faça um novo pedido na página do seu serviço.",
+      "links": {
+        "invoice": "Número de fatura {_number}",
+        "replaced_by": "Substituído por: {_invoices}.",
+        "period_paid_on": "O mesmo período pago em: {_invoices}.",
+        "renewed_on": "Serviço renovado desde então em: {_invoices}.",
+        "replaces": "Esta fatura substitui: {_invoices}."
+      },
       "thank": "Obrigado pelo seu pagamento",
       "thankmessage": "Se você tiver alguma dúvida, não hesite em nos contatar.",
       "details": "Detalhes da fatura",
@@ -1593,6 +1611,7 @@
       "service_name_updated": "O nome do serviço foi atualizado",
       "service_billing_updated": "As informações de cobrança foram atualizadas",
       "email_must_be_verified": "Seu endereço de e-mail deve ser verificado para acessar esta página",
+      "service_upgrade_awaited": "Uma melhoria para este serviço já está sendo paga e será aplicada em breve.",
       "service_upgrade_not_allowed": "Não é permitida a melhoria deste serviço."
     },
     "dashboard": {
@@ -3372,6 +3391,8 @@
           "btn2": "Emita a fatura",
           "remove": "Retirar fatura",
           "removed": "A fatura foi retirada com sucesso",
+          "being_paid": "O pagamento desta fatura está à espera de confirmação ou de verificação por parte da sua equipe: permanece aberto até então.",
+          "kept": "Nada mudou: esta fatura também carrega outra coisa, e o cliente abriu uma página de pagamento nas últimas 24 horas, ou uma parte já foi paga ou entregue.",
           "fromexistinginvoice": "Adicionar a uma fatura pendente existente",
           "included_in_pack": "Este serviço está incluído em um pacote. Renove o pacote: seus serviços seguem sua data de término.",
           "refused": {
@@ -3640,6 +3661,7 @@
       "added": "Este produto foi adicionado ao seu carrinho de compras",
       "quantity_changed": "A quantidade foi alterada",
       "already_ordered": "Você já solicitou um serviço {_product}",
+      "payment_under_way": "Seu carrinho contém itens já encomendados, cujo pagamento está em fase de confirmação. Retire-os para encomendar o resto.",
       "validation_failed": "Falha na validação do carrinho."
     },
     "checkout": {

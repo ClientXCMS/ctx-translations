@@ -28,6 +28,7 @@
     "added": "Questo prodotto è stato aggiunto al carrello",
     "quantity_changed": "La quantità è stata modificata",
     "already_ordered": "Hai già ordinato un servizio {_product}",
+    "payment_under_way": "Il tuo carrello contiene articoli già ordinati, il cui pagamento è in fase di conferma. Rimuovili per ordinare il resto.",
     "validation_failed": "Convalida del carrello fallita."
   },
   "checkout": {

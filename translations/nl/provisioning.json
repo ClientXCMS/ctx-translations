@@ -410,6 +410,8 @@
         "btn2": "De factuur uitreiken",
         "remove": "Factuur intrekken",
         "removed": "De factuur is succesvol ingetrokken",
+        "being_paid": "Een betaling van deze factuur wacht op bevestiging of verificatie door uw team: het blijft tot dan open.",
+        "kept": "Niets is veranderd: deze factuur draagt ook iets anders, en de klant heeft in de afgelopen 24 uur een betaalpagina geopend, of een deel is al betaald of geleverd.",
         "fromexistinginvoice": "Toevoegen aan een bestaande openstaande factuur",
         "included_in_pack": "Vernieuw het pakket: de diensten volgen de einddatum.",
         "refused": {

@@ -13,8 +13,20 @@
     "pay_with_balance": "Pagar una parte de la factura con el saldo",
     "pay": "Pagar la cuenta",
     "invoice_not_payable": "Esta factura no se puede pagar",
+    "outdated": "Esta factura ya no corresponde a su servicio, renovado o terminado desde entonces: no puede ser pagada como está.",
     "period_already_paid": "Esta factura se cancela: el período de su servicio ya está pagado en otra factura.",
     "period_already_paid_upgrade": "Esta factura se cancela: el período de su servicio ya está pagado en otra factura. Para mejorar su servicio, haga una nueva solicitud desde su página.",
+    "replaced": "Esta factura se anula: una factura más reciente la sustituye.",
+    "replaced_by_upgrade": "Esta factura se anula: la factura de mejora que ha solicitado la reemplaza. Para mantener su oferta actual, renueve su servicio desde su página.",
+    "upgrade_outdated": "Esta factura se cancela: se ha tomado en cuenta otra mejora de su servicio desde esta solicitud. Para cambiar de nuevo la oferta, haga una nueva solicitud desde la página de su servicio.",
+    "upgrade_before_renewal": "Esta factura es cancelada: su servicio ha sido renovado desde esta solicitud de mejora, por lo que su precio ha cambiado. Para cambiar la oferta, haga una nueva solicitud desde la página de su servicio.",
+    "links": {
+      "invoice": "Número de factura {_number}",
+      "replaced_by": "Sustituido por: {_invoices}.",
+      "period_paid_on": "El mismo período pagado en: {_invoices}.",
+      "renewed_on": "Servicio renovado desde en: {_invoices}.",
+      "replaces": "Esta factura sustituye a: {_invoices}."
+    },
     "thank": "¡Gracias por su pago",
     "thankmessage": "Si tiene alguna pregunta, no dude en ponerse en contacto con nosotros.",
     "details": "Detalles de la factura",
@@ -418,6 +430,7 @@
     "service_name_updated": "Se ha actualizado el nombre del servicio",
     "service_billing_updated": "La información de facturación se ha actualizado",
     "email_must_be_verified": "Su dirección de correo electrónico debe estar verificada para acceder a esta página",
+    "service_upgrade_awaited": "Una mejora de este servicio ya está pagada y se aplicará pronto. Puedes solicitar otra más tarde.",
     "service_upgrade_not_allowed": "No se permite la mejora de este servicio."
   },
   "dashboard": {

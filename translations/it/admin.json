@@ -522,6 +522,8 @@
       "description": "Descrizione articolo",
       "unitsetupfees": "Costo di installazione dell'unità",
       "itemadded": "L'articolo è stato aggiunto con successo",
+      "period_being_paid": "Niente è stato aggiunto: il prossimo periodo di questo servizio è già sulla fattura {_invoice}, il cui pagamento è in attesa di conferma o verifica dal tuo team.",
+      "period_kept": "Nulla è stato aggiunto: un periodo di questo servizio è già in attesa sulla fattura {_invoice}, che non può essere sostituita al momento. il cliente ha aperto una pagina di pagamento nelle ultime 24 ore, o una parte è già pagata o consegnata.",
       "edit": "Modifica articolo",
       "validated": "La fattura è stata convalidata con successo",
       "validatebtn": "Registrare la fattura",
@@ -576,6 +578,10 @@
           "remove_line": "Riga rimossa",
           "delete_invoice": "Fattura eliminata",
           "update_balance": "Saldo aggiornato",
+          "replaced_by": "Sostituito da un'altra fattura",
+          "period_paid_on": "Chiuso, lo stesso periodo viene pagato su un'altra fattura",
+          "renewed_on": "Miglioramento ritirato, il servizio è stato rinnovato",
+          "replaces": "Sostituire un'altra fattura",
           "delivery_refused": "Linea pagata senza nuova consegna: il servizio è terminato. Rimborsare il cliente, o riattivare il servizio e poi consegnare la linea se è ancora da consegnare"
         }
       },

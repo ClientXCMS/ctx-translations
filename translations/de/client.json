@@ -13,8 +13,20 @@
     "pay_with_balance": "Zahlen Sie einen Teil der Rechnung mit dem Restbetrag",
     "pay": "Bezahlen Sie die Rechnung",
     "invoice_not_payable": "Diese Rechnung kann nicht bezahlt werden",
+    "outdated": "Diese Rechnung entspricht nicht mehr Ihrem Service, der verlängert wurde oder seitdem beendet wurde: Sie kann nicht wie es ist bezahlt werden.",
     "period_already_paid": "Diese Rechnung wird storniert: Die Periode Ihrer Dienstleistung wird bereits auf einer anderen Rechnung bezahlt.",
     "period_already_paid_upgrade": "Diese Rechnung wird storniert: Ihre Servicezeit wird bereits auf einer anderen Rechnung bezahlt. Um Ihren Service zu verbessern, stellen Sie eine neue Anfrage von seiner Seite aus.",
+    "replaced": "Diese Rechnung wird storniert: Eine neuere Rechnung ersetzt sie.",
+    "replaced_by_upgrade": "Diese Rechnung wird storniert: Die Rechnung für die Verbesserung, die Sie angefordert haben, ersetzt sie. Um Ihr aktuelles Angebot beizubehalten, erneuern Sie Ihren Service von seiner Seite aus.",
+    "upgrade_outdated": "Diese Rechnung wird storniert: Eine weitere Verbesserung Ihres Dienstes wurde seit dieser Anfrage berücksichtigt.Um das Angebot noch einmal zu ändern, stellen Sie eine neue Anfrage auf der Seite Ihres Dienstes ein.",
+    "upgrade_before_renewal": "Diese Rechnung wird storniert: Ihr Service wurde seit dieser Verbesserungsanfrage erneuert, so dass der Preis geändert wurde. Um das Angebot zu ändern, stellen Sie eine neue Anfrage auf der Seite Ihres Dienstes.",
+    "links": {
+      "invoice": "Rechnungsnummer {_number}",
+      "replaced_by": "ersetzt durch: {_invoices}.",
+      "period_paid_on": "Die gleiche Zeit bezahlt auf: {_invoices}.",
+      "renewed_on": "Seitdem erneuert Service auf: {_invoices}.",
+      "replaces": "Diese Rechnung ersetzt {_invoices}."
+    },
     "thank": "Vielen Dank für Ihre Zahlung",
     "thankmessage": "Wenn Sie Fragen haben, zögern Sie bitte nicht, uns zu kontaktieren.",
     "details": "Details zur Rechnung",
@@ -418,6 +430,7 @@
     "service_name_updated": "Der Name des Dienstes wurde aktualisiert",
     "service_billing_updated": "Die Rechnungsinformationen wurden aktualisiert",
     "email_must_be_verified": "Ihre E-Mail-Adresse muss verifiziert sein, um auf diese Seite zugreifen zu können",
+    "service_upgrade_awaited": "Eine Verbesserung dieses Dienstes ist bereits bezahlt und wird bald angewendet.",
     "service_upgrade_not_allowed": "Eine Verbesserung dieses Dienstes ist nicht gestattet."
   },
   "dashboard": {

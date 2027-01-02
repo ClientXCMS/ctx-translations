@@ -28,6 +28,7 @@
     "added": "Dieses Produkt wurde in den Warenkorb gelegt",
     "quantity_changed": "Menge wurde geändert",
     "already_ordered": "Sie haben bereits einen {_product}-Service bestellt",
+    "payment_under_way": "Ihr Warenkorb enthält bereits bestellte Artikel, deren Zahlung derzeit bestätigt wird.",
     "validation_failed": "Warenkorbvalidierung fehlgeschlagen."
   },
   "checkout": {

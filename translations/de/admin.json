@@ -522,6 +522,8 @@
       "description": "Artikelbeschreibung",
       "unitsetupfees": "Gebühr für die Installation von Geräten",
       "itemadded": "Der Artikel wurde erfolgreich hinzugefügt",
+      "period_being_paid": "Es wurde nichts hinzugefügt: Die nächste Periode für diesen Service ist bereits auf der Rechnung {_invoice}, deren Zahlung auf Bestätigung oder Überprüfung durch Ihr Team wartet.",
+      "period_kept": "Es wurde nichts hinzugefügt: Ein Zeitraum dieser Dienstleistung wartet bereits auf die Rechnung {_invoice}, die derzeit nicht ersetzt werden kann. Der Kunde hat innerhalb der letzten 24 Stunden eine Zahlungsseite geöffnet, oder ein Teil ist bereits bezahlt oder geliefert.",
       "edit": "Artikel bearbeiten",
       "validated": "Die Rechnung wurde erfolgreich validiert",
       "validatebtn": "Buchen Sie die Rechnung",
@@ -576,6 +578,10 @@
           "remove_line": "Position entfernt",
           "delete_invoice": "Rechnung gelöscht",
           "update_balance": "Guthaben aktualisiert",
+          "replaced_by": "durch eine andere Rechnung ersetzt",
+          "period_paid_on": "geschlossen, der gleiche Zeitraum wird auf einer anderen Rechnung bezahlt",
+          "renewed_on": "Verbesserung entfernt, wurde der Service seitdem erneuert",
+          "replaces": "Eine andere Rechnung ersetzen",
           "delivery_refused": "Bezahlte Linie ohne weitere Lieferung: Der Service ist abgeschlossen. Erstatten Sie den Kunden, oder aktivieren Sie den Service erneut und liefern Sie die Linie, wenn sie noch zu liefern ist"
         }
       },

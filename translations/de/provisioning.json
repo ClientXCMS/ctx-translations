@@ -410,6 +410,8 @@
         "btn2": "Stellen Sie die Rechnung aus",
         "remove": "Rechnung zurückziehen",
         "removed": "Die Rechnung wurde erfolgreich zurückgezogen",
+        "being_paid": "Eine Zahlung dieser Rechnung wartet auf Bestätigung oder Überprüfung durch Ihr Team: Sie bleibt bis dahin geöffnet.",
+        "kept": "Nichts hat sich geändert: Diese Rechnung trägt auch etwas anderes, und der Kunde hat innerhalb der letzten 24 Stunden eine Zahlungsseite geöffnet, oder ein Teil ist bereits bezahlt oder geliefert.",
         "fromexistinginvoice": "Zu einer vorhandenen ausstehenden Rechnung hinzufügen",
         "included_in_pack": "Dieser Service ist in einem Paket enthalten. Erneuerung des Pakets: Seine Dienste folgen dem Ablaufdatum.",
         "refused": {
