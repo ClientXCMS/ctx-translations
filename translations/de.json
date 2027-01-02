@@ -2606,7 +2606,7 @@
       "infolicense": "Wenn Sie Ihr Konto verknüpfen, können Sie Marketplace-Erweiterungen installieren und automatische Updates erhalten. Lassen Sie es leer, um es zu ignorieren: Sie können dies später in Einstellungen > Lizenz tun. <a href=\" {_link} \" target=\"_blank\" class=\"underline\">Erholen Sie Ihre IDs kostenlos.</a>",
       "migrationwarning": "Bitte führen Sie \"php artisan migrate --force --seed\" aus, um die Datenbank zu migrieren.",
       "detecteddomain": "Domain erkannt: {_domain}. Vergewissern Sie sich, dass die Domain genau mit der Ihrer Lizenz übereinstimmt (einschließlich der Subdomain, falls zutreffend).",
-      "eula": "Durch den Besuch dieser Seite stimmen Sie den Bedingungen der CLIENTXCMS-Lizenz zu, die unter clientxcms.com/eula verfügbar sind."
+      "eula": "CLIENTXCMS wird unter der Lizenz von MIT vertrieben."
     },
     "setup_secret": {
       "label": "Code zur Inbetriebnahme",
